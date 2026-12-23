@@ -33,12 +33,7 @@
             349,
             358,
             353,
-            366,
-            {
-              "plan": "P2P trips at approval",
-              "owner": "Quality",
-              "issue": 502
-            }
+            366
           ]
         },
         {
@@ -46,12 +41,7 @@
           "prs": [
             193,
             202,
-            371,
-            {
-              "plan": "API reads: history window",
-              "owner": "Quality",
-              "issue": 489
-            }
+            371
           ]
         },
         {
@@ -82,11 +72,7 @@
           "prs": [
             228,
             375,
-            356,
-            {
-              "plan": "blocked codes from NANPA data",
-              "owner": "Quality"
-            }
+            356
           ]
         }
       ]
