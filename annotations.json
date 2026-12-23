@@ -184,11 +184,7 @@
             485,
             484,
             493,
-            {
-              "plan": "groups",
-              "owner": "Product",
-              "issue": 46
-            },
+            513,
             510,
             512,
             {
@@ -612,6 +608,11 @@
     },
     "512": {
       "label": "policy levers",
+      "note": "Product working",
+      "owner": "Product"
+    },
+    "513": {
+      "label": "group texts",
       "note": "Product working",
       "owner": "Product"
     }
