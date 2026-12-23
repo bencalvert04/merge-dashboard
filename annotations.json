@@ -252,10 +252,9 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "no one working; waiting on Ben's Quality approval",
+      "note": "Quality reviewing; ray-delivery waiting on it",
       "owner": "ray-delivery",
-      "prev_owner": "ray-delivery",
-      "needs": "Ben: Quality approval"
+      "prev_owner": "ray-delivery"
     },
     "365": {
       "label": "merged",
@@ -281,7 +280,7 @@
     "413": {
       "label": "stuck text",
       "owner": "ray-delivery",
-      "note": "ray-delivery working"
+      "note": "ray-delivery working; Quality reviewing"
     },
     "228": {
       "label": "US + DC only",
