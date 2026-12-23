@@ -163,14 +163,6 @@
             494,
             495
           ]
-        },
-        {
-          "name": "Keys and permissions",
-          "prs": []
-        },
-        {
-          "name": "Final check",
-          "prs": []
         }
       ]
     },
@@ -188,88 +180,7 @@
             510,
             512,
             514,
-            {
-              "plan": "SMS core",
-              "owner": "Product"
-            },
-            {
-              "plan": "retention classes",
-              "owner": "Product",
-              "issue": 175
-            },
-            {
-              "plan": "voice",
-              "owner": "Product",
-              "issue": 420
-            },
-            {
-              "plan": "contacts",
-              "owner": "Product",
-              "issue": 124
-            },
             508
-          ]
-        },
-        {
-          "name": "Integration (after lanes)",
-          "prs": [
-            {
-              "plan": "number orders",
-              "owner": "Product",
-              "issue": 434
-            },
-            {
-              "plan": "new-account wiring",
-              "owner": "Product"
-            },
-            {
-              "plan": "ops command",
-              "owner": "Product",
-              "issue": 432
-            },
-            {
-              "plan": "release-warning email",
-              "owner": "Product"
-            },
-            {
-              "plan": "23 Dec decisions",
-              "owner": "Product"
-            },
-            {
-              "plan": "reassign check",
-              "owner": "Product",
-              "issue": 184
-            }
-          ]
-        },
-        {
-          "name": "Untriaged",
-          "prs": [
-            {
-              "plan": "carrier reconcile",
-              "owner": "Product",
-              "issue": 170
-            },
-            {
-              "plan": "carrier conformance",
-              "owner": "Product",
-              "issue": 171
-            },
-            {
-              "plan": "MCP send retry",
-              "owner": "Product",
-              "issue": 211
-            },
-            {
-              "plan": "held purpose + codes",
-              "owner": "Product",
-              "issue": 152
-            },
-            {
-              "plan": "delivery reports",
-              "owner": "Product",
-              "issue": 162
-            }
           ]
         }
       ]
@@ -327,7 +238,7 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "Quality \u00b7 waiting on Ray",
+      "note": "Quality · waiting on Ray",
       "needs": "Ray to approve",
       "owner": "Product"
     },
@@ -598,7 +509,7 @@
     },
     "509": {
       "label": "faster test databases",
-      "note": "Quality \u00b7 waiting on Ray",
+      "note": "Quality · waiting on Ray",
       "owner": "Quality",
       "needs": "Ray to approve"
     },
@@ -624,7 +535,7 @@
     }
   },
   "upcoming": [
-    "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2\u2192W1\u2192W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
+    "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2→W1→W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
     "Product, opening soon: erasure, groups, KYC, policy, SMS core, storage, surfaces, voice, contacts. Their user-facing changes come to Ben as one batch."
   ]
 }
