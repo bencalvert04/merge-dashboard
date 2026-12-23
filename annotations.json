@@ -153,7 +153,8 @@
             487,
             448,
             475,
-            504
+            504,
+            524
           ]
         },
         {
@@ -559,6 +560,12 @@
       "note": "migration renumber",
       "owner": "Product",
       "prev_owner": "ray-review"
+    },
+    "524": {
+      "label": "paste-key sign-in (MVP)",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "waiting for review"
     }
   },
   "upcoming": [
