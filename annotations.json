@@ -539,7 +539,7 @@
     },
     "513": {
       "label": "group texts",
-      "note": "Ray approved; Product merging main, merge on green",
+      "note": "merged",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
