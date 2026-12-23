@@ -1,0 +1,19 @@
+README.md
+  s_4a2e5d6d9e811e::t_e965934faef359 3,11,15-24,26,29,34,40,44,48-53,56,58,65,74,76,79,99,101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cef2c38bdbd8e581ef466d3ebb1686719a107f95",
+  "prompts": {},
+  "sessions": {
+    "s_4a2e5d6d9e811e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87bfddf2-3566-42c9-915a-72561a8e970b",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
