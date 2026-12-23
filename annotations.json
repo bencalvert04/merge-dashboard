@@ -204,12 +204,12 @@
     },
     "353": {
       "label": "first-text limits",
-      "note": "Quality: merging on CI",
+      "note": "merged",
       "owner": "Quality"
     },
     "366": {
       "label": "account UUIDs",
-      "note": "Quality: ready, merges after #353",
+      "note": "Quality: merging on CI",
       "owner": "Quality"
     },
     "193": {
@@ -237,9 +237,8 @@
     },
     "380": {
       "label": "hold copies",
-      "note": "ready; 1 error string awaits Ben",
-      "owner": "Quality",
-      "needs": "Ben to approve 1 new error string"
+      "note": "Quality: renumbering; merges after #366",
+      "owner": "Quality"
     },
     "414": {
       "label": "hold batches",
@@ -400,8 +399,9 @@
     },
     "448": {
       "label": "decision docs",
-      "note": "final review running",
-      "owner": "Platform"
+      "note": "waiting for review",
+      "owner": "Platform",
+      "needs": "Ray to approve"
     },
     "475": {
       "label": "closure check",
