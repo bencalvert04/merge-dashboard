@@ -224,7 +224,7 @@
     },
     "193": {
       "label": "contacts",
-      "note": "ray-review working",
+      "note": "ray-delivery working",
       "owner": "Quality",
       "prev_owner": "Quality",
       "needs": "Ray to approve; unblocks #202 and #371"
@@ -567,7 +567,7 @@
       "label": "paste-key sign-in (MVP)",
       "needs": "Ray to review",
       "owner": "Platform",
-      "note": "waiting for review"
+      "note": "ray-delivery working"
     }
   },
   "upcoming": [
