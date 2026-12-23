@@ -1,0 +1,19 @@
+OWNERSHIP.md
+  s_150d98bec21947::t_19cff95989cb0d 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "87e9058da623326fab8b02088694fe07258aae15",
+  "prompts": {},
+  "sessions": {
+    "s_150d98bec21947": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8e14e1e1-eeac-4cd1-81d9-e3ffa4f75d4d",
+        "model": "unknown"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
