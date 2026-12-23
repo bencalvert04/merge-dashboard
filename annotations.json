@@ -355,8 +355,9 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "CI running; then fresh check",
-      "owner": "IR"
+      "note": "waiting on Ray's drop fix",
+      "owner": "IR",
+      "needs": "Ray to push the drop fix"
     },
     "474": {
       "label": "minted keys",
