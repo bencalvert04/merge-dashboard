@@ -235,8 +235,9 @@
     },
     "380": {
       "label": "hold copies",
-      "note": "fixing; new error string to Ben",
-      "owner": "Quality"
+      "note": "ready; 1 error string awaits Ben",
+      "owner": "Quality",
+      "needs": "Ben to approve 1 new error string"
     },
     "414": {
       "label": "hold batches",
@@ -490,6 +491,5 @@
   "upcoming": [
     "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2→W1→W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
     "Product, opening soon: erasure, groups, KYC, policy, SMS core, storage, surfaces, voice, contacts. Their user-facing changes come to Ben as one batch."
-  ],
-  "_synctest": "local edit test 2026-12-23"
+  ]
 }
