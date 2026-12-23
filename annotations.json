@@ -385,8 +385,7 @@
     "430": {
       "label": "sign-up guard",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review",
-      "prev_owner": "Platform"
+      "note": "merged"
     },
     "450": {
       "label": "platform user",
