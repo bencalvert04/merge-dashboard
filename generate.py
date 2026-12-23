@@ -100,6 +100,7 @@ def render_html(d):
 
     def chip(n):
         if isinstance(n, dict):  # planned work: {"plan": "label", "owner": "...", "issue": N}
+            return ""  # planned work is counted in the progress bar but not drawn (Ben, 23 Dec)
             who = WHO.get(n.get("owner", ""), n.get("owner", "") or "Not started")
             iss = n.get("issue")
             tag = "a" if iss else "span"
@@ -145,13 +146,14 @@ def render_html(d):
                 f'<span class="hd">{flag}{tick}<b>#{n}</b></span><span class="st">{status}</span></a>')
 
     out = []
+    # Planned-work entries ({"plan": ...}) are ignored everywhere: Ben, 23 Dec, they guess at next steps.
     items = [n for w in ann["waves"] for lane in w["lanes"] for n in lane["prs"]
-             if isinstance(n, dict) or n in open_prs or n in merged_nums]
+             if not isinstance(n, dict) and (n in open_prs or n in merged_nums)]
     done = sum(1 for n in items if not isinstance(n, dict) and n in merged_nums)
     n_plan = sum(1 for n in items if isinstance(n, dict))
     pct = round(100 * done / len(items)) if items else 0
     out.append(f'<div class="prog"><div class="bar"><i style="width:{pct}%"></i></div>'
-               f'<span><b>{done} of {len(items)} done</b> · {len(items) - done - n_plan} open PRs · {n_plan} planned, no PR yet</span></div>')
+               f'<span><b>{done} of {len(items)} PRs merged</b> · {len(items) - done} open</span></div>')
     asks = asks_by_person(d)
     if asks:
         out.append('<div class="asks"><h3>Waiting on people</h3>')
@@ -165,7 +167,7 @@ def render_html(d):
     for w in ann["waves"]:
         out.append(f'<div class="wave"><h3>{html.escape(w["title"])}</h3>')
         for lane in w["lanes"]:
-            live = [n for n in lane["prs"] if isinstance(n, dict) or n in open_prs or n in merged_nums]
+            live = [n for n in lane["prs"] if not isinstance(n, dict) and (n in open_prs or n in merged_nums)]
             if not live:
                 continue
             chips = '<span class="ar">→</span>'.join(chip(n) for n in live) if w["id"] == "w1" else "".join(chip(n) for n in live)
@@ -226,8 +228,7 @@ h3{margin:0 0 6px;font-size:13px}
 <span><i class="sw" style="background:var(--destructive)"></i>Waiting on Ray or Ben</span>
 <span><i class="sw" style="background:var(--success)"></i>Merged</span>
 <span><i class="sw" style="background:var(--card);border:1px solid var(--border)"></i>An agent is working on it</span>
-<span><i class="sw" style="border:1px dashed var(--muted-foreground)"></i>Next up, no PR yet</span>
-<span>⚠️ draft · ✅ approved, green and mergeable · → merges after · hover a PR for details · all green = done</span>
+<span>⚠️ draft · ✅ approved, green and mergeable · → merges after · hover a PR for details</span>
 </div>
 {''.join(out)}
 </body></html>"""
