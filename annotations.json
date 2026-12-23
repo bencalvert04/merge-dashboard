@@ -442,7 +442,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent working; Product holds claim",
+      "note": "Ray's agent pushing fixes; Product holds claim",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -538,7 +538,7 @@
     },
     "513": {
       "label": "group texts",
-      "note": "Product merging main, then merging",
+      "note": "Product merging main; Ray left review comments",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
