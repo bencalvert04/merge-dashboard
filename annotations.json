@@ -231,7 +231,7 @@
     },
     "202": {
       "label": "Agent API",
-      "note": "ray-delivery working",
+      "note": "ray-review working",
       "owner": "ray-delivery"
     },
     "371": {
@@ -383,7 +383,7 @@
     "477": {
       "label": "key changes",
       "owner": "Platform",
-      "note": "review; after #476",
+      "note": "ray-review working",
       "prev_owner": "Platform",
       "needs": "Ray review"
     },
@@ -415,7 +415,7 @@
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "Ray's agent working",
+      "note": "ray-review working",
       "prev_owner": "ray-delivery",
       "needs": "Ray review"
     },
@@ -559,7 +559,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "ray-delivery working",
+      "note": "Ray's agent working",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
@@ -573,7 +573,7 @@
       "label": "paste-key sign-in (MVP)",
       "needs": "Ray review",
       "owner": "Platform",
-      "note": "Ray's agent working"
+      "note": "ray-review working"
     }
   },
   "upcoming": [
