@@ -1,0 +1,494 @@
+{
+  "_help": "Edited by the coordinators. Per PR: wave, lane, label, note, needs (a person + action, e.g. 'Ray to approve'; set => red), owner. Order within a lane = order in 'lanes'. Merged PRs turn green automatically; PRs missing here show under 'Not yet placed'.",
+  "waves": [
+    {
+      "id": "w1",
+      "title": "Wave 1: Ray's MVP list (migrations land in number order)",
+      "lanes": [
+        {
+          "name": "Message flow",
+          "prs": [
+            345,
+            339,
+            357
+          ]
+        },
+        {
+          "name": "Fixes",
+          "prs": [
+            342,
+            355,
+            369,
+            392,
+            382,
+            373,
+            340
+          ]
+        },
+        {
+          "name": "Send gate / flow",
+          "prs": [
+            349,
+            358,
+            353,
+            366
+          ]
+        },
+        {
+          "name": "Agent API",
+          "prs": [
+            193,
+            202,
+            371
+          ]
+        },
+        {
+          "name": "Storage keys",
+          "prs": [
+            380,
+            414,
+            195
+          ]
+        },
+        {
+          "name": "Number keys",
+          "prs": [
+            365,
+            404
+          ]
+        },
+        {
+          "name": "Sends",
+          "prs": [
+            363,
+            411,
+            413
+          ]
+        },
+        {
+          "name": "US only",
+          "prs": [
+            228,
+            375,
+            356
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "title": "Wave 2: Ray's other PRs (Issue Resolution, any order)",
+      "lanes": [
+        {
+          "name": "Security / docs",
+          "prs": [
+            368,
+            389,
+            407,
+            354,
+            374,
+            410
+          ]
+        },
+        {
+          "name": "Triage / checks",
+          "prs": [
+            396,
+            398,
+            415
+          ]
+        },
+        {
+          "name": "UI",
+          "prs": [
+            406,
+            391,
+            376
+          ]
+        },
+        {
+          "name": "Platform / identity",
+          "prs": [
+            386,
+            385,
+            381,
+            412
+          ]
+        },
+        {
+          "name": "Billing / CI",
+          "prs": [
+            397,
+            377
+          ]
+        },
+        {
+          "name": "Storage",
+          "prs": [
+            384
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "title": "Wave 3: Platform (migrations 57-68 merge after wave 1)",
+      "lanes": [
+        {
+          "name": "With migration",
+          "prs": [
+            474,
+            476,
+            477
+          ]
+        },
+        {
+          "name": "No migration",
+          "prs": [
+            430,
+            450,
+            473,
+            487,
+            448,
+            475
+          ]
+        },
+        {
+          "name": "Billing stack",
+          "prs": [
+            488,
+            494,
+            495
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "title": "Wave 4: Product (migrations 71+ go last)",
+      "lanes": [
+        {
+          "name": "Open",
+          "prs": [
+            485,
+            484,
+            493
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parked",
+      "title": "Parked",
+      "lanes": [
+        {
+          "name": "",
+          "prs": [
+            203
+          ]
+        }
+      ]
+    }
+  ],
+  "prs": {
+    "349": {
+      "label": "blocks",
+      "note": "merged",
+      "owner": "Quality"
+    },
+    "358": {
+      "label": "held decisions",
+      "note": "merging on CI",
+      "owner": "Quality"
+    },
+    "353": {
+      "label": "first-text limits",
+      "note": "ready; merges after #358",
+      "owner": "Quality"
+    },
+    "366": {
+      "label": "account UUIDs",
+      "note": "after #353; UUID compile fixes",
+      "owner": "Quality"
+    },
+    "193": {
+      "label": "contacts",
+      "note": "fixing conflicts + cubic threads",
+      "owner": "Product"
+    },
+    "202": {
+      "label": "Agent API",
+      "note": "7 conflicts; Ray to resolve or OK us",
+      "needs": "Ray to resolve conflicts (or OK us doing it)",
+      "owner": "Product"
+    },
+    "371": {
+      "label": "key auth",
+      "note": "after #202",
+      "owner": "Quality"
+    },
+    "195": {
+      "label": "Postgres keys",
+      "note": "ready; rebuild holds after #380",
+      "needs": "Ray to approve",
+      "owner": "Product"
+    },
+    "380": {
+      "label": "hold copies",
+      "note": "fixing; new error string to Ben",
+      "owner": "Quality"
+    },
+    "414": {
+      "label": "hold batches",
+      "note": "waits on #380 (Quality)",
+      "owner": "IR"
+    },
+    "365": {
+      "label": "merged",
+      "note": "merged",
+      "owner": "IR"
+    },
+    "404": {
+      "label": "master-key check",
+      "note": "after #365 and #380",
+      "owner": "Quality"
+    },
+    "363": {
+      "label": "sweep lock",
+      "note": "merging on CI",
+      "owner": "Quality"
+    },
+    "411": {
+      "label": "send leases",
+      "note": "after #363 and #404",
+      "owner": "Quality"
+    },
+    "413": {
+      "label": "stuck text",
+      "owner": "Quality",
+      "note": "after #411; clock fix pending"
+    },
+    "228": {
+      "label": "US + DC only",
+      "note": "applying Ben's position",
+      "owner": "Quality"
+    },
+    "375": {
+      "label": "NANPA list",
+      "note": "after #228",
+      "owner": "Quality"
+    },
+    "356": {
+      "label": "unopenable inbound",
+      "note": "merged",
+      "owner": "Quality"
+    },
+    "396": {
+      "label": "Playwright UTC",
+      "owner": "IR",
+      "note": "merging (first of UI batch)"
+    },
+    "398": {
+      "label": "GrantUnavailable",
+      "owner": "IR",
+      "note": "merging after #406"
+    },
+    "415": {
+      "label": "project-key name",
+      "note": "fresh check, then merge",
+      "owner": "IR"
+    },
+    "406": {
+      "label": "tailwind optional",
+      "owner": "IR",
+      "note": "merging after #376"
+    },
+    "391": {
+      "label": "superadmin parity",
+      "owner": "IR",
+      "note": "merges last, after #398"
+    },
+    "376": {
+      "label": "dashboard storage",
+      "owner": "IR",
+      "note": "merging after #396"
+    },
+    "386": {
+      "label": "merged",
+      "owner": "IR",
+      "note": "merged"
+    },
+    "385": {
+      "label": "merged",
+      "owner": "IR",
+      "note": "merged"
+    },
+    "381": {
+      "label": "merged",
+      "owner": "IR",
+      "note": "merged"
+    },
+    "412": {
+      "label": "merged",
+      "note": "merged (via #381)",
+      "owner": "IR"
+    },
+    "397": {
+      "label": "merged",
+      "owner": "IR",
+      "note": "merged"
+    },
+    "377": {
+      "label": "merged",
+      "owner": "IR",
+      "note": "merged"
+    },
+    "384": {
+      "label": "messages partitions",
+      "note": "CI running; then fresh check",
+      "owner": "IR"
+    },
+    "474": {
+      "label": "minted keys",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "merging main; must merge before R1"
+    },
+    "476": {
+      "label": "org closures",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "fixing cubic comments"
+    },
+    "477": {
+      "label": "key changes",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "fixing cubic comments; after #476"
+    },
+    "430": {
+      "label": "sign-up guard",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "merging main; sign-up caps stack on it"
+    },
+    "450": {
+      "label": "platform user",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "waiting for review"
+    },
+    "473": {
+      "label": "superadmin",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "merging main to clear conflicts"
+    },
+    "487": {
+      "label": "local stack",
+      "owner": "Platform",
+      "note": "fixing cubic comments; after R1"
+    },
+    "488": {
+      "label": "billing holds",
+      "needs": "Ray to approve",
+      "owner": "Platform",
+      "note": "needs main merged; then review"
+    },
+    "448": {
+      "label": "decision docs",
+      "note": "one doc correction, then final review",
+      "owner": "Platform"
+    },
+    "475": {
+      "label": "closure check",
+      "note": "held until Ray's wave 1 lands",
+      "owner": "Platform"
+    },
+    "485": {
+      "label": "carrier lifecycle",
+      "needs": "Ray to approve",
+      "owner": "Product",
+      "note": "ready; no migration"
+    },
+    "484": {
+      "label": "23 Dec decisions (docs)",
+      "needs": "Ray to approve",
+      "owner": "Product",
+      "note": "docs for 23 Dec decisions"
+    },
+    "203": {
+      "label": "Python SDK demo",
+      "note": "Ray's demo; may be closed",
+      "owner": "Ray"
+    },
+    "493": {
+      "label": "erasure",
+      "note": "ready; after waves 1 and 3",
+      "owner": "Product"
+    },
+    "494": {
+      "label": "charge outbox",
+      "owner": "Platform",
+      "note": "after #488"
+    },
+    "495": {
+      "label": "wallet client",
+      "owner": "Platform",
+      "note": "after #494"
+    },
+    "410": {
+      "owner": "IR",
+      "note": "merged"
+    },
+    "345": {
+      "owner": "Quality"
+    },
+    "339": {
+      "owner": "Quality"
+    },
+    "357": {
+      "owner": "Quality"
+    },
+    "342": {
+      "owner": "Quality"
+    },
+    "355": {
+      "owner": "Quality"
+    },
+    "369": {
+      "owner": "Quality"
+    },
+    "392": {
+      "owner": "Quality"
+    },
+    "382": {
+      "owner": "Quality"
+    },
+    "373": {
+      "owner": "Quality"
+    },
+    "340": {
+      "owner": "Quality"
+    },
+    "368": {
+      "owner": "Quality"
+    },
+    "389": {
+      "owner": "Quality"
+    },
+    "407": {
+      "owner": "Quality"
+    },
+    "354": {
+      "owner": "Quality"
+    },
+    "374": {
+      "owner": "Quality"
+    }
+  },
+  "upcoming": [
+    "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2→W1→W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
+    "Product, opening soon: erasure, groups, KYC, policy, SMS core, storage, surfaces, voice, contacts. Their user-facing changes come to Ben as one batch."
+  ]
+}

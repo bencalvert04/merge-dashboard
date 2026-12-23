@@ -1,0 +1,7 @@
+.cache.json
+refresh.log
+refresh.log.tmp
+index.html
+theme.html
+.sync.lock/
+.DS_Store
