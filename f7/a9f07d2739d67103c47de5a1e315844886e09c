@@ -1,0 +1,14 @@
+README.md
+  h_fcc5af580a40b8 3,28-30,35,37-41,73,76-78,82,90-92,100,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f7a9f07d2739d67103c47de5a1e315844886e09c",
+  "prompts": {},
+  "humans": {
+    "h_fcc5af580a40b8": {
+      "author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
