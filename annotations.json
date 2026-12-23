@@ -271,11 +271,7 @@
               "issue": 46
             },
             510,
-            {
-              "plan": "policy levers",
-              "owner": "Product",
-              "issue": 181
-            },
+            512,
             {
               "plan": "SMS core",
               "owner": "Product"
@@ -692,6 +688,11 @@
     },
     "510": {
       "label": "account verification",
+      "note": "Product working",
+      "owner": "Product"
+    },
+    "512": {
+      "label": "policy levers",
       "note": "Product working",
       "owner": "Product"
     }
