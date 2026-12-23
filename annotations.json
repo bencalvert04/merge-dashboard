@@ -561,8 +561,9 @@
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "owner": "Platform",
-      "note": "ray-delivery security fix; ray-review re-checking"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Platform holds claim",
+      "prev_owner": "Platform"
     }
   },
   "upcoming": [
