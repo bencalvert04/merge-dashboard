@@ -23,7 +23,8 @@
             392,
             382,
             373,
-            340
+            340,
+            509
           ]
         },
         {
@@ -32,7 +33,12 @@
             349,
             358,
             353,
-            366
+            366,
+            {
+              "plan": "P2P trips at approval",
+              "owner": "Quality",
+              "issue": 502
+            }
           ]
         },
         {
@@ -40,7 +46,12 @@
           "prs": [
             193,
             202,
-            371
+            371,
+            {
+              "plan": "API reads: history window",
+              "owner": "Quality",
+              "issue": 489
+            }
           ]
         },
         {
@@ -71,7 +82,11 @@
           "prs": [
             228,
             375,
-            356
+            356,
+            {
+              "plan": "blocked codes from NANPA data",
+              "owner": "Quality"
+            }
           ]
         }
       ]
@@ -152,7 +167,15 @@
             487,
             448,
             475,
-            504
+            504,
+            {
+              "plan": "sign-up caps",
+              "owner": "Platform"
+            },
+            {
+              "plan": "paste-key sign-in (MVP)",
+              "owner": "Platform"
+            }
           ]
         },
         {
@@ -160,7 +183,74 @@
           "prs": [
             488,
             494,
-            495
+            495,
+            {
+              "plan": "number fees",
+              "owner": "Platform"
+            },
+            {
+              "plan": "payment signals",
+              "owner": "Platform"
+            },
+            {
+              "plan": "number release on empty wallet",
+              "owner": "Platform"
+            }
+          ]
+        },
+        {
+          "name": "Keys and permissions",
+          "prs": [
+            {
+              "plan": "keys, roles, key checks (R1)",
+              "owner": "Platform"
+            },
+            {
+              "plan": "remove Redis",
+              "owner": "Platform"
+            },
+            {
+              "plan": "check at first sign-in",
+              "owner": "Platform"
+            },
+            {
+              "plan": "Digits wording",
+              "owner": "Platform"
+            },
+            {
+              "plan": "key change approvals",
+              "owner": "Platform"
+            },
+            {
+              "plan": "standard-practice fixes",
+              "owner": "Platform"
+            },
+            {
+              "plan": "dashboard key screens",
+              "owner": "Platform"
+            },
+            {
+              "plan": "key history page",
+              "owner": "Platform"
+            },
+            {
+              "plan": "dashboard dependency audit",
+              "owner": "Platform",
+              "issue": 290
+            },
+            {
+              "plan": "wallet funds screen",
+              "owner": "Platform"
+            }
+          ]
+        },
+        {
+          "name": "Final check",
+          "prs": [
+            {
+              "plan": "end-to-end smoke test",
+              "owner": "Platform"
+            }
           ]
         }
       ]
