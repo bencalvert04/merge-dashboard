@@ -414,9 +414,10 @@
     },
     "448": {
       "label": "decision docs",
-      "note": "ray-delivery working",
+      "note": "ray-review waiting on Ray",
       "owner": "Platform",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "ray-delivery",
+      "needs": "Ray to approve"
     },
     "475": {
       "label": "closure check",
