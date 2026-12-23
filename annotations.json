@@ -369,7 +369,7 @@
     "474": {
       "label": "minted keys",
       "owner": "Platform",
-      "note": "review; merge first, R1 depends on it",
+      "note": "Ray's agent working",
       "prev_owner": "ray-delivery",
       "needs": "Ray review"
     },
@@ -414,13 +414,13 @@
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "review; W3 and W9 stack on it",
+      "note": "Ray's agent working",
       "prev_owner": "ray-delivery",
       "needs": "Ray review"
     },
     "448": {
       "label": "decision docs",
-      "note": "ray-delivery done: main merged, CI green",
+      "note": "ray-delivery working",
       "owner": "Platform",
       "prev_owner": "ray-delivery",
       "needs": "Ray review"
@@ -434,7 +434,7 @@
     "485": {
       "label": "carrier lifecycle",
       "owner": "Product",
-      "note": "ray-review waiting",
+      "note": "Ray's agent working",
       "prev_owner": "Product",
       "needs": "Ray to approve once CI is green"
     },
