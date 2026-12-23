@@ -326,7 +326,7 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "Quality working: merge main",
+      "note": "Quality \u00b7 waiting on Ray",
       "needs": "Ray to approve",
       "owner": "Product"
     },
