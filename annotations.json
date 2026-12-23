@@ -223,7 +223,7 @@
     },
     "193": {
       "label": "contacts",
-      "note": "contact edit version check",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "Quality"
     },
@@ -239,7 +239,7 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "Ray pushing changes",
+      "note": "Ray approved",
       "owner": "Ray's agent",
       "prev_owner": "ray-delivery"
     },
@@ -250,7 +250,7 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "fixing a failing test",
+      "note": "ray-delivery request",
       "owner": "IR",
       "prev_owner": "ray-delivery"
     },
@@ -271,7 +271,7 @@
     },
     "411": {
       "label": "send leases",
-      "note": "full test run, then merge",
+      "note": "ray-delivery request",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
@@ -367,7 +367,7 @@
     "474": {
       "label": "minted keys",
       "owner": "Ray's agent",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "prev_owner": "ray-delivery"
     },
     "476": {
@@ -379,19 +379,19 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "waiting for review; after #476",
+      "note": "ray-delivery request",
       "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
       "owner": "ray-delivery",
-      "note": "waiting for review; sign-up caps stack on it",
+      "note": "ray-delivery request",
       "prev_owner": "Platform"
     },
     "450": {
       "label": "platform user",
       "owner": "Ray's agent",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "prev_owner": "ray-delivery"
     },
     "473": {
@@ -408,12 +408,12 @@
     "488": {
       "label": "billing holds",
       "owner": "Ray's agent",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "prev_owner": "ray-delivery"
     },
     "448": {
       "label": "decision docs",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "owner": "Ray's agent",
       "prev_owner": "ray-delivery"
     },
@@ -426,13 +426,13 @@
     "485": {
       "label": "carrier lifecycle",
       "owner": "Ray's agent",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "prev_owner": "Product"
     },
     "484": {
       "label": "23 Dec decisions (docs)",
       "owner": "Ray's agent",
-      "note": "Ray pushing changes",
+      "note": "ray-delivery request",
       "prev_owner": "ray-delivery"
     },
     "203": {
@@ -442,7 +442,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "migration renumber",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -514,7 +514,7 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "fixes; SDK regen waits on #202",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
@@ -526,25 +526,25 @@
     },
     "510": {
       "label": "account verification",
-      "note": "fixes",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
     "512": {
       "label": "policy levers",
-      "note": "fixes",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
     "513": {
       "label": "group texts",
-      "note": "fixes",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "migration renumber",
+      "note": "ray-delivery request",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
