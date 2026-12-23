@@ -385,7 +385,7 @@
     "430": {
       "label": "sign-up guard",
       "owner": "Platform",
-      "note": "no one working; waiting on Ray's review",
+      "note": "Ray commented; Platform waiting on review",
       "prev_owner": "ray-delivery",
       "needs": "Ray to review"
     },
