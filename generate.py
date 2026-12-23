@@ -144,7 +144,9 @@ def render_html(d):
         tick = "✅ " if ready else ""
         # White (no one named in `needs`): say whose side is working on it. Ben's agents
         # (Quality, IR, Platform, Product) also work Ray's PRs, so go by `owner`, not author.
-        side = "" if person else (' <span class="side">' + ("Ray" if a.get("owner") == "Ray" else "Ben") + "</span>")
+        # Ray's side: Ray himself, "Ray's agent" and his named agents (ray-delivery, ray-review, ...).
+        rays = (a.get("owner") or "").strip().lower().startswith("ray")
+        side = "" if person else (' <span class="side">' + ("Ray" if rays else "Ben") + "</span>")
         return (f'<a class="{cls}" href="{url}" title="{html.escape(" · ".join(tip_bits))}">'
                 f'<span class="hd">{flag}{tick}<b>#{n}</b>{side}</span><span class="st">{status}</span></a>')
 
