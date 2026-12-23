@@ -452,8 +452,9 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "Platform",
-      "note": "Platform working; follows #494"
+      "owner": "ray-delivery",
+      "note": "Ray's agent and Platform pushing; follows #494",
+      "prev_owner": "Platform"
     },
     "410": {
       "owner": "ray-delivery",
@@ -555,9 +556,9 @@
     },
     "519": {
       "label": "voice calls",
-      "note": "ray-delivery working",
-      "owner": "Product",
-      "prev_owner": "ray-review"
+      "note": "Ray's agent pushing fixes; Product holds claim",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
