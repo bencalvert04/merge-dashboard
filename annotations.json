@@ -366,9 +366,9 @@
     },
     "474": {
       "label": "minted keys",
-      "owner": "Platform",
+      "owner": "ray-delivery",
       "note": "Ray's agent pushing fixes; Platform waiting on review",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "Platform"
     },
     "476": {
       "label": "org closures",
