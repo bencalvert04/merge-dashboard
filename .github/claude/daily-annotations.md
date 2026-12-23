@@ -12,10 +12,7 @@ Rules:
 2. The board is the whole product implementation; it is finished when everything is green.
    Never drop merged PRs: keep them where they are (they show green). Drop only PRs that were
    closed without merging, from the lanes and from `prs`.
-   Lane entries may also be planned work with no PR yet, written as objects
-   `{"plan": "short label", "owner": "...", "issue": N}` (`issue` optional). Keep them. When an open
-   PR clearly implements one (same issue in its title or body, or same label and owner), replace the
-   object with the PR number in the same position.
+   Remove any planned-work objects (`{"plan": ...}`) from the lanes; the board lists real PRs only.
 3. Place every open PR that is in no lane:
    - PRs that add migrations go in the wave and lane for migrations, ordered by their lowest
      migration number (lower merges first).
