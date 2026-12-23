@@ -558,9 +558,9 @@
     },
     "519": {
       "label": "voice calls",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
-      "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "note": "No one working; waiting on Ray's review",
+      "owner": "Product",
+      "needs": "Ray to review"
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
