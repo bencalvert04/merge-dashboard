@@ -378,8 +378,8 @@
     },
     "477": {
       "label": "key changes",
-      "owner": "Platform",
-      "note": "fixes pushed; ray-review re-checking; after #476",
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; after #476",
       "prev_owner": "Platform"
     },
     "430": {
@@ -454,9 +454,9 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "ray-delivery",
-      "note": "Ray's agent and Platform pushing; follows #494",
-      "prev_owner": "Platform"
+      "owner": "Platform",
+      "note": "Platform pushing fixes; follows #494",
+      "prev_owner": "ray-delivery"
     },
     "410": {
       "owner": "ray-delivery",
