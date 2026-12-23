@@ -223,7 +223,7 @@
     },
     "193": {
       "label": "contacts",
-      "note": "ray-delivery working",
+      "note": "Quality working",
       "owner": "Quality",
       "prev_owner": "Quality"
     },
@@ -413,7 +413,7 @@
     },
     "448": {
       "label": "decision docs",
-      "note": "ray-delivery done",
+      "note": "ray-delivery working",
       "owner": "Platform",
       "prev_owner": "ray-delivery"
     },
@@ -432,7 +432,7 @@
     "484": {
       "label": "23 Dec decisions (docs)",
       "owner": "Product",
-      "note": "ray-delivery done",
+      "note": "ray-delivery working",
       "prev_owner": "ray-delivery"
     },
     "203": {
@@ -550,7 +550,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "fixes",
+      "note": "ray-delivery working",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
