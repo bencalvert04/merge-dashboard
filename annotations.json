@@ -408,7 +408,7 @@
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "Platform fixing a must-fix from review",
+      "note": "Platform: must-fix pushed, independent check running",
       "prev_owner": "ray-delivery"
     },
     "448": {
@@ -448,7 +448,7 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "Platform: review fix, then delta review",
+      "note": "Platform: review fixes pushed, check running",
       "prev_owner": "ray-delivery"
     },
     "495": {
