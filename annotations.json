@@ -361,7 +361,7 @@
       "label": "minted keys",
       "needs": "Ray to approve",
       "owner": "Platform",
-      "note": "merging main; must merge before R1"
+      "note": "waiting for review; must merge before R1"
     },
     "476": {
       "label": "org closures",
@@ -379,7 +379,7 @@
       "label": "sign-up guard",
       "needs": "Ray to approve",
       "owner": "Platform",
-      "note": "merging main; sign-up caps stack on it"
+      "note": "waiting for review; sign-up caps stack on it"
     },
     "450": {
       "label": "platform user",
@@ -391,7 +391,7 @@
       "label": "superadmin",
       "needs": "Ray to approve",
       "owner": "Platform",
-      "note": "merging main to clear conflicts"
+      "note": "waiting for review"
     },
     "487": {
       "label": "local stack",
