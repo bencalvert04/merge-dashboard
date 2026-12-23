@@ -181,7 +181,8 @@
             512,
             514,
             508,
-            516
+            516,
+            519
           ]
         }
       ]
@@ -538,6 +539,11 @@
     "516": {
       "label": "contacts API",
       "note": "after #193",
+      "owner": "Product"
+    },
+    "519": {
+      "label": "voice calls",
+      "note": "after #202",
       "owner": "Product"
     }
   },
