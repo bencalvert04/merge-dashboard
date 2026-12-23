@@ -280,7 +280,7 @@
     "413": {
       "label": "stuck text",
       "owner": "ray-delivery",
-      "note": "ray-delivery working; Quality reviewing"
+      "note": "Quality requested changes; Ray-side fixes due"
     },
     "228": {
       "label": "US + DC only",
@@ -551,9 +551,9 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "no one working; Ray's review comments open",
-      "owner": "Product",
-      "prev_owner": "ray-delivery"
+      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "519": {
       "label": "voice calls",
