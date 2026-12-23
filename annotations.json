@@ -359,9 +359,10 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "ray-delivery working: main merge",
-      "prev_owner": "IR",
-      "owner": "ray-delivery"
+      "note": "no one working; waiting on Ben to approve",
+      "prev_owner": "ray-delivery",
+      "owner": "ray-review",
+      "needs": "Ben to approve"
     },
     "474": {
       "label": "minted keys",
@@ -412,10 +413,9 @@
     },
     "448": {
       "label": "decision docs",
-      "note": "main merged; waiting on Ray to approve",
+      "note": "merged",
       "owner": "Platform",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to approve"
+      "prev_owner": "ray-delivery"
     },
     "475": {
       "label": "closure check",
