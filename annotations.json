@@ -390,7 +390,7 @@
     "430": {
       "label": "sign-up guard",
       "owner": "Platform",
-      "note": "review",
+      "note": "Ray's agent working",
       "prev_owner": "Platform",
       "needs": "Ray review"
     },
