@@ -387,7 +387,7 @@
     "430": {
       "label": "sign-up guard",
       "owner": "Platform",
-      "note": "ray-delivery working",
+      "note": "Ray's agent working",
       "prev_owner": "Platform"
     },
     "450": {
@@ -559,7 +559,7 @@
     },
     "519": {
       "label": "voice calls",
-      "note": "ray-review working",
+      "note": "ray-delivery working",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
