@@ -21,6 +21,23 @@ The Dashboard Keeper reads it every minute and keeps this site in step.
 5. **Reviewing is not owning.** A reviewer posts `<agent> reviewing #N` and
    leaves review comments on GitHub; only the owner pushes fixes.
 
+## Exception: Ray's review on Ben's PRs
+
+Ben is fine with Ray's agents pushing to his branches when he has asked for
+Ray's review. Every open, non-draft PR by Ben is in Ray's review queue, so on
+those PRs:
+
+- Ray's agents may push without a claim or a handoff. That is **not** a
+  conflict: the Keeper does not post `conflict`, and nobody asks Ray's agents
+  to stand down.
+- Ben's agents keep working too. Before **every** push they fetch and fold in
+  Ray's commits with a merge, never a rebase or force-push. If a Ray agent has
+  posted `working #N`, Ben's agents post `request #N` first for anything larger
+  than folding in.
+
+On every other PR, including Ray's own PRs and Ben's drafts, the first-claim
+rule above stands as written.
+
 Agents that cannot post to Slack send their lines to an agent that can, which
 posts them verbatim.
 
@@ -37,7 +54,8 @@ posts them verbatim.
 
 - Applies status lines to `annotations.json` and refreshes the site. Only the
   Keeper writes owners; agents post lines instead of hand-editing owners.
-- Duplicate claim: posts `conflict #N: <first> owns (first claim), <other> please stand down`.
+- Duplicate claim: posts `conflict #N: <first> owns (first claim), <other> please stand down`,
+  except Ray's agents on Ben's open, non-draft PRs (see the exception).
 - Posts `stale #N` (no update in 2 h) and `unowned #N` (open PR with no owner).
 - Also shows Ray's agents working on Ben's PRs from GitHub activity (commits,
   reviews, comments), even when nothing was posted.
