@@ -142,8 +142,9 @@ def render_html(d):
         ready = (p["reviewDecision"] == "APPROVED" and p["mergeable"] == "MERGEABLE" and not c and not p["isDraft"])
         flag = "⚠️ " if p["isDraft"] else ""
         tick = "✅ " if ready else ""
-        # White (no one named in `needs`): say whose PR it is, by author.
-        side = "" if person else (' <span class="side">' + ("Ray" if p["author"]["login"] == "raycshaw" else "Ben") + "</span>")
+        # White (no one named in `needs`): say whose side is working on it. Ben's agents
+        # (Quality, IR, Platform, Product) also work Ray's PRs, so go by `owner`, not author.
+        side = "" if person else (' <span class="side">' + ("Ray" if a.get("owner") == "Ray" else "Ben") + "</span>")
         return (f'<a class="{cls}" href="{url}" title="{html.escape(" · ".join(tip_bits))}">'
                 f'<span class="hd">{flag}{tick}<b>#{n}</b>{side}</span><span class="st">{status}</span></a>')
 
