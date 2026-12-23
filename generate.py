@@ -142,8 +142,10 @@ def render_html(d):
         ready = (p["reviewDecision"] == "APPROVED" and p["mergeable"] == "MERGEABLE" and not c and not p["isDraft"])
         flag = "⚠️ " if p["isDraft"] else ""
         tick = "✅ " if ready else ""
+        # White (no one named in `needs`): say whose PR it is, by author.
+        side = "" if person else (' <span class="side">' + ("Ray" if p["author"]["login"] == "raycshaw" else "Ben") + "</span>")
         return (f'<a class="{cls}" href="{url}" title="{html.escape(" · ".join(tip_bits))}">'
-                f'<span class="hd">{flag}{tick}<b>#{n}</b></span><span class="st">{status}</span></a>')
+                f'<span class="hd">{flag}{tick}<b>#{n}</b>{side}</span><span class="st">{status}</span></a>')
 
     out = []
     # Planned-work entries ({"plan": ...}) are ignored everywhere: Ben, 23 Dec, they guess at next steps.
@@ -213,6 +215,7 @@ h3{margin:0 0 6px;font-size:13px}
 .ray{background:color-mix(in srgb,var(--destructive) 20%,transparent);border-color:var(--destructive)}
 .done{background:color-mix(in srgb,var(--success) 20%,transparent);border-color:var(--success)}
 .gone{opacity:.5}
+.side{font-weight:600;font-size:11px}
 .plan{border-style:dashed;background:transparent;color:var(--muted-foreground);opacity:.75}
 .plan .hd{font-size:11.5px}
 .prog{display:flex;align-items:center;gap:10px;margin:0 0 14px}
