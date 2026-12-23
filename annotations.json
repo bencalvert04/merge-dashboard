@@ -1,4 +1,5 @@
 {
+  "_public": "public page: no secrets, security details, customer, pricing or legal info",
   "_help": "Edited by the coordinators. Per PR: wave, lane, label, note, needs (a person + action, e.g. 'Ray to approve'; set => red), owner. Order within a lane = order in 'lanes'. Merged PRs turn green automatically; PRs missing here show under 'Not yet placed'.",
   "waves": [
     {
@@ -203,18 +204,19 @@
     },
     "353": {
       "label": "first-text limits",
-      "note": "testing merge with #358; then push",
+      "note": "Quality: merging on CI",
       "owner": "Quality"
     },
     "366": {
       "label": "account UUIDs",
-      "note": "after #353; UUID compile fixes",
+      "note": "Quality working: UUID fixes",
       "owner": "Quality"
     },
     "193": {
       "label": "contacts",
-      "note": "fixing conflicts + cubic threads",
-      "owner": "Product"
+      "note": "ready; blocked only on review",
+      "owner": "Product",
+      "needs": "Ray to approve"
     },
     "202": {
       "label": "Agent API",
@@ -256,12 +258,12 @@
     },
     "363": {
       "label": "sweep lock",
-      "note": "merging on CI",
+      "note": "merged",
       "owner": "Quality"
     },
     "411": {
       "label": "send leases",
-      "note": "after #363 and #404",
+      "note": "after #404; needs main merged",
       "owner": "Quality"
     },
     "413": {
@@ -271,12 +273,13 @@
     },
     "228": {
       "label": "US + DC only",
-      "note": "applying Ben's position",
-      "owner": "Quality"
+      "note": "ready; 2 rows await Ben",
+      "owner": "Quality",
+      "needs": "Ben to approve 2 rows"
     },
     "375": {
       "label": "NANPA list",
-      "note": "after #228",
+      "note": "after #228; header regen needed",
       "owner": "Quality"
     },
     "356": {
@@ -285,14 +288,14 @@
       "owner": "Quality"
     },
     "396": {
-      "label": "Playwright UTC",
+      "label": "merged",
       "owner": "IR",
-      "note": "merging (first of UI batch)"
+      "note": "merged"
     },
     "398": {
-      "label": "GrantUnavailable",
+      "label": "merged",
       "owner": "IR",
-      "note": "merging after #406"
+      "note": "merged"
     },
     "415": {
       "label": "project-key name",
@@ -300,19 +303,19 @@
       "owner": "IR"
     },
     "406": {
-      "label": "tailwind optional",
+      "label": "merged",
       "owner": "IR",
-      "note": "merging after #376"
+      "note": "merged"
     },
     "391": {
       "label": "superadmin parity",
       "owner": "IR",
-      "note": "merges last, after #398"
+      "note": "fresh check, then merge"
     },
     "376": {
-      "label": "dashboard storage",
+      "label": "merged",
       "owner": "IR",
-      "note": "merging after #396"
+      "note": "merged"
     },
     "386": {
       "label": "merged",
@@ -359,13 +362,13 @@
       "label": "org closures",
       "needs": "Ray to approve",
       "owner": "Platform",
-      "note": "fixing cubic comments"
+      "note": "waiting for review"
     },
     "477": {
       "label": "key changes",
       "needs": "Ray to approve",
       "owner": "Platform",
-      "note": "fixing cubic comments; after #476"
+      "note": "waiting for review; after #476"
     },
     "430": {
       "label": "sign-up guard",
@@ -398,7 +401,7 @@
     },
     "448": {
       "label": "decision docs",
-      "note": "one doc correction, then final review",
+      "note": "final review running",
       "owner": "Platform"
     },
     "475": {
@@ -489,7 +492,7 @@
     }
   },
   "upcoming": [
-    "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2→W1→W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
+    "Platform, still local: R1 authorization routes (review pending) and the lanes stacked on it (W15, W16, W18, W26, W24, dashboard D/W23/W25), W2\u2192W1\u2192W9 and W3 on billing holds, W13 sign-up caps (after #430), delete-org wallet guard, MVP access-key sign-in.",
     "Product, opening soon: erasure, groups, KYC, policy, SMS core, storage, surfaces, voice, contacts. Their user-facing changes come to Ben as one batch."
   ]
 }

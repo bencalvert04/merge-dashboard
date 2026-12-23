@@ -1,0 +1,67 @@
+# Every morning, Claude rebuilds annotations.json for the new day, then the page is refreshed.
+# Needs: repo secrets DIGITS_READ_TOKEN and CLAUDE_CODE_OAUTH_TOKEN.
+name: daily-annotations
+
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 06:00 MST
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit annotations.json
+  actions: write    # dispatch the refresh workflow (a GITHUB_TOKEN push does not trigger it)
+
+concurrency:
+  group: annotations
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    # Off until the secrets (and Pages) exist: set repo variable DASHBOARD_ENABLED=true.
+    if: vars.DASHBOARD_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Denver
+    steps:
+      - uses: actions/checkout@v4
+
+      # Claude never gets the daytona/digits token: PR state is fetched here, into a file.
+      - name: Fetch PR state
+        env:
+          GH_TOKEN: ${{ secrets.DIGITS_READ_TOKEN }}
+        run: python3 .github/claude/prefetch.py > "$RUNNER_TEMP/prs.json"
+
+      - name: Load prompt
+        id: prompt
+        run: |
+          {
+            echo 'text<<EOF_PROMPT'
+            sed "s|{{PRS_JSON}}|$RUNNER_TEMP/prs.json|g; s|{{TODAY}}|$(date +%F)|g" .github/claude/daily-annotations.md
+            echo 'EOF_PROMPT'
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.prompt.outputs.text }}
+          claude_args: |
+            --permission-mode default
+            --allowedTools Read,Edit,Write
+
+      - name: Check, commit and push
+        run: |
+          git diff --quiet -- annotations.json && { echo "no changes"; exit 0; }
+          python3 -c 'import json; json.load(open("annotations.json"))'
+          python3 -c 'import sys,json; sys.path.insert(0,"."); import generate; h=generate.secret_hits(open("annotations.json").read()); sys.exit(f"secret pattern {h}" if h else 0)'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "annotations: daily rebuild $(date +%F)" -- annotations.json
+          git pull --rebase
+          git push
+
+      - name: Refresh the page
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run refresh.yml --repo "$GITHUB_REPOSITORY" --ref main

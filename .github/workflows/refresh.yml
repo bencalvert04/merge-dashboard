@@ -1,0 +1,75 @@
+# Rebuild the public dashboard page and publish it to GitHub Pages.
+# Needs: repo secret DIGITS_READ_TOKEN (read access to daytona/digits pull requests),
+#        Settings > Pages > Source = GitHub Actions (needs GitHub Pro or above for a private repo).
+name: refresh
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub may delay or drop scheduled runs under load
+  push:
+    branches: [main]
+    paths: [annotations.json, generate.py, .github/workflows/refresh.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Off until the secrets (and Pages) exist: set repo variable DASHBOARD_ENABLED=true.
+    if: vars.DASHBOARD_ENABLED == 'true'
+    # One job, so each run bills one rounded-up minute; 1-vCPU runner is the cheapest.
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      TZ: America/Denver   # "merged today" and "Updated" follow Ben's local day
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ensure gh and python3
+        run: |
+          command -v python3
+          if ! command -v gh >/dev/null; then
+            v=2.63.2
+            curl -fsSL "https://github.com/cli/cli/releases/download/v${v}/gh_${v}_linux_amd64.tar.gz" | tar -xz -C "$RUNNER_TEMP"
+            echo "$RUNNER_TEMP/gh_${v}_linux_amd64/bin" >> "$GITHUB_PATH"
+          fi
+
+      - name: Restore migration cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache.json
+          key: migrations-${{ github.run_id }}
+          restore-keys: migrations-
+
+      - name: Validate annotations.json
+        run: python3 -c 'import json; json.load(open("annotations.json"))'
+
+      - name: Generate the public page
+        env:
+          GH_TOKEN: ${{ secrets.DIGITS_READ_TOKEN }}
+        # --public fails the run (nothing deployed) if a note matches a secret pattern
+        run: python3 generate.py --public
+
+      - name: Save migration cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache.json
+          key: migrations-${{ github.run_id }}
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

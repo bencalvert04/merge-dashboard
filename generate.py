@@ -4,7 +4,10 @@
 Usage: generate.py [--theme | --markdown]
   (default)   writes index.html
   --theme     writes theme.html (T3 theme variables instead of fixed colours)
-  --markdown  writes README.md (the GitHub view of the same waves and lanes)
+  --markdown  writes dashboard.md (unused; kept for reference)
+  --public    writes site/index.html for the public GitHub Pages site: only PR numbers, links,
+              waves, lanes, colours and the status line; hover shows the PR title and a short note.
+              Exits non-zero without writing if annotations or the page match a secret pattern.
 Files are written next to this file. GitHub data comes from `gh`; migration
 numbers are cached per head sha in .cache.json.
 """
@@ -14,6 +17,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = "daytona/digits"
 THEME = "--theme" in sys.argv
 MARKDOWN = "--markdown" in sys.argv
+PUBLIC = "--public" in sys.argv
+# Obvious credential shapes that must never reach the public page.
+SECRET_RE = re.compile(r"ghp_|gho_|ghs_|github_pat_|\bsk-[A-Za-z0-9]|-----BEGIN|\bdgt[a-z]*_[A-Za-z0-9]")
+
+
+def secret_hits(text):
+    return sorted({m.group(0)[:6] for m in SECRET_RE.finditer(text)})
 
 
 def gh(args):
@@ -96,7 +106,7 @@ def render_html(d):
             return ""
         tip_bits = [p["title"]]
         if a.get("note"):
-            tip_bits.append(a["note"])
+            tip_bits.append(a["note"] if not PUBLIC or len(a["note"]) <= 80 else a["note"][:78] + "…")
         if p["mergeable"] == "CONFLICTING":
             tip_bits.append("conflicts with its base")
         c = ci(p)
@@ -109,11 +119,14 @@ def render_html(d):
         if person:
             cls += " ray"
             status = f"{html.escape(who)} · <strong>waiting on {html.escape(person)}</strong>"
-            tip_bits.insert(1, "needs " + a["needs"])
+            if not PUBLIC:
+                tip_bits.insert(1, "needs " + a["needs"])
         elif a.get("owner") == "Ray":
             status = "Ray"
         else:
             status = f"{html.escape(who)} working"
+        if PUBLIC:
+            tip_bits = tip_bits[:2]  # title + short note only
         ready = (p["reviewDecision"] == "APPROVED" and p["mergeable"] == "MERGEABLE" and not c and not p["isDraft"])
         flag = "⚠️ " if p["isDraft"] else ""
         tick = "✅ " if ready else ""
@@ -125,7 +138,8 @@ def render_html(d):
     if asks:
         out.append('<div class="asks"><h3>Waiting on people</h3>')
         for who in sorted(asks):
-            items = ", ".join(f'<a href="https://github.com/{REPO}/pull/{n}">#{n}</a> ({html.escape(x.split(" ", 1)[1])})'
+            items = ", ".join(f'<a href="https://github.com/{REPO}/pull/{n}">#{n}</a>'
+                              + ("" if PUBLIC else f' ({html.escape(x.split(" ", 1)[1])})')
                               for n, x in sorted(asks[who]))
             out.append(f'<div class="row"><span class="lane"><b>{html.escape(who)}</b> · {len(asks[who])}</span><span>{items}</span></div>')
         out.append("</div>")
@@ -144,7 +158,7 @@ def render_html(d):
     if stray:
         out.append('<div class="wave"><h3>Not yet placed (new PRs: a coordinator should add them to annotations.json)</h3><div class="row">'
                    + "".join(chip(n) for n in stray) + "</div></div>")
-    if ann.get("upcoming"):
+    if ann.get("upcoming") and not PUBLIC:
         out.append('<div class="wave"><h3>Coming next</h3>' + "".join(f"<p>{html.escape(u)}</p>" for u in ann["upcoming"]) + "</div>")
 
     json.dump(cache, open(cache_path, "w"))
@@ -193,7 +207,14 @@ h3{margin:0 0 6px;font-size:13px}
 </div>
 {''.join(out)}
 </body></html>"""
-    name = "theme.html" if THEME else "index.html"
+    if PUBLIC:
+        hits = secret_hits(json.dumps(ann, ensure_ascii=False) + page)
+        if hits:
+            sys.exit(f"refusing to publish: annotations or page match secret patterns {hits}")
+        os.makedirs(os.path.join(HERE, "site"), exist_ok=True)
+        name = os.path.join("site", "index.html")
+    else:
+        name = "theme.html" if THEME else "index.html"
     open(os.path.join(HERE, name), "w").write(page)
     print(os.path.join(HERE, name))
 
@@ -274,10 +295,10 @@ def render_markdown(d):
             "- Keep it valid JSON. An invalid file is not picked up.",
             "- Edit only your own PRs' entries under `prs`.",
             "- Use `needs` only when a PR is waiting on a named person, e.g. `\"Ben to approve\"`.",
-            "- This README is generated; edits to it are overwritten.", ""]
+            "- This file is generated; edits to it are overwritten.", ""]
 
     json.dump(cache, open(d["cache_path"], "w"))
-    path = os.path.join(HERE, "README.md")
+    path = os.path.join(HERE, "dashboard.md")
     open(path, "w").write("\n".join(out))
     print(path)
 

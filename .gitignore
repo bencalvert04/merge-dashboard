@@ -5,3 +5,6 @@ index.html
 theme.html
 .sync.lock/
 .DS_Store
+site/
+dashboard.md
+__pycache__/
