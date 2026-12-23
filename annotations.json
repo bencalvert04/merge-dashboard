@@ -250,7 +250,7 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "ray-delivery working",
+      "note": "ray-delivery working — pushing fixes",
       "owner": "ray-delivery",
       "prev_owner": "ray-delivery"
     },
@@ -426,7 +426,7 @@
     "485": {
       "label": "carrier lifecycle",
       "owner": "Product",
-      "note": "ray-delivery working",
+      "note": "Ray's agent working",
       "prev_owner": "Product"
     },
     "484": {
