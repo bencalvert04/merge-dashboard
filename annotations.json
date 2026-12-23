@@ -180,7 +180,8 @@
             510,
             512,
             514,
-            508
+            508,
+            516
           ]
         }
       ]
@@ -531,6 +532,11 @@
     "514": {
       "label": "pairing and blocks",
       "note": "Product working",
+      "owner": "Product"
+    },
+    "516": {
+      "label": "contacts API",
+      "note": "after #193",
       "owner": "Product"
     }
   },
