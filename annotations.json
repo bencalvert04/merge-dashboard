@@ -252,9 +252,10 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "ray-delivery working",
+      "note": "no one working; ray-delivery claim stale",
       "owner": "ray-delivery",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "ray-delivery",
+      "needs": "Agent to pick up"
     },
     "365": {
       "label": "merged",
