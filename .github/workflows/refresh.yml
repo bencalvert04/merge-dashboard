@@ -5,7 +5,7 @@ name: refresh
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub may delay or drop scheduled runs under load
+    - cron: "3-58/5 * * * *"   # every 5 min, off the hour (GitHub drops more runs at :00); Ben wants <=15 min staleness
   push:
     branches: [main]
     paths: [annotations.json, generate.py, .github/workflows/refresh.yml]
