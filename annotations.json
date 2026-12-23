@@ -457,7 +457,7 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "merging #488 commits, adding pre-send charge"
+      "note": "ray-delivery working"
     },
     "495": {
       "label": "wallet client",
