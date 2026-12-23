@@ -272,7 +272,7 @@
     },
     "411": {
       "label": "send leases",
-      "note": "Quality working: fixing one failing test",
+      "note": "Quality working: merging once checks are green",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
@@ -545,7 +545,7 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "ray-delivery working",
+      "note": "ray-delivery working: cubic and review fixes",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
