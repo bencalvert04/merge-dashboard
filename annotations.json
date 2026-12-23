@@ -250,7 +250,8 @@
             485,
             484,
             493,
-            508
+            508,
+            510
           ]
         }
       ]
@@ -582,6 +583,11 @@
       "note": "Quality · waiting on Ray",
       "owner": "Quality",
       "needs": "Ray to approve"
+    },
+    "510": {
+      "label": "account verification",
+      "note": "Product working",
+      "owner": "Product"
     }
   },
   "upcoming": [
