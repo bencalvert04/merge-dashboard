@@ -506,7 +506,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "ray-delivery",
-      "note": "Ray's agent working; Platform waiting on review",
+      "note": "Ray's agent fixing and reviewing; Platform waiting",
       "prev_owner": "Platform"
     },
     "508": {
