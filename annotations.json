@@ -252,7 +252,7 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "Ben approved; no one working; owner to merge",
+      "note": "Ray's agent merging main after approval",
       "owner": "ray-delivery",
       "prev_owner": "ray-delivery"
     },
@@ -512,10 +512,9 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "no one working; waiting on Ray's review",
-      "owner": "Product",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to review"
+      "note": "Ray's agent working; Product waiting on review",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "509": {
       "label": "faster test databases",
@@ -525,16 +524,15 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent merged main; Product waiting on review",
+      "note": "Ray's agent working; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
     "512": {
       "label": "policy levers",
-      "note": "no one working; waiting on Ray's review",
-      "owner": "Product",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to review"
+      "note": "Ray's agent working; Product waiting on review",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "513": {
       "label": "group texts",
