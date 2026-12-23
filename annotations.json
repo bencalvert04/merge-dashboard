@@ -402,8 +402,7 @@
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "no one working; waiting on Ray's review",
-      "needs": "Ray to review"
+      "note": "Platform applying sign-in settings after #524"
     },
     "488": {
       "label": "billing holds",
