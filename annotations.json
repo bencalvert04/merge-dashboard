@@ -265,8 +265,99 @@
             485,
             484,
             493,
-            508,
-            510
+            {
+              "plan": "groups",
+              "owner": "Product",
+              "issue": 46
+            },
+            510,
+            {
+              "plan": "policy levers",
+              "owner": "Product",
+              "issue": 181
+            },
+            {
+              "plan": "SMS core",
+              "owner": "Product"
+            },
+            {
+              "plan": "retention classes",
+              "owner": "Product",
+              "issue": 175
+            },
+            {
+              "plan": "voice",
+              "owner": "Product",
+              "issue": 420
+            },
+            {
+              "plan": "contacts",
+              "owner": "Product",
+              "issue": 124
+            },
+            508
+          ]
+        },
+        {
+          "name": "Integration (after lanes)",
+          "prs": [
+            {
+              "plan": "number orders",
+              "owner": "Product",
+              "issue": 434
+            },
+            {
+              "plan": "new-account wiring",
+              "owner": "Product"
+            },
+            {
+              "plan": "ops command",
+              "owner": "Product",
+              "issue": 432
+            },
+            {
+              "plan": "release-warning email",
+              "owner": "Product"
+            },
+            {
+              "plan": "23 Dec decisions",
+              "owner": "Product"
+            },
+            {
+              "plan": "reassign check",
+              "owner": "Product",
+              "issue": 184
+            }
+          ]
+        },
+        {
+          "name": "Untriaged",
+          "prs": [
+            {
+              "plan": "carrier reconcile",
+              "owner": "Product",
+              "issue": 170
+            },
+            {
+              "plan": "carrier conformance",
+              "owner": "Product",
+              "issue": 171
+            },
+            {
+              "plan": "MCP send retry",
+              "owner": "Product",
+              "issue": 211
+            },
+            {
+              "plan": "held purpose + codes",
+              "owner": "Product",
+              "issue": 152
+            },
+            {
+              "plan": "delivery reports",
+              "owner": "Product",
+              "issue": 162
+            }
           ]
         }
       ]
