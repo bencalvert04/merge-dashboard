@@ -183,7 +183,7 @@ def render_html(d):
     now = dt.datetime.now().astimezone().strftime("%a %d %b, %H:%M %Z")
     root = "" if THEME else (":root{--font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-mono:ui-monospace,Menlo,monospace;"
                              "--muted-foreground:#6b7280;--foreground:#111827;--border:#d1d5db;--card:#fff;--destructive:#dc2626;--success:#16a34a}"
-                             "body{padding:24px;max-width:1100px;background:#f9fafb;color:#111827}")
+                             "body{padding:24px;background:#f9fafb;color:#111827}")
     style = root + """
 body{margin:0;font-family:var(--font-sans);font-size:13px}
 a{color:inherit;text-decoration:none}
