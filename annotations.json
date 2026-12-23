@@ -563,7 +563,7 @@
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "needs": "Ray to approve",
+      "needs": "Ray to review",
       "owner": "Platform",
       "note": "waiting for review"
     }
