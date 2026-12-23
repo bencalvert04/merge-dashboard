@@ -6,6 +6,7 @@ Updated Wed 23 Dec, 11:36 MST, refreshes about every 5 min. 33 open · 30 merged
 
 ## Waiting on people
 
+- **Ben** (1): [#380](https://github.com/daytona/digits/pull/380) (to approve 1 new error string)
 - **Ray** (11): [#195](https://github.com/daytona/digits/pull/195) (to approve), [#202](https://github.com/daytona/digits/pull/202) (to resolve conflicts (or OK us doing it)), [#430](https://github.com/daytona/digits/pull/430) (to approve), [#450](https://github.com/daytona/digits/pull/450) (to approve), [#473](https://github.com/daytona/digits/pull/473) (to approve), [#474](https://github.com/daytona/digits/pull/474) (to approve), [#476](https://github.com/daytona/digits/pull/476) (to approve), [#477](https://github.com/daytona/digits/pull/477) (to approve), [#484](https://github.com/daytona/digits/pull/484) (to approve), [#485](https://github.com/daytona/digits/pull/485) (to approve), [#488](https://github.com/daytona/digits/pull/488) (to approve)
 
 ## Wave 1: Ray's MVP list (migrations land in number order)
@@ -29,7 +30,7 @@ Updated Wed 23 Dec, 11:36 MST, refreshes about every 5 min. 33 open · 30 merged
 | Agent API | 🟡 conflicts | [#193](https://github.com/daytona/digits/pull/193) | contacts | Product | fixing conflicts + cubic threads |  | CI running |  |
 | Agent API | 🔴 conflicts, approved, stacked on t3/contacts-124-refresh | [#202](https://github.com/daytona/digits/pull/202) | Agent API | Product | 7 conflicts; Ray to resolve or OK us | **Ray to resolve conflicts (or OK us doing it)** |  | 00031–00034 |
 | Agent API | ⚪ stacked on t3/agent-api-126-session | [#371](https://github.com/daytona/digits/pull/371) | key auth | Quality | after #202 |  |  |  |
-| Storage keys | 🟡 | [#380](https://github.com/daytona/digits/pull/380) | hold copies | Quality | fixing; new error string to Ben |  | CI running | 00035 |
+| Storage keys | 🔴 | [#380](https://github.com/daytona/digits/pull/380) | hold copies | Quality | ready; 1 error string awaits Ben | **Ben to approve 1 new error string** | CI running | 00035 |
 | Storage keys | ⚪ stacked on claude/173-held-evidence | [#414](https://github.com/daytona/digits/pull/414) | hold batches | IR | waits on #380 (Quality) |  |  |  |
 | Storage keys | 🔴 conflicts | [#195](https://github.com/daytona/digits/pull/195) | Postgres keys | Product | ready; rebuild holds after #380 | **Ray to approve** |  |  |
 | Number keys | 🟢 merged | [#365](https://github.com/daytona/digits/pull/365) | merged | IR | merged |  |  |  |
