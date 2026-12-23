@@ -407,9 +407,9 @@
     },
     "488": {
       "label": "billing holds",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review",
-      "prev_owner": "Platform"
+      "owner": "Platform",
+      "note": "Platform reviewing Ray's latest commits",
+      "prev_owner": "ray-delivery"
     },
     "448": {
       "label": "decision docs",
@@ -448,9 +448,8 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "no one working; waiting on Ray's review",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to review"
+      "note": "Platform: review fix, then delta review",
+      "prev_owner": "ray-delivery"
     },
     "495": {
       "label": "wallet client",
