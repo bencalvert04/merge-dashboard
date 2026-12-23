@@ -174,7 +174,8 @@
           "prs": [
             485,
             484,
-            493
+            493,
+            508
           ]
         }
       ]
@@ -495,6 +496,11 @@
       "needs": "Ray to approve",
       "owner": "Platform",
       "note": "waiting for review"
+    },
+    "508": {
+      "label": "CLI and SDKs",
+      "note": "after #202",
+      "owner": "Product"
     }
   },
   "upcoming": [
