@@ -509,7 +509,8 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "Platform fixing cubic comments, merging main"
+      "note": "No one working; waiting on Ray's review",
+      "needs": "Ray to review"
     },
     "508": {
       "label": "CLI and SDKs",
