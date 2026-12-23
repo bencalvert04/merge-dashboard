@@ -407,9 +407,9 @@
     },
     "488": {
       "label": "billing holds",
-      "owner": "Platform",
-      "note": "Ray's agent pushing; ray-review re-checking",
-      "prev_owner": "ray-delivery"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Platform waiting",
+      "prev_owner": "Platform"
     },
     "448": {
       "label": "decision docs",
@@ -531,7 +531,7 @@
     },
     "512": {
       "label": "policy levers",
-      "note": "Ray's agent pushing fixes; Product waiting",
+      "note": "Ray's agent pushing; ray-review re-checking",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -543,16 +543,15 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "Ray's agent working",
-      "owner": "Product",
-      "prev_owner": "ray-review"
+      "note": "Ray's agent pushing fixes; Product waiting",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "516": {
       "label": "contacts API",
-      "note": "Product waiting on Ray",
+      "note": "Ray reviewing; Product waiting on review",
       "owner": "Product",
-      "prev_owner": "ray-review",
-      "needs": "Ray to review"
+      "prev_owner": "ray-review"
     },
     "519": {
       "label": "voice calls",
