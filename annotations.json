@@ -209,7 +209,7 @@
     },
     "366": {
       "label": "account UUIDs",
-      "note": "Quality working: UUID fixes",
+      "note": "Quality: ready, merges after #353",
       "owner": "Quality"
     },
     "193": {
@@ -273,13 +273,12 @@
     },
     "228": {
       "label": "US + DC only",
-      "note": "ready; 2 rows await Ben",
-      "owner": "Quality",
-      "needs": "Ben to approve 2 rows"
+      "note": "Quality: merging on CI",
+      "owner": "Quality"
     },
     "375": {
       "label": "NANPA list",
-      "note": "after #228; header regen needed",
+      "note": "Quality: ready, merges after #228",
       "owner": "Quality"
     },
     "356": {
@@ -308,9 +307,9 @@
       "note": "merged"
     },
     "391": {
-      "label": "superadmin parity",
+      "label": "merged",
       "owner": "IR",
-      "note": "fresh check, then merge"
+      "note": "merged"
     },
     "376": {
       "label": "merged",
