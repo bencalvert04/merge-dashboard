@@ -369,32 +369,36 @@
     "474": {
       "label": "minted keys",
       "owner": "Platform",
-      "note": "Ray's agent working",
-      "prev_owner": "ray-delivery"
+      "note": "review; merge first, R1 depends on it",
+      "prev_owner": "ray-delivery",
+      "needs": "Ray review"
     },
     "476": {
       "label": "org closures",
-      "needs": "Ray to review",
+      "needs": "Ray review",
       "owner": "Platform",
-      "note": "waiting for review"
+      "note": "review"
     },
     "477": {
       "label": "key changes",
       "owner": "Platform",
-      "note": "ray-delivery done: fixes pushed, CI green",
-      "prev_owner": "Platform"
+      "note": "review; after #476",
+      "prev_owner": "Platform",
+      "needs": "Ray review"
     },
     "430": {
       "label": "sign-up guard",
       "owner": "Platform",
-      "note": "Ray's agent working",
-      "prev_owner": "Platform"
+      "note": "review",
+      "prev_owner": "Platform",
+      "needs": "Ray review"
     },
     "450": {
       "label": "platform user",
       "owner": "Platform",
-      "note": "ray-delivery working",
-      "prev_owner": "ray-delivery"
+      "note": "review",
+      "prev_owner": "ray-delivery",
+      "needs": "Ray review"
     },
     "473": {
       "label": "superadmin",
@@ -404,24 +408,26 @@
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "waiting for review; merges after R1",
-      "needs": "Ray to review"
+      "note": "review",
+      "needs": "Ray review"
     },
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "ray-review working",
-      "prev_owner": "ray-delivery"
+      "note": "review; W3 and W9 stack on it",
+      "prev_owner": "ray-delivery",
+      "needs": "Ray review"
     },
     "448": {
       "label": "decision docs",
-      "note": "ray-delivery working",
+      "note": "review",
       "owner": "Platform",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "ray-delivery",
+      "needs": "Ray review"
     },
     "475": {
       "label": "closure check",
-      "note": "held until Ray's wave 1 lands",
+      "note": "held until Ray's wave-1 PRs land",
       "owner": "Platform",
       "needs": "Ray his wave-1 PRs to land first"
     },
@@ -452,12 +458,12 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "fixing bot comments; after #488"
+      "note": "merging #488 commits, adding pre-send charge"
     },
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "fixing bot comments; after #494"
+      "note": "follows #494"
     },
     "410": {
       "owner": "ray-delivery",
@@ -511,9 +517,9 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "needs": "Ray to review",
+      "needs": "Ray review",
       "owner": "Platform",
-      "note": "waiting for review"
+      "note": "review"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -565,9 +571,9 @@
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "needs": "Ray to review",
+      "needs": "Ray review",
       "owner": "Platform",
-      "note": "ray-delivery working"
+      "note": "Ray's agent working"
     }
   },
   "upcoming": [
