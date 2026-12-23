@@ -381,7 +381,7 @@
     "477": {
       "label": "key changes",
       "owner": "Platform",
-      "note": "ray-delivery working",
+      "note": "ray-delivery done: fixes pushed, CI green",
       "prev_owner": "Platform"
     },
     "430": {
