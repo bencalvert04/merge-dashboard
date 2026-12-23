@@ -511,9 +511,8 @@
     },
     "509": {
       "label": "faster test databases",
-      "note": "Quality · waiting on Ray",
-      "owner": "Quality",
-      "needs": "Ray to approve"
+      "note": "Quality: merging on CI",
+      "owner": "Quality"
     },
     "510": {
       "label": "account verification",
