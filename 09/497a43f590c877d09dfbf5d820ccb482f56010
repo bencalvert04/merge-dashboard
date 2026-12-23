@@ -1,0 +1,19 @@
+annotations.json
+  s_da473ccbae52b5::t_6faa956216af76 362-365,416,418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "09497a43f590c877d09dfbf5d820ccb482f56010",
+  "prompts": {},
+  "sessions": {
+    "s_da473ccbae52b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7b1129b9-39db-4de3-9b39-9450caeca9fe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
