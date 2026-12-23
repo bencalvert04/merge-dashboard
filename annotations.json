@@ -411,7 +411,7 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "ready; rebuild holds after #380",
+      "note": "Quality working: merge main",
       "needs": "Ray to approve",
       "owner": "Product"
     },
