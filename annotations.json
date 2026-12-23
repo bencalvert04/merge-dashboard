@@ -224,7 +224,7 @@
     },
     "193": {
       "label": "contacts",
-      "note": "ray-delivery working",
+      "note": "Quality done: merged",
       "owner": "Quality",
       "prev_owner": "Quality"
     },
@@ -273,10 +273,9 @@
     },
     "411": {
       "label": "send leases",
-      "note": "ray-review waiting",
+      "note": "Quality working: merging once checks green",
       "owner": "Quality",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to approve once CI is green"
+      "prev_owner": "ray-delivery"
     },
     "413": {
       "label": "stuck text",
@@ -366,7 +365,7 @@
     },
     "474": {
       "label": "minted keys",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "Ray's agent pushing fixes; Platform waiting on review",
       "prev_owner": "ray-delivery"
     },
@@ -378,19 +377,19 @@
     },
     "477": {
       "label": "key changes",
-      "owner": "ray-review",
+      "owner": "Platform",
       "note": "fixes pushed; ray-review re-checking; after #476",
       "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "Ray's agent pushing fixes; Platform waiting on review",
       "prev_owner": "Platform"
     },
     "450": {
       "label": "platform user",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "Ray's agent pushing fixes; Platform waiting on review",
       "prev_owner": "ray-delivery"
     },
@@ -407,7 +406,7 @@
     },
     "488": {
       "label": "billing holds",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "Ray's agent pushing; ray-review re-checking",
       "prev_owner": "ray-delivery"
     },
@@ -448,7 +447,7 @@
     },
     "494": {
       "label": "charge outbox",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "ray-delivery working; Platform holding pushes"
     },
     "495": {
@@ -543,15 +542,16 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "ray-delivery working: cubic and review fixes",
+      "note": "Ray's agent working",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent working",
+      "note": "Product waiting on Ray",
       "owner": "Product",
-      "prev_owner": "ray-review"
+      "prev_owner": "ray-review",
+      "needs": "Ray to review"
     },
     "519": {
       "label": "voice calls",
@@ -561,7 +561,7 @@
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "owner": "ray-delivery",
+      "owner": "Platform",
       "note": "ray-delivery security fix; ray-review re-checking"
     }
   },
