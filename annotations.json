@@ -363,8 +363,9 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "ray-delivery done: CI green",
-      "prev_owner": "IR"
+      "note": "ray-delivery working: main merge",
+      "prev_owner": "IR",
+      "owner": "ray-delivery"
     },
     "474": {
       "label": "minted keys",
