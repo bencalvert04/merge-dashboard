@@ -223,13 +223,13 @@
     },
     "193": {
       "label": "contacts",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Quality",
       "prev_owner": "Quality"
     },
     "202": {
       "label": "Agent API",
-      "note": "conflict merge",
+      "note": "ray-delivery working",
       "owner": "ray-delivery"
     },
     "371": {
@@ -250,8 +250,8 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "ray-delivery request",
-      "owner": "IR",
+      "note": "ray-delivery working",
+      "owner": "ray-delivery",
       "prev_owner": "ray-delivery"
     },
     "365": {
@@ -271,13 +271,13 @@
     },
     "411": {
       "label": "send leases",
-      "note": "ray-delivery request",
+      "note": "ray-delivery working",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
     "413": {
       "label": "stuck text",
-      "owner": "Quality",
+      "owner": "ray-delivery",
       "note": "after #411; clock fix pending",
       "needs": "Ray to say who fixes the failing test"
     },
@@ -360,14 +360,14 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "waiting on Ray's drop fix",
+      "note": "ray-delivery working",
       "owner": "ray-delivery",
       "prev_owner": "IR"
     },
     "474": {
       "label": "minted keys",
-      "owner": "Ray's agent",
-      "note": "ray-delivery request",
+      "owner": "Platform",
+      "note": "ray-delivery working",
       "prev_owner": "ray-delivery"
     },
     "476": {
@@ -378,20 +378,20 @@
     },
     "477": {
       "label": "key changes",
-      "owner": "ray-delivery",
-      "note": "ray-delivery request",
+      "owner": "Platform",
+      "note": "ray-delivery working",
       "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
-      "owner": "ray-delivery",
-      "note": "ray-delivery request",
+      "owner": "Platform",
+      "note": "ray-delivery working",
       "prev_owner": "Platform"
     },
     "450": {
       "label": "platform user",
-      "owner": "Ray's agent",
-      "note": "ray-delivery request",
+      "owner": "Platform",
+      "note": "ray-delivery working",
       "prev_owner": "ray-delivery"
     },
     "473": {
@@ -407,14 +407,14 @@
     },
     "488": {
       "label": "billing holds",
-      "owner": "Ray's agent",
-      "note": "ray-delivery request",
+      "owner": "Platform",
+      "note": "ray-delivery working",
       "prev_owner": "ray-delivery"
     },
     "448": {
       "label": "decision docs",
-      "note": "ray-delivery request",
-      "owner": "Ray's agent",
+      "note": "ray-delivery done",
+      "owner": "Platform",
       "prev_owner": "ray-delivery"
     },
     "475": {
@@ -425,14 +425,14 @@
     },
     "485": {
       "label": "carrier lifecycle",
-      "owner": "Ray's agent",
-      "note": "ray-delivery request",
+      "owner": "Product",
+      "note": "ray-delivery working",
       "prev_owner": "Product"
     },
     "484": {
       "label": "23 Dec decisions (docs)",
-      "owner": "Ray's agent",
-      "note": "ray-delivery request",
+      "owner": "Product",
+      "note": "ray-delivery done",
       "prev_owner": "ray-delivery"
     },
     "203": {
@@ -442,8 +442,8 @@
     },
     "493": {
       "label": "erasure",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "Product"
     },
     "494": {
@@ -514,8 +514,8 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "509": {
@@ -526,38 +526,38 @@
     },
     "510": {
       "label": "account verification",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "512": {
       "label": "policy levers",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "513": {
       "label": "group texts",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "ray-delivery request",
-      "owner": "ray-delivery",
+      "note": "ray-delivery working",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "516": {
       "label": "contacts API",
       "note": "fixes",
-      "owner": "ray-delivery",
+      "owner": "Product",
       "prev_owner": "ray-review"
     },
     "519": {
       "label": "voice calls",
       "note": "migration renumber",
-      "owner": "ray-delivery",
+      "owner": "Product",
       "prev_owner": "ray-review"
     }
   },
