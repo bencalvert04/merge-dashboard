@@ -66,8 +66,11 @@ def load():
     since = local_midnight.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     merged = gh(["pr", "list", "--repo", REPO, "--state", "merged", "--search", f"merged:>={since}", "--limit", "200",
                  "--json", "number,title,author,mergedAt"])
-    merged_nums = {p["number"] for p in merged}
-    merged_titles = {p["number"]: p["title"] for p in merged}
+    on_board = {x for w in ann["waves"] for lane in w["lanes"] for x in lane["prs"] if isinstance(x, int)}
+    older = gh(["pr", "list", "--repo", REPO, "--state", "merged", "--limit", "500", "--json", "number,title,mergedAt"])
+    board_merged = [p for p in older if p["number"] in on_board]
+    merged_nums = {p["number"] for p in merged} | {p["number"] for p in board_merged}
+    merged_titles = {p["number"]: p["title"] for p in merged + board_merged}
     notes = ann["prs"]
     return dict(ann=ann, cache=cache, cache_path=cache_path, open_prs=open_prs, merged=merged,
                 merged_nums=merged_nums, merged_titles=merged_titles, notes=notes)
@@ -83,7 +86,7 @@ def asks_by_person(d):
 
 
 def stray_prs(d):
-    placed = {n for w in d["ann"]["waves"] for lane in w["lanes"] for n in lane["prs"]}
+    placed = {n for w in d["ann"]["waves"] for lane in w["lanes"] for n in lane["prs"] if isinstance(n, int)}
     return sorted(n for n in d["open_prs"] if n not in placed)
 
 
@@ -96,6 +99,14 @@ def render_html(d):
            "Product": "Product coordinator", "Ray": "Ray"}
 
     def chip(n):
+        if isinstance(n, dict):  # planned work: {"plan": "label", "owner": "...", "issue": N}
+            who = WHO.get(n.get("owner", ""), n.get("owner", "") or "Not started")
+            iss = n.get("issue")
+            tag = "a" if iss else "span"
+            href = f' href="https://github.com/{REPO}/issues/{iss}"' if iss else ""
+            num = f"#{iss} " if iss else ""
+            return (f'<{tag} class="pr plan"{href} title="Planned, no PR yet"><span class="hd">{num}{html.escape(n.get("plan", ""))}</span>'
+                    f'<span class="st">Next · {html.escape(who)}</span></{tag}>')
         a = notes.get(str(n), {})
         who = WHO.get(a.get("owner", ""), a.get("owner", "") or "No owner")
         url = f"https://github.com/{REPO}/pull/{n}"
@@ -134,6 +145,13 @@ def render_html(d):
                 f'<span class="hd">{flag}{tick}<b>#{n}</b></span><span class="st">{status}</span></a>')
 
     out = []
+    items = [n for w in ann["waves"] for lane in w["lanes"] for n in lane["prs"]
+             if isinstance(n, dict) or n in open_prs or n in merged_nums]
+    done = sum(1 for n in items if not isinstance(n, dict) and n in merged_nums)
+    n_plan = sum(1 for n in items if isinstance(n, dict))
+    pct = round(100 * done / len(items)) if items else 0
+    out.append(f'<div class="prog"><div class="bar"><i style="width:{pct}%"></i></div>'
+               f'<span><b>{done} of {len(items)} done</b> · {len(items) - done - n_plan} open PRs · {n_plan} planned, no PR yet</span></div>')
     asks = asks_by_person(d)
     if asks:
         out.append('<div class="asks"><h3>Waiting on people</h3>')
@@ -147,7 +165,7 @@ def render_html(d):
     for w in ann["waves"]:
         out.append(f'<div class="wave"><h3>{html.escape(w["title"])}</h3>')
         for lane in w["lanes"]:
-            live = [n for n in lane["prs"] if n in open_prs or n in merged_nums]
+            live = [n for n in lane["prs"] if isinstance(n, dict) or n in open_prs or n in merged_nums]
             if not live:
                 continue
             chips = '<span class="ar">→</span>'.join(chip(n) for n in live) if w["id"] == "w1" else "".join(chip(n) for n in live)
@@ -193,6 +211,11 @@ h3{margin:0 0 6px;font-size:13px}
 .ray{background:color-mix(in srgb,var(--destructive) 20%,transparent);border-color:var(--destructive)}
 .done{background:color-mix(in srgb,var(--success) 20%,transparent);border-color:var(--success)}
 .gone{opacity:.5}
+.plan{border-style:dashed;background:transparent;color:var(--muted-foreground);opacity:.75}
+.plan .hd{font-size:11.5px}
+.prog{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.prog .bar{flex:0 0 240px;height:8px;border-radius:4px;background:var(--border);overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--success)}
 .ar{color:var(--muted-foreground)}
 .lane{font-size:11px;color:var(--muted-foreground);width:110px;flex:none;position:sticky;left:0;background:var(--background,#f9fafb);z-index:1;padding:4px 0;align-self:stretch;display:flex;align-items:center}
 """
@@ -201,9 +224,10 @@ h3{margin:0 0 6px;font-size:13px}
 <div class="top"><h2 style="margin:0">Digits merge dashboard</h2><small style="color:var(--muted-foreground)">Updated {now} · {len(open_prs)} open · {len(merged)} merged today</small></div>
 <div class="legend">
 <span><i class="sw" style="background:var(--destructive)"></i>Waiting on Ray or Ben</span>
-<span><i class="sw" style="background:var(--success)"></i>Merged today</span>
+<span><i class="sw" style="background:var(--success)"></i>Merged</span>
 <span><i class="sw" style="background:var(--card);border:1px solid var(--border)"></i>An agent is working on it</span>
-<span>⚠️ draft · ✅ approved, green and mergeable · → merges after · hover a PR for details · merged PRs clear at the end of the day</span>
+<span><i class="sw" style="border:1px dashed var(--muted-foreground)"></i>Next up, no PR yet</span>
+<span>⚠️ draft · ✅ approved, green and mergeable · → merges after · hover a PR for details · all green = done</span>
 </div>
 {''.join(out)}
 </body></html>"""
@@ -273,7 +297,7 @@ def render_markdown(d):
         out.append("")
 
     for w in d["ann"]["waves"]:
-        rows = [row(n, lane["name"]) for lane in w["lanes"] for n in lane["prs"] if n in open_prs or n in merged_nums]
+        rows = [row(n, lane["name"]) for lane in w["lanes"] for n in lane["prs"] if not isinstance(n, dict) and (n in open_prs or n in merged_nums)]
         if not rows:
             continue
         out += [f"## {md(w['title'])}", "", lane_head, *rows, ""]
