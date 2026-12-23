@@ -252,7 +252,7 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "Quality reviewing; ray-delivery waiting on it",
+      "note": "Ben approved; no one working; owner to merge",
       "owner": "ray-delivery",
       "prev_owner": "ray-delivery"
     },
@@ -446,7 +446,7 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "Platform: review fixes pushed, check running",
+      "note": "Platform merging main, renumbering migrations",
       "prev_owner": "ray-delivery"
     },
     "495": {
