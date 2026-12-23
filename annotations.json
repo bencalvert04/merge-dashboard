@@ -455,7 +455,7 @@
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "Platform pushing fixes; follows #494",
+      "note": "Platform running cubic and an independent review",
       "prev_owner": "ray-delivery"
     },
     "410": {
