@@ -439,8 +439,8 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's review agent on final pass; Product waiting",
-      "owner": "ray-review",
+      "note": "Ray's agent working; Product waiting on review",
+      "owner": "ray-delivery",
       "prev_owner": "Product"
     },
     "494": {
@@ -506,9 +506,9 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "owner": "Platform",
-      "note": "No one working; waiting on Ray's review",
-      "needs": "Ray to review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; Platform waiting on review",
+      "prev_owner": "Platform"
     },
     "508": {
       "label": "CLI and SDKs",
