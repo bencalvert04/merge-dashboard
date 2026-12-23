@@ -230,7 +230,7 @@
     },
     "202": {
       "label": "Agent API",
-      "note": "ray-review working",
+      "note": "Ray's agent working",
       "owner": "ray-delivery"
     },
     "371": {
@@ -442,7 +442,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent pushing fixes; Product holds claim",
+      "note": "Ray's agent working; Product holds claim",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
