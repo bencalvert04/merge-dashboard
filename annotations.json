@@ -445,7 +445,7 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "Platform merging main, renumbering migrations",
+      "note": "Platform merged main; final check running",
       "prev_owner": "ray-delivery"
     },
     "495": {
