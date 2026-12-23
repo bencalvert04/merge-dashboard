@@ -273,7 +273,7 @@
     },
     "411": {
       "label": "send leases",
-      "note": "Quality fixing e2e; Ray's agents also active",
+      "note": "Merged",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
