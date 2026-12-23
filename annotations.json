@@ -488,7 +488,7 @@
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "fixing cubic comments; after R1"
+      "note": "waiting for review; merges after R1"
     },
     "488": {
       "label": "billing holds",
