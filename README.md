@@ -23,8 +23,8 @@ Updated Wed 23 Dec, 11:36 MST, refreshes about every 5 min. 33 open · 30 merged
 | Fixes | 🟢 merged | [#373](https://github.com/daytona/digits/pull/373) |  | Quality |  |  |  |  |
 | Fixes | 🟢 merged | [#340](https://github.com/daytona/digits/pull/340) |  | Quality |  |  |  |  |
 | Send gate / flow | 🟢 merged | [#349](https://github.com/daytona/digits/pull/349) | blocks | Quality | merged |  |  |  |
-| Send gate / flow | 🟢 merged | [#358](https://github.com/daytona/digits/pull/358) | held decisions | Quality | merging on CI |  |  |  |
-| Send gate / flow | ⚪ conflicts | [#353](https://github.com/daytona/digits/pull/353) | first-text limits | Quality | ready; merges after #358 |  |  | 00029 |
+| Send gate / flow | 🟢 merged | [#358](https://github.com/daytona/digits/pull/358) | held decisions | Quality | merged |  |  |  |
+| Send gate / flow | ⚪ conflicts | [#353](https://github.com/daytona/digits/pull/353) | first-text limits | Quality | testing merge with #358; then push |  |  | 00029 |
 | Send gate / flow | ⚪ conflicts | [#366](https://github.com/daytona/digits/pull/366) | account UUIDs | Quality | after #353; UUID compile fixes |  |  | 00030 |
 | Agent API | 🟡 conflicts | [#193](https://github.com/daytona/digits/pull/193) | contacts | Product | fixing conflicts + cubic threads |  | CI running |  |
 | Agent API | 🔴 conflicts, approved, stacked on t3/contacts-124-refresh | [#202](https://github.com/daytona/digits/pull/202) | Agent API | Product | 7 conflicts; Ray to resolve or OK us | **Ray to resolve conflicts (or OK us doing it)** |  | 00031–00034 |
