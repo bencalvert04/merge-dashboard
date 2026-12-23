@@ -1,0 +1,19 @@
+.github/workflows/daily-annotations.yml
+  s_8e1bd3b9b363e5::t_f0864c0f7ba236 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "972b4f4aca944e7a78da96ec1850c506098815c5",
+  "prompts": {},
+  "sessions": {
+    "s_8e1bd3b9b363e5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37a800df-9041-4cba-b6e5-017a342f697d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
