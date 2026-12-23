@@ -563,9 +563,8 @@
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform holds claim",
-      "prev_owner": "Platform"
+      "note": "Merged",
+      "prev_owner": "ray-delivery"
     }
   },
   "upcoming": [
