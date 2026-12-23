@@ -224,14 +224,14 @@
     "193": {
       "label": "contacts",
       "note": "ready; blocked only on review",
-      "owner": "Product",
+      "owner": "Quality",
       "needs": "Ray to approve"
     },
     "202": {
       "label": "Agent API",
       "note": "7 conflicts; Ray to resolve or OK us",
       "needs": "Ray to resolve conflicts (or OK us doing it)",
-      "owner": "Product"
+      "owner": "ray-delivery"
     },
     "371": {
       "label": "key auth",
@@ -242,7 +242,7 @@
       "label": "Postgres keys",
       "note": "Quality · waiting on Ray",
       "needs": "Ray to approve",
-      "owner": "Product"
+      "owner": "Quality"
     },
     "380": {
       "label": "hold copies",
@@ -251,8 +251,9 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "reviewing",
-      "owner": "IR"
+      "note": "IR waiting on Ray",
+      "owner": "IR",
+      "needs": "Ray's lead to confirm the owner"
     },
     "365": {
       "label": "merged",
@@ -276,7 +277,7 @@
     },
     "413": {
       "label": "stuck text",
-      "owner": "Quality",
+      "owner": "ray-delivery",
       "note": "after #411; clock fix pending"
     },
     "228": {
@@ -357,7 +358,7 @@
     "384": {
       "label": "messages partitions",
       "note": "waiting on Ray's drop fix",
-      "owner": "IR",
+      "owner": "ray-delivery",
       "needs": "Ray to push the drop fix"
     },
     "474": {
