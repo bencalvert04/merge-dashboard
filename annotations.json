@@ -359,7 +359,7 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "no one working; waiting on Ben to approve",
+      "note": "Quality reviewing; waiting on Ben to approve",
       "prev_owner": "ray-delivery",
       "owner": "ray-review",
       "needs": "Ben to approve"
@@ -551,7 +551,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent pushing fixes; Product waiting",
+      "note": "Ray's agent pushing fixes, reviewing; Product waits",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
