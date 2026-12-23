@@ -273,7 +273,7 @@
     },
     "411": {
       "label": "send leases",
-      "note": "Quality working: merging once checks green",
+      "note": "Quality fixing e2e; Ray's agents also active",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
@@ -384,9 +384,10 @@
     },
     "430": {
       "label": "sign-up guard",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review",
-      "prev_owner": "Platform"
+      "owner": "Platform",
+      "note": "no one working; waiting on Ray's review",
+      "prev_owner": "ray-delivery",
+      "needs": "Ray to review"
     },
     "450": {
       "label": "platform user",
@@ -441,14 +442,15 @@
     },
     "493": {
       "label": "erasure",
-      "note": "ray-delivery working",
-      "owner": "Product",
+      "note": "Ray's agent pushing fixes; Product holds claim",
+      "owner": "ray-delivery",
       "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
-      "owner": "Platform",
-      "note": "ray-delivery working; Platform holding pushes"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Platform waiting",
+      "prev_owner": "Platform"
     },
     "495": {
       "label": "wallet client",
