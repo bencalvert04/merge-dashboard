@@ -525,10 +525,9 @@
     },
     "510": {
       "label": "account verification",
-      "note": "no one working; waiting on Ray's review",
-      "owner": "Product",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to review"
+      "note": "Ray's agent merged main; Product waiting on review",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "512": {
       "label": "policy levers",
