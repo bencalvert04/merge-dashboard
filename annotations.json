@@ -223,14 +223,13 @@
     },
     "193": {
       "label": "contacts",
-      "note": "ready; blocked only on review",
-      "owner": "Quality",
-      "needs": "Ray to approve"
+      "note": "contact edit version check",
+      "owner": "ray-delivery",
+      "prev_owner": "Quality"
     },
     "202": {
       "label": "Agent API",
-      "note": "7 conflicts; Ray to resolve or OK us",
-      "needs": "Ray to resolve conflicts (or OK us doing it)",
+      "note": "conflict merge",
       "owner": "ray-delivery"
     },
     "371": {
@@ -240,9 +239,9 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "Quality · waiting on Ray",
-      "needs": "Ray to approve",
-      "owner": "Quality"
+      "note": "Ray pushing changes",
+      "owner": "Ray's agent",
+      "prev_owner": "ray-delivery"
     },
     "380": {
       "label": "hold copies",
@@ -251,9 +250,9 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "IR waiting on Ray",
+      "note": "fixing a failing test",
       "owner": "IR",
-      "needs": "Ray's lead to confirm the owner"
+      "prev_owner": "ray-delivery"
     },
     "365": {
       "label": "merged",
@@ -272,13 +271,15 @@
     },
     "411": {
       "label": "send leases",
-      "note": "Quality working",
-      "owner": "Quality"
+      "note": "full test run, then merge",
+      "owner": "Quality",
+      "prev_owner": "ray-delivery"
     },
     "413": {
       "label": "stuck text",
-      "owner": "ray-delivery",
-      "note": "after #411; clock fix pending"
+      "owner": "Quality",
+      "note": "after #411; clock fix pending",
+      "needs": "Ray to say who fixes the failing test"
     },
     "228": {
       "label": "US + DC only",
@@ -308,7 +309,8 @@
     "415": {
       "label": "merged",
       "note": "merged",
-      "owner": "IR"
+      "owner": "ray-delivery",
+      "needs": "Ray to approve"
     },
     "406": {
       "label": "merged",
@@ -343,7 +345,8 @@
     "412": {
       "label": "merged",
       "note": "merged (via #381)",
-      "owner": "IR"
+      "owner": "ray-delivery",
+      "needs": "Ray to approve"
     },
     "397": {
       "label": "merged",
@@ -359,76 +362,78 @@
       "label": "messages partitions",
       "note": "waiting on Ray's drop fix",
       "owner": "ray-delivery",
-      "needs": "Ray to push the drop fix"
+      "prev_owner": "IR"
     },
     "474": {
       "label": "minted keys",
-      "needs": "Ray to approve",
-      "owner": "Platform",
-      "note": "waiting for review; must merge before R1"
+      "owner": "Ray's agent",
+      "note": "Ray pushing changes",
+      "prev_owner": "ray-delivery"
     },
     "476": {
       "label": "org closures",
-      "needs": "Ray to approve",
+      "needs": "Ray to review",
       "owner": "Platform",
       "note": "waiting for review"
     },
     "477": {
       "label": "key changes",
-      "needs": "Ray to approve",
-      "owner": "Platform",
-      "note": "waiting for review; after #476"
+      "owner": "ray-delivery",
+      "note": "waiting for review; after #476",
+      "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
-      "needs": "Ray to approve",
-      "owner": "Platform",
-      "note": "waiting for review; sign-up caps stack on it"
+      "owner": "ray-delivery",
+      "note": "waiting for review; sign-up caps stack on it",
+      "prev_owner": "Platform"
     },
     "450": {
       "label": "platform user",
-      "needs": "Ray to approve",
-      "owner": "Platform",
-      "note": "waiting for review"
+      "owner": "Ray's agent",
+      "note": "Ray pushing changes",
+      "prev_owner": "ray-delivery"
     },
     "473": {
       "label": "superadmin",
       "owner": "Platform",
-      "note": "merged"
+      "note": "Ray approved; merging once checks are green"
     },
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "waiting for review; merges after R1"
+      "note": "waiting for review; merges after R1",
+      "needs": "Ray to review"
     },
     "488": {
       "label": "billing holds",
-      "needs": "Ray to approve",
-      "owner": "Platform",
-      "note": "waiting for review"
+      "owner": "Ray's agent",
+      "note": "Ray pushing changes",
+      "prev_owner": "ray-delivery"
     },
     "448": {
       "label": "decision docs",
-      "note": "waiting for review",
-      "owner": "Platform",
-      "needs": "Ray to approve"
+      "note": "Ray pushing changes",
+      "owner": "Ray's agent",
+      "prev_owner": "ray-delivery"
     },
     "475": {
       "label": "closure check",
       "note": "held until Ray's wave 1 lands",
-      "owner": "Platform"
+      "owner": "Platform",
+      "needs": "Ray his wave-1 PRs to land first"
     },
     "485": {
       "label": "carrier lifecycle",
-      "needs": "Ray to approve",
-      "owner": "Product",
-      "note": "ready; no migration"
+      "owner": "Ray's agent",
+      "note": "Ray pushing changes",
+      "prev_owner": "Product"
     },
     "484": {
       "label": "23 Dec decisions (docs)",
-      "needs": "Ray to approve",
-      "owner": "Product",
-      "note": "docs for 23 Dec decisions"
+      "owner": "Ray's agent",
+      "note": "Ray pushing changes",
+      "prev_owner": "ray-delivery"
     },
     "203": {
       "label": "Python SDK demo",
@@ -437,8 +442,9 @@
     },
     "493": {
       "label": "erasure",
-      "note": "ready; after waves 1 and 3",
-      "owner": "Product"
+      "note": "migration renumber",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
@@ -451,8 +457,9 @@
       "note": "fixing bot comments; after #494"
     },
     "410": {
-      "owner": "IR",
-      "note": "merged"
+      "owner": "ray-delivery",
+      "note": "merged",
+      "needs": "Ray to approve"
     },
     "345": {
       "owner": "Quality"
@@ -501,49 +508,57 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "needs": "Ray to approve",
+      "needs": "Ray to review",
       "owner": "Platform",
       "note": "waiting for review"
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "after #202",
-      "owner": "Product"
+      "note": "fixes; SDK regen waits on #202",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "509": {
       "label": "faster test databases",
-      "note": "Quality: merging on CI",
-      "owner": "Quality"
+      "note": "merging once checks are green",
+      "owner": "Quality",
+      "prev_owner": "ray-delivery"
     },
     "510": {
       "label": "account verification",
-      "note": "Product working",
-      "owner": "Product"
+      "note": "fixes",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "512": {
       "label": "policy levers",
-      "note": "Product working",
-      "owner": "Product"
+      "note": "fixes",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "513": {
       "label": "group texts",
-      "note": "Product working",
-      "owner": "Product"
+      "note": "fixes",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "Product working",
-      "owner": "Product"
+      "note": "migration renumber",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "516": {
       "label": "contacts API",
-      "note": "after #193",
-      "owner": "Product"
+      "note": "fixes",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     },
     "519": {
       "label": "voice calls",
-      "note": "after #202",
-      "owner": "Product"
+      "note": "migration renumber",
+      "owner": "ray-delivery",
+      "prev_owner": "ray-review"
     }
   },
   "upcoming": [
