@@ -509,9 +509,8 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "needs": "Ray to review",
       "owner": "Platform",
-      "note": "no one working; waiting on Ray's review"
+      "note": "Platform merging main to clear a conflict"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -527,7 +526,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent pushing fixes; Product holds claim",
+      "note": "Ray reviewed; Ray's agent pushing fixes",
       "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
@@ -539,7 +538,7 @@
     },
     "513": {
       "label": "group texts",
-      "note": "ray-review working",
+      "note": "Product merging main, then merging",
       "owner": "Product",
       "prev_owner": "ray-review"
     },
