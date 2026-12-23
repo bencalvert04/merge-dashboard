@@ -551,9 +551,9 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray reviewing; Product waiting on review",
-      "owner": "Product",
-      "prev_owner": "ray-review"
+      "note": "Ray's agent pushing fixes; Product waiting",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "519": {
       "label": "voice calls",
