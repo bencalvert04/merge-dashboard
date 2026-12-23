@@ -359,10 +359,9 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "Changes requested; waiting on Ray's agent to fix",
+      "note": "Quality re-reviewing Ray's fixes",
       "prev_owner": "ray-delivery",
-      "owner": null,
-      "needs": "Ray's agent to fix"
+      "owner": null
     },
     "474": {
       "label": "minted keys",
