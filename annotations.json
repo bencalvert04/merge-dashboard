@@ -524,8 +524,8 @@
     },
     "510": {
       "label": "account verification",
-      "note": "ray-delivery working",
-      "owner": "Product",
+      "note": "Ray's agent pushing fixes; Product holds claim",
+      "owner": "ray-delivery",
       "prev_owner": "ray-review"
     },
     "512": {
