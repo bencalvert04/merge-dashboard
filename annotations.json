@@ -447,13 +447,13 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "Platform reviewing; Ray's agent also pushing",
+      "note": "Platform fixing a review must-fix; Ray's agent pushing",
       "prev_owner": "ray-delivery"
     },
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "cubic clean; independent review running",
+      "note": "Platform: independent deep-review running",
       "prev_owner": "ray-delivery"
     },
     "410": {
