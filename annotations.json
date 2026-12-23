@@ -408,7 +408,7 @@
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "Platform reviewing Ray's latest commits",
+      "note": "Platform fixing a must-fix from review",
       "prev_owner": "ray-delivery"
     },
     "448": {
