@@ -509,7 +509,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "Platform merging main to clear a conflict"
+      "note": "Platform fixing cubic comments, merging main"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -551,7 +551,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "Ray's agent pushing fixes; Ray left review comments",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
