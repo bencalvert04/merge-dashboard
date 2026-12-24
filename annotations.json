@@ -599,9 +599,9 @@
     },
     "541": {
       "owner": "Platform",
-      "note": "Ray reviewing; Platform waiting on Ray",
+      "note": "Ray left review comments; Platform to respond",
       "label": "payment signals",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "579": {
       "owner": "ray-delivery",
