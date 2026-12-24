@@ -513,8 +513,8 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "Platform waiting; #493 and #532 landed",
-      "needs": "Ray to review"
+      "note": "No one working; Ray reviewed, fixes pending",
+      "needs": "Ben to answer Ray's review"
     },
     "508": {
       "label": "CLI and SDKs",
