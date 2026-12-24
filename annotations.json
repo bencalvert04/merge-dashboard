@@ -584,8 +584,9 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent merging main; storage fixes",
-      "owner": "ray-delivery"
+      "note": "Ray waiting; Ben to approve, no one working",
+      "owner": "",
+      "needs": "Ben to approve"
     },
     "532": {
       "label": "org deletion hold",
@@ -630,10 +631,9 @@
       "needs": "Ray to review"
     },
     "609": {
-      "owner": "Product",
-      "note": "Ray reviewed; no one working",
-      "label": "minute setup",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Product idle",
+      "label": "minute setup"
     },
     "611": {
       "owner": "ray-delivery",
