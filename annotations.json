@@ -542,7 +542,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent merging main; review fixes",
+      "note": "Ray's agent on docs fix",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
