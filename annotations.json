@@ -569,9 +569,7 @@
     },
     "519": {
       "label": "voice calls",
-      "note": "Ray's agent renumbering migration",
-      "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "note": "Merged"
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
@@ -586,12 +584,12 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray pushed fixes; waiting on Ben to review",
+      "note": "Ray's agent pushing fixes; Ben reviews after",
       "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray pushed fixes; waiting on Ben re-review",
+      "note": "Ray's agent renumbering migration; Ben re-reviews",
       "owner": "ray-delivery"
     },
     "567": {
