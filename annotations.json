@@ -253,10 +253,9 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "No one working; Ray to merge",
+      "note": "merged",
       "owner": "ray-delivery",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to merge"
+      "prev_owner": "ray-delivery"
     },
     "365": {
       "label": "merged",
