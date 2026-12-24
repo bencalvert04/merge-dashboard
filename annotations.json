@@ -433,9 +433,7 @@
       "prev_owner": "ray-delivery"
     },
     "475": {
-      "label": "closure check",
-      "note": "Ray's agent pushing closure fixes",
-      "owner": "ray-delivery"
+      "label": "closure check"
     },
     "485": {
       "label": "carrier lifecycle",
@@ -596,7 +594,7 @@
     },
     "579": {
       "owner": "Platform",
-      "note": "Ray re-reviewed; Ben's answers pending",
+      "note": "No one working; Ben to answer Ray's review",
       "label": "number fees",
       "prev_owner": "ray-delivery",
       "needs": "Ben to answer Ray's review"
