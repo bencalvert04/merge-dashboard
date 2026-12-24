@@ -435,9 +435,8 @@
     },
     "475": {
       "label": "closure check",
-      "note": "no one working; waiting on Ray's wave-1 PRs",
-      "owner": "Platform",
-      "needs": "Ray to land wave-1 PRs first"
+      "note": "Ray's agent merged main; Platform idle",
+      "owner": "ray-delivery"
     },
     "485": {
       "label": "carrier lifecycle",
@@ -525,7 +524,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "ray-delivery",
-      "note": "Ray's agent fixing tests; Platform waiting on review"
+      "note": "Ray's agent fixing billing; Platform waiting on review"
     },
     "508": {
       "label": "CLI and SDKs",
