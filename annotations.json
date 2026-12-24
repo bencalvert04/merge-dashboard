@@ -639,7 +639,8 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "Ray's agent blocked on two copy strings",
+      "note": "No one working; waiting on Ray's copy",
+      "needs": "Ray to send two copy strings",
       "label": "held texts"
     },
     "619": {
