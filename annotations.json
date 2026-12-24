@@ -601,9 +601,9 @@
     },
     "541": {
       "owner": "Platform",
-      "note": "No one working; waiting on Ray's review",
+      "note": "No one working; Ray has reviewed",
       "label": "payment signals",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "579": {
       "owner": "Platform",
