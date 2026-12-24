@@ -604,10 +604,8 @@
       "label": "Digits keys routes"
     },
     "609": {
-      "owner": "Product",
-      "note": "No one working; waiting on Ray's review",
-      "label": "minute setup",
-      "needs": "Ben to pick up"
+      "note": "Merged",
+      "label": "minute setup"
     },
     "611": {
       "label": "Minute fix",
