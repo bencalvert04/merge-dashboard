@@ -638,10 +638,9 @@
       "label": "held texts"
     },
     "619": {
-      "owner": "Product",
-      "note": "No one working; Product holds claim",
-      "label": "approve and reject",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Product holds claim",
+      "label": "approve and reject"
     },
     "616": {
       "label": "CI fix",
@@ -651,9 +650,8 @@
       "note": "merged"
     },
     "624": {
-      "owner": "Product",
-      "note": "No one working; Ray's fixes in, final review",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes to Ben's branch"
     },
     "656": {
       "note": "Merged"
