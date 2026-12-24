@@ -395,7 +395,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ray's review",
+      "note": "no one working; waiting on Ray's review",
       "prev_owner": "Platform",
       "needs": "Ray to review, after #476"
     },
@@ -542,7 +542,7 @@
     },
     "512": {
       "label": "policy levers",
-      "note": "Ray's agent pushing policy fixes",
+      "note": "Ray's agent pushing review fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
