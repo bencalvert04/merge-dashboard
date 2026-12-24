@@ -453,7 +453,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "No one working; lands after #587",
+      "note": "No one working; queued behind #587",
       "owner": "ray-delivery",
       "prev_owner": "Product",
       "needs": "Ben to clear #587 first"
@@ -568,13 +568,13 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Cleared; waiting its turn to land",
+      "note": "Cleared; queued for landing order",
       "owner": "ray-delivery",
       "needs": "Ben to approve"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "No one working; lands after #493",
+      "note": "No one working; queued behind #493",
       "owner": "ray-delivery",
       "needs": "Ben to clear #587 first"
     },
@@ -599,7 +599,7 @@
     "579": {
       "label": "number fees",
       "owner": "Platform",
-      "note": "No one working; Platform holds claim",
+      "note": "No one working; queued behind #493",
       "needs": "Ben to pick up"
     },
     "581": {
