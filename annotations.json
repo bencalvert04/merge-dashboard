@@ -374,14 +374,15 @@
     "476": {
       "label": "org closures",
       "owner": "Platform",
-      "note": "no one working; Platform claim stale",
-      "needs": "Agent to pick up"
+      "note": "Platform ready; waiting on Ray's review",
+      "needs": "Ray to review"
     },
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent working; Ben's agent also pushing",
-      "prev_owner": "Platform"
+      "note": "Platform fixing docs; waiting on Ray's review",
+      "prev_owner": "Platform",
+      "needs": "Ray to review"
     },
     "430": {
       "label": "sign-up guard",
