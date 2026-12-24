@@ -400,7 +400,8 @@
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "Platform applying sign-in settings after #524"
+      "note": "No one working; Platform claim stale",
+      "needs": "Agent to pick up"
     },
     "488": {
       "label": "billing holds",
