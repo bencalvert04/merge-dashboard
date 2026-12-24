@@ -677,10 +677,7 @@
       "label": "approve and reject"
     },
     "616": {
-      "owner": "Quality",
-      "note": "No one working; claim stale 2 h",
-      "label": "CI fix",
-      "needs": "Ben to pick up"
+      "label": "CI fix"
     }
   },
   "upcoming": [
