@@ -453,7 +453,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent queued; lands after #587",
+      "note": "Ray's agent: cleared; lands after #587",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -567,17 +567,17 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent queued for landing order",
+      "note": "Ray's agent: cleared; waits its landing turn",
       "owner": "ray-delivery"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray's agent queued; lands after #493",
+      "note": "Ray's agent: cleared; lands after #493",
       "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray cleared; waiting on Ben's approval",
+      "note": "Ray's side cleared; waiting on Ben's approval",
       "owner": "ray-delivery",
       "needs": "Ben to approve"
     },
@@ -662,7 +662,7 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "Ray cleared; waiting on Ben's approval",
+      "note": "Ray's side cleared; waiting on Ben's approval",
       "needs": "Ben to approve"
     },
     "670": {
