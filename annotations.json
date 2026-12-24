@@ -238,7 +238,7 @@
       "label": "key auth",
       "note": "after #202",
       "owner": "Quality",
-      "needs": "Agent to pick up"
+      "needs": "Ray to clear #202 first"
     },
     "195": {
       "label": "Postgres keys",
@@ -401,8 +401,8 @@
     "487": {
       "label": "local stack",
       "owner": "Platform",
-      "note": "No one working; Platform claim stale",
-      "needs": "Agent to pick up"
+      "note": "Platform waiting on Ray's review",
+      "needs": "Ray to review"
     },
     "488": {
       "label": "billing holds",
@@ -509,9 +509,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "No one working; Platform stale, Ray fixes in",
-      "prev_owner": "Platform",
-      "needs": "Agent to pick up"
+      "note": "Platform merging main to clear conflict"
     },
     "508": {
       "label": "CLI and SDKs",
