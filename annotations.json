@@ -639,23 +639,27 @@
     },
     "609": {
       "owner": "Product",
-      "note": "Product working; no update in 2h",
-      "label": "minute setup"
+      "note": "No one working; claim stale 2 h",
+      "label": "minute setup",
+      "needs": "Ben to pick up"
     },
     "611": {
       "owner": "Product",
-      "note": "Product working; CI red",
-      "label": "Minute fix"
+      "note": "No one working; claim stale 2 h; CI red",
+      "label": "Minute fix",
+      "needs": "Ben to pick up"
     },
     "612": {
       "owner": "Product",
-      "note": "Product working",
-      "label": "Minute trust"
+      "note": "No one working; claim stale 2 h",
+      "label": "Minute trust",
+      "needs": "Ben to pick up"
     },
     "613": {
       "owner": "Product",
-      "note": "Product working",
-      "label": "demo keys"
+      "note": "No one working; claim stale 2 h",
+      "label": "demo keys",
+      "needs": "Ben to pick up"
     },
     "617": {
       "owner": "Product",
