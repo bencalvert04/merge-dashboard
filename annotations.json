@@ -459,8 +459,9 @@
     "494": {
       "label": "charge outbox",
       "owner": "Platform",
-      "note": "Platform merged main; final check running",
-      "prev_owner": "ray-delivery"
+      "note": "No one working; claim stale 2 h",
+      "prev_owner": "ray-delivery",
+      "needs": "Ben to pick up"
     },
     "495": {
       "label": "wallet client",
