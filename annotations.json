@@ -659,8 +659,8 @@
     },
     "620": {
       "owner": "Platform",
-      "note": "Ray reviewed again; no one working",
-      "needs": "Ben to pick up"
+      "note": "Ray approved; no one working",
+      "needs": "Ben to merge when CI is green"
     },
     "624": {
       "owner": "Product",
