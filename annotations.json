@@ -648,10 +648,9 @@
       "needs": "Ben to pick up"
     },
     "617": {
-      "owner": "Product",
-      "note": "No one working; claim stale 2 h",
-      "label": "demo seed",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing demo-seed fixes",
+      "label": "demo seed"
     },
     "618": {
       "owner": "Product",
