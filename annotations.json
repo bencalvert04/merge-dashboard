@@ -542,8 +542,7 @@
     },
     "512": {
       "label": "policy levers",
-      "note": "Ray's agent pushing review fixes",
-      "owner": "ray-delivery",
+      "note": "Merged",
       "prev_owner": "Product"
     },
     "513": {
@@ -582,7 +581,7 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes; Ben's review next",
+      "note": "Ray's agent renumbering migrations; Ben's review next",
       "owner": "ray-delivery"
     },
     "567": {
@@ -642,7 +641,7 @@
     },
     "618": {
       "owner": "Product",
-      "note": "No one working; waiting on Ben to address review",
+      "note": "Ray reviewed again; no one working",
       "label": "held texts",
       "needs": "Ben to address Ray's review"
     },
@@ -657,7 +656,7 @@
     },
     "620": {
       "owner": "Platform",
-      "note": "Ray reviewed; no one working",
+      "note": "Ray reviewed again; no one working",
       "needs": "Ben to pick up"
     },
     "624": {
