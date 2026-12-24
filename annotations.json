@@ -630,7 +630,9 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "Conflicts with main; CI failing"
+      "note": "No one working; conflicts with main",
+      "owner": "Product",
+      "needs": "Ben to pick up"
     },
     "679": {
       "label": "decide-holds e2e fix",
