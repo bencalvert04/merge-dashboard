@@ -453,10 +453,9 @@
     },
     "493": {
       "label": "erasure",
-      "note": "No one working; blocked on #587",
+      "note": "Ray's agent working; lands after #587",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ray to clear #587 first"
+      "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
@@ -568,15 +567,13 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "No one working; Ray to pick up",
-      "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent working; next in landing order",
+      "owner": "ray-delivery"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Draft; no one working; queued after #493",
-      "owner": "ray-delivery",
-      "needs": "Ray to clear #587 first"
+      "note": "Draft; Ray's agent queued after #493",
+      "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
@@ -597,11 +594,10 @@
       "label": "payment signals"
     },
     "579": {
-      "owner": "Platform",
-      "note": "No one working; queued after #493",
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; queued after #493",
       "label": "number fees",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to clear #587 first"
+      "prev_owner": "ray-delivery"
     },
     "581": {
       "owner": "Platform",
