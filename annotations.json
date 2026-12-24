@@ -566,8 +566,9 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent pushing fixes",
-      "owner": "ray-delivery"
+      "note": "Approved; Quality done; waiting on merge",
+      "owner": "ray-delivery",
+      "needs": "Ray to merge"
     },
     "532": {
       "label": "org deletion hold",
