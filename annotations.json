@@ -453,9 +453,10 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent working; cleared, lands after #587",
+      "note": "No one working; lands after #587",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ben to clear #587 first"
     },
     "494": {
       "label": "charge outbox",
@@ -567,13 +568,15 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent working; cleared, waits its turn",
-      "owner": "ray-delivery"
+      "note": "Cleared; waiting its turn to land",
+      "owner": "ray-delivery",
+      "needs": "Ben to approve"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray's agent working; cleared, lands after #493",
-      "owner": "ray-delivery"
+      "note": "No one working; lands after #493",
+      "owner": "ray-delivery",
+      "needs": "Ben to clear #587 first"
     },
     "595": {
       "label": "live-run guards",
@@ -639,8 +642,9 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "Ray's agent working; awaiting Ray's suggestion strings",
-      "label": "held texts"
+      "note": "No one working; waiting on Ray's copy",
+      "label": "held texts",
+      "needs": "Ray to send two strings"
     },
     "619": {
       "owner": "Product",
