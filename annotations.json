@@ -587,8 +587,7 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Approved; nobody working; ready to merge",
-      "needs": "Ray to pick up"
+      "note": "Merged"
     },
     "590": {
       "label": "group trust keys",
