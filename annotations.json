@@ -581,7 +581,8 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Needs main merged in"
+      "note": "Reviewer checking; needs main merged in",
+      "needs": "Ray to pick up"
     },
     "532": {
       "label": "org deletion hold",
