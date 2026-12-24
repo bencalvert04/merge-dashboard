@@ -589,8 +589,8 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ben asked for changes; Ray to fix",
-      "needs": "Ray to address Ben's changes"
+      "note": "Ray's agent pushing fixes",
+      "owner": "ray-delivery"
     },
     "532": {
       "label": "org deletion hold",
