@@ -656,8 +656,9 @@
       "note": "merged"
     },
     "620": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent merging main after #604"
+      "owner": "Platform",
+      "note": "Ray reviewed; no one working",
+      "needs": "Ben to pick up"
     },
     "624": {
       "owner": "Product",
