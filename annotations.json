@@ -464,10 +464,9 @@
     },
     "494": {
       "label": "charge outbox",
-      "owner": "Platform",
-      "note": "No one working; claim stale 2 h",
-      "prev_owner": "ray-delivery",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing; Platform waiting on review",
+      "prev_owner": "ray-delivery"
     },
     "495": {
       "label": "wallet client",
