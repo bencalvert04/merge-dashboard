@@ -577,9 +577,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's side cleared; waiting on Ben's approval",
+      "note": "Approved; Ray's side to merge when CI is green",
       "owner": "ray-delivery",
-      "needs": "Ben to approve"
+      "needs": "Ray to merge"
     },
     "567": {
       "label": "reservation retry",
