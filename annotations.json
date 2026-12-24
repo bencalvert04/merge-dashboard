@@ -639,7 +639,7 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "Ray's agent working",
+      "note": "Ray's agent blocked on two copy strings",
       "label": "held texts"
     },
     "619": {
@@ -662,8 +662,7 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "No one working; claim idle",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent: flake fix, ready for review"
     },
     "670": {
       "owner": "ray-delivery",
