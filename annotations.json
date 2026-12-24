@@ -640,10 +640,10 @@
       "label": "Minute fix"
     },
     "612": {
-      "owner": "Product",
-      "note": "No one working; claim stale 2 h",
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing review fixes",
       "label": "Minute trust",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "613": {
       "owner": "Product",
