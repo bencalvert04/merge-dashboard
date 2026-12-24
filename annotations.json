@@ -589,9 +589,9 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Quality signed off; merge pending",
+      "note": "Quality signed off; no one working; merge pending",
       "owner": "ray-delivery",
-      "needs": "Ray to merge"
+      "needs": "Ben to merge"
     },
     "590": {
       "label": "group trust keys",
