@@ -393,9 +393,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ray's review",
+      "note": "Nobody working; Ray's review comments open",
       "prev_owner": "Platform",
-      "needs": "Ray to review"
+      "needs": "Ben to answer Ray's review"
     },
     "430": {
       "label": "sign-up guard",
@@ -625,10 +625,9 @@
       "label": "held texts"
     },
     "619": {
-      "owner": "Product",
-      "note": "No one working; Product holds claim",
-      "label": "approve and reject",
-      "needs": "Ben to pick up"
+      "owner": null,
+      "note": "Merged",
+      "label": "approve and reject"
     },
     "616": {
       "label": "CI fix",
