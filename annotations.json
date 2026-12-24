@@ -466,7 +466,8 @@
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "Stacked on #494"
+      "note": "No one working; stacked on #494",
+      "needs": "Ben to clear #494 first"
     },
     "410": {
       "owner": "ray-delivery",
@@ -520,7 +521,8 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "Platform merging main to clear conflict"
+      "note": "No one working; claim stale 2 h",
+      "needs": "Ben to pick up"
     },
     "508": {
       "label": "CLI and SDKs",
