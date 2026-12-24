@@ -577,8 +577,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes",
-      "owner": "ray-delivery"
+      "note": "No one working; Ray's fixes pending",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "567": {
       "label": "reservation retry",
@@ -662,7 +663,8 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "Ray's agent: flake fix, ready for review"
+      "note": "No one working; ready for review",
+      "needs": "Ray to pick up"
     },
     "670": {
       "owner": "ray-delivery",
