@@ -656,9 +656,9 @@
     },
     "618": {
       "owner": "Product",
-      "note": "Ray reviewing; no one working on it",
+      "note": "Ray left review comments; no one working",
       "label": "held texts",
-      "needs": "Ben to pick up"
+      "needs": "Ben to address Ray's review"
     },
     "619": {
       "owner": "Product",
