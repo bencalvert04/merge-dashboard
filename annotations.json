@@ -601,8 +601,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes",
-      "owner": "ray-delivery"
+      "note": "No one working; claim stale 2 h",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "567": {
       "label": "reservation retry",
@@ -662,8 +663,9 @@
     },
     "617": {
       "owner": "Product",
-      "note": "Product working; merging branches",
-      "label": "demo seed"
+      "note": "No one working; claim stale 2 h",
+      "label": "demo seed",
+      "needs": "Ben to pick up"
     },
     "618": {
       "owner": "Product",
@@ -677,7 +679,8 @@
       "label": "approve and reject"
     },
     "616": {
-      "label": "CI fix"
+      "label": "CI fix",
+      "note": "merged"
     }
   },
   "upcoming": [
