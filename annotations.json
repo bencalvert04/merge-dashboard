@@ -467,9 +467,8 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "Platform",
-      "note": "Platform waiting on Ray's review",
-      "needs": "Ray to review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing wallet test fixes"
     },
     "410": {
       "owner": "ray-delivery",
@@ -539,10 +538,9 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Fixes pushed; waiting on Ray's approval",
+      "note": "Ray's agent renumbering migration",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ray to approve"
+      "prev_owner": "Product"
     },
     "512": {
       "label": "policy levers",
@@ -587,14 +585,13 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent merging main after #611",
       "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
-      "note": "Fixes pushed; waiting on Ben's re-review",
-      "owner": "ray-delivery",
-      "needs": "Ben to re-review"
+      "note": "Ray's agent pushing fixes after Quality",
+      "owner": "ray-delivery"
     },
     "590": {
       "label": "group trust keys",
@@ -633,11 +630,10 @@
       "note": "merged"
     },
     "612": {
-      "owner": "Product",
-      "note": "No one working; review comments open",
+      "owner": "ray-delivery",
+      "note": "Ray's agent on review fixes; no push since 23 Dec",
       "label": "Minute trust",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "613": {
       "owner": "ray-delivery",
