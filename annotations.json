@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Fixes in; ready for Ben",
-      "needs": "Ben to approve"
+      "note": "Ben approved; CI and merge pending",
+      "needs": "Ray to pick up"
     },
     "195": {
       "label": "Postgres keys",
@@ -396,8 +396,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing key-change fixes",
-      "prev_owner": "Platform"
+      "note": "No one working since 06:40",
+      "prev_owner": "Platform",
+      "needs": "Ben to pick up"
     },
     "430": {
       "label": "sign-up guard",
@@ -435,7 +436,7 @@
     },
     "475": {
       "label": "closure check",
-      "note": "Ray's agent pushing fixes; Platform holds claim",
+      "note": "Ray's agent pushing KYC fixes",
       "owner": "ray-delivery"
     },
     "485": {
@@ -577,7 +578,7 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray's agent pushing fixes; Ben reviews after",
+      "note": "No one working; draft, Ray's fixes in",
       "owner": "ray-delivery"
     },
     "595": {
@@ -587,7 +588,7 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "No one active 60+ min; Ben added a test",
+      "note": "Ben approved; CI and merge pending",
       "owner": "ray-delivery",
       "needs": "Ray to pick up"
     },
@@ -660,7 +661,7 @@
     },
     "620": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform silent 2h+"
+      "note": "Ray's agent pushing key-scope fixes"
     },
     "624": {
       "owner": "ray-delivery",
