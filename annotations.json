@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Ben approved; CI and merge pending",
-      "needs": "Ray to pick up"
+      "note": "Quality signed off; CI and merge pending",
+      "needs": "Ray to merge"
     },
     "195": {
       "label": "Postgres keys",
@@ -522,8 +522,9 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes after review"
+      "owner": "Platform",
+      "note": "No one working; Platform holds claim",
+      "needs": "Ben to pick up"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -588,9 +589,9 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Ben approved; CI and merge pending",
+      "note": "Quality signed off; merge pending",
       "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "needs": "Ray to merge"
     },
     "590": {
       "label": "group trust keys",
@@ -660,8 +661,9 @@
       "note": "merged"
     },
     "620": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing key-scope fixes"
+      "owner": "Platform",
+      "note": "No one working; Platform holds claim",
+      "needs": "Ben to pick up"
     },
     "624": {
       "owner": "ray-delivery",
