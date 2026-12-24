@@ -393,7 +393,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; claim idle",
+      "note": "No one working; waiting on Ray's review",
       "prev_owner": "Platform",
       "needs": "Ben to pick up"
     },
@@ -588,9 +588,8 @@
     },
     "579": {
       "label": "number fees",
-      "owner": "Platform",
-      "note": "No one working; Platform holds claim",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent queued; lands after #493"
     },
     "581": {
       "owner": "Platform",
@@ -642,8 +641,9 @@
       "note": "merged"
     },
     "624": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent: review fixes, final review"
+      "owner": "Product",
+      "note": "No one working; Product holds claim",
+      "needs": "Ben to pick up"
     },
     "656": {
       "note": "Merged"
