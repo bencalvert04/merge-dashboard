@@ -252,15 +252,12 @@
     },
     "202": {
       "label": "Agent API",
-      "note": "Ray approved; no one working",
-      "owner": "ray-delivery",
-      "needs": "Ben to pick up"
+      "note": "Merged"
     },
     "371": {
       "label": "key auth",
-      "note": "Stacked on #202; Ben merges, then retarget",
-      "owner": "Quality",
-      "needs": "Ray to clear #202 first"
+      "note": "Base #202 merged; retarget to main",
+      "needs": "Ray to retarget onto main"
     },
     "195": {
       "label": "Postgres keys",
