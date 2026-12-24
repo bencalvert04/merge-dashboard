@@ -622,7 +622,7 @@
     },
     "613": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Product waiting",
+      "note": "Ray's agent pushing fixes; Product holds claim",
       "label": "demo keys",
       "prev_owner": "Product"
     },
