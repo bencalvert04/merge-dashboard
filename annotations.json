@@ -639,8 +639,9 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "Ray's agent working; two strings due AM",
-      "label": "held texts"
+      "note": "No one working; waiting on Ray's copy",
+      "label": "held texts",
+      "needs": "Ray to send two suggestion strings"
     },
     "619": {
       "owner": "Product",
