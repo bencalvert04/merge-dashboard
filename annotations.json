@@ -380,7 +380,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "CI failing: make e2e",
+      "note": "No one working; CI failing: make e2e",
       "prev_owner": "Platform",
       "needs": "Ben to answer Ray's review"
     },
@@ -626,8 +626,9 @@
     },
     "639": {
       "label": "erasure wiring",
-      "owner": "Ray",
-      "note": "Approved; CI failing: make e2e"
+      "owner": "ray-delivery",
+      "note": "Approved; no one working; CI failing: make e2e",
+      "needs": "Ray to fix CI (make e2e)"
     },
     "673": {
       "label": "surface follow-ups",
@@ -635,8 +636,8 @@
     },
     "679": {
       "label": "decide-holds e2e fix",
-      "owner": "Ray",
-      "note": "CI failing: fmt, vet, test, build"
+      "owner": "ray-delivery",
+      "note": "Ray's agent fixing CI (fmt, vet, test, build)"
     },
     "656": {
       "note": "Merged"
