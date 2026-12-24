@@ -624,8 +624,8 @@
       "needs": "Ben to pick up"
     },
     "618": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent running CI on demo chain",
+      "owner": null,
+      "note": "Merged",
       "label": "held texts"
     },
     "619": {
