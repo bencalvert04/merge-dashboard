@@ -361,9 +361,8 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "Approved w/ conditions; owner to merge",
-      "owner": "",
-      "needs": "Agent to pick up"
+      "note": "Merged",
+      "owner": ""
     },
     "474": {
       "label": "minted keys",
