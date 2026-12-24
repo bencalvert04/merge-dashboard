@@ -434,7 +434,7 @@
     },
     "475": {
       "label": "closure check",
-      "note": "Ray's agent merged main; Platform idle",
+      "note": "Ray's agent pushing fixes; Platform idle",
       "owner": "ray-delivery"
     },
     "485": {
@@ -467,8 +467,9 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes"
+      "owner": "Platform",
+      "note": "No one working; Ray's review open",
+      "needs": "Ben to pick up"
     },
     "410": {
       "owner": "ray-delivery",
@@ -586,8 +587,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent renumbering migration; Ben re-reviews",
-      "owner": "ray-delivery"
+      "note": "No one working; waiting on Ben",
+      "owner": "ray-delivery",
+      "needs": "Ben to re-review and approve"
     },
     "567": {
       "label": "reservation retry",
@@ -619,7 +621,7 @@
       "owner": "Platform",
       "note": "ready; CodeQL check failing",
       "label": "Digits keys routes",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "609": {
       "owner": "Product",
