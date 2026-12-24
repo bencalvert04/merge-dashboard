@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Ray's agent pushing fixes",
-      "owner": "ray-delivery"
+      "note": "No one working; Ray's agent idle",
+      "needs": "Ray to pick up"
     },
     "195": {
       "label": "Postgres keys",
@@ -587,9 +587,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "No one working; waiting on Ben",
-      "owner": "ray-delivery",
-      "needs": "Ben to re-review and approve"
+      "note": "Ray's agent pushing live-run fixes",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
@@ -618,8 +617,7 @@
       "label": "sign-up caps"
     },
     "604": {
-      "owner": "Platform",
-      "note": "ready; CodeQL check failing",
+      "note": "No one working; Ray reviewed, CodeQL failing",
       "label": "Digits keys routes",
       "needs": "Ben to pick up"
     },
@@ -630,8 +628,6 @@
       "needs": "Ben to pick up"
     },
     "611": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing Minute fixes",
       "label": "Minute fix"
     },
     "612": {
