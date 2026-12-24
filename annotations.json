@@ -463,15 +463,16 @@
     },
     "494": {
       "label": "charge outbox",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing; Platform waiting on review",
-      "prev_owner": "ray-delivery"
+      "owner": "Platform",
+      "note": "No one working; waiting on Ray's review",
+      "prev_owner": "ray-delivery",
+      "needs": "Ray to review"
     },
     "495": {
       "label": "wallet client",
       "owner": "Platform",
       "note": "No one working; stacked on #494",
-      "needs": "Ben to clear #494 first"
+      "needs": "Ray to clear #494 first"
     },
     "410": {
       "owner": "ray-delivery",
@@ -530,7 +531,7 @@
     "508": {
       "label": "CLI and SDKs",
       "note": "No one working; waiting on Ray's review",
-      "owner": "ray-delivery",
+      "owner": "Product",
       "prev_owner": "Product",
       "needs": "Ray to review"
     },
@@ -549,7 +550,7 @@
     "512": {
       "label": "policy levers",
       "note": "No one working; waiting on Ray's review",
-      "owner": "ray-delivery",
+      "owner": "Product",
       "prev_owner": "Product",
       "needs": "Ray to review"
     },
@@ -640,10 +641,11 @@
       "label": "Minute fix"
     },
     "612": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing review fixes",
+      "owner": "Product",
+      "note": "No one working; claim stale 2 h",
       "label": "Minute trust",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ben to pick up"
     },
     "613": {
       "owner": "Product",
