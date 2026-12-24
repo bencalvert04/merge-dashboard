@@ -620,15 +620,13 @@
     },
     "624": {
       "label": "v1 route wiring",
-      "owner": "Product",
-      "note": "Ray approved; no one working",
-      "needs": "Ben to merge"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushed a commit; Ben to merge"
     },
     "639": {
       "label": "erasure wiring",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ray's agent",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent pushed fixes recently"
     },
     "673": {
       "label": "surface follow-ups",
