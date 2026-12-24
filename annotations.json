@@ -663,13 +663,13 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "Quality reviewing; waiting on Ben's approval",
-      "needs": "Ben to approve"
+      "note": "Quality done; no one working",
+      "needs": "Ray to pick up"
     },
     "670": {
       "owner": "ray-delivery",
-      "note": "Quality reviewing; waiting on Ben's approval",
-      "needs": "Ben to approve"
+      "note": "Quality done; no one working",
+      "needs": "Ray to pick up"
     }
   },
   "upcoming": [
