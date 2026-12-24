@@ -418,7 +418,7 @@
     "487": {
       "label": "local stack",
       "owner": "ray-delivery",
-      "note": "Ray's agent merging main after #604"
+      "note": "Ray's agent merging main; review pending"
     },
     "488": {
       "label": "billing holds",
@@ -577,7 +577,7 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "No one working; draft, Ray's fixes in",
+      "note": "Ray's agent on final fixes; review next",
       "owner": "ray-delivery"
     },
     "595": {
