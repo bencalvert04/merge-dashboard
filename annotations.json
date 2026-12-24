@@ -523,11 +523,11 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "ray-delivery",
-      "note": "Ray's agent fixing billing; Platform waiting on review"
+      "note": "Ray's agent folding in org-delete fix"
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Ray's agent pushing fixes; Product waiting",
+      "note": "Ray's agent pushing SDK fixes and docs",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -649,7 +649,7 @@
     },
     "617": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing demo-seed fixes",
+      "note": "Ray's agent pushing demo-seed fixes and docs",
       "label": "demo seed"
     },
     "618": {
