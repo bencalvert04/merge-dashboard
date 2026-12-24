@@ -625,8 +625,8 @@
     "639": {
       "label": "erasure wiring",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on review",
-      "needs": "Ray to pick up"
+      "note": "Ben approved; no one working; waiting on Ray to merge",
+      "needs": "Ray to merge"
     },
     "673": {
       "label": "surface follow-ups",
