@@ -569,9 +569,8 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "No one working; lands after #493",
-      "owner": "ray-delivery",
-      "needs": "Ray to clear #493 first"
+      "note": "Ray's agent pushing fixes; lands after #493",
+      "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
