@@ -581,7 +581,7 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray merging main; Quality reviewing",
+      "note": "Ray's agent pushing fixes; Ben to approve when ready",
       "owner": "ray-delivery"
     },
     "567": {
