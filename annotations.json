@@ -563,7 +563,7 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "Ray's agent pushing fixes",
+      "note": "merged",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -669,7 +669,7 @@
     },
     "619": {
       "owner": "Product",
-      "note": "Product working",
+      "note": "Product quiet 2 h; open to claim",
       "label": "approve and reject"
     },
     "616": {
