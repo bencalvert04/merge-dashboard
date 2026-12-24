@@ -613,8 +613,7 @@
     },
     "590": {
       "label": "group trust keys",
-      "note": "Approved; no one working",
-      "needs": "Ray to pick up"
+      "note": "Merged"
     },
     "541": {
       "owner": "Platform",
