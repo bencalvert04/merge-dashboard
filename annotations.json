@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "No one working; Ray's agent idle",
-      "needs": "Ray to pick up"
+      "note": "Fixes in; ready for Ben",
+      "needs": "Ben to approve"
     },
     "195": {
       "label": "Postgres keys",
@@ -527,7 +527,7 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Ray's agent pushing SDK fixes and docs",
+      "note": "Ray's agent pushing fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -539,7 +539,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent pushing KYC fixes",
+      "note": "Renumbering, then ready",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -587,8 +587,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing live-run fixes",
-      "owner": "ray-delivery"
+      "note": "Ready; waiting on Ben",
+      "owner": "ray-delivery",
+      "needs": "Ben to approve"
     },
     "567": {
       "label": "reservation retry",
@@ -628,11 +629,12 @@
       "needs": "Ben to pick up"
     },
     "611": {
-      "label": "Minute fix"
+      "label": "Minute fix",
+      "note": "merged"
     },
     "612": {
       "owner": "Product",
-      "note": "No one working; Ray left review comments",
+      "note": "No one working; Ray reviewed",
       "label": "Minute trust",
       "prev_owner": "Product",
       "needs": "Ben to address Ray's review"
