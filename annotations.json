@@ -453,9 +453,10 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent pushing fixes",
+      "note": "No one working; claim idle",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ben to pick up"
     },
     "494": {
       "label": "charge outbox",
@@ -567,8 +568,9 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent pushing fixes",
-      "owner": "ray-delivery"
+      "note": "No one working; claim idle",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "532": {
       "label": "org deletion hold",
