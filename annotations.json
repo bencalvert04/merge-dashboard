@@ -529,10 +529,9 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "No one working; Product quiet 2 h",
-      "owner": "Product",
-      "prev_owner": "ray-delivery",
-      "needs": "Ben to pick up"
+      "note": "Ray's agent pushing fixes; Product waiting",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "509": {
       "label": "faster test databases",
@@ -542,7 +541,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent on docs fix",
+      "note": "Ray's agent pushing KYC fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
