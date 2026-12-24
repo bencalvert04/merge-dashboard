@@ -434,7 +434,7 @@
     },
     "475": {
       "label": "closure check",
-      "note": "Ray's agent pushing fixes; Platform idle",
+      "note": "Ray's agent pushing fixes; Platform holds claim",
       "owner": "ray-delivery"
     },
     "485": {
