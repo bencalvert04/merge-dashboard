@@ -359,8 +359,9 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "Ben approved w/ conditions; owner merges",
-      "owner": "ray-delivery"
+      "note": "Approved w/ conditions; owner to merge",
+      "owner": "",
+      "needs": "Agent to pick up"
     },
     "474": {
       "label": "minted keys",
