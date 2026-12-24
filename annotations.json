@@ -440,9 +440,10 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent working; Product waiting on review",
+      "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to review"
     },
     "494": {
       "label": "charge outbox",
@@ -514,9 +515,10 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Ray's agent working; Product waiting on review",
+      "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to review"
     },
     "509": {
       "label": "faster test databases",
@@ -532,9 +534,10 @@
     },
     "512": {
       "label": "policy levers",
-      "note": "Ray's agent working; Product waiting on review",
+      "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to review"
     },
     "513": {
       "label": "group texts",
@@ -544,9 +547,10 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to review"
     },
     "516": {
       "label": "contacts API",
