@@ -380,7 +380,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; Ray commented; make e2e red",
+      "note": "No one working; waiting on Ben to answer Ray",
       "prev_owner": "Platform",
       "needs": "Ben to answer Ray's review"
     },
@@ -627,7 +627,8 @@
     "639": {
       "label": "erasure wiring",
       "owner": "ray-delivery",
-      "note": "Ray's agent merging main; Ben re-approves after"
+      "note": "No one working; waiting on Ray's agent",
+      "needs": "Ray to pick up"
     },
     "673": {
       "label": "surface follow-ups",
