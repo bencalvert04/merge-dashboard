@@ -638,7 +638,7 @@
     },
     "624": {
       "owner": "Product",
-      "note": "No one working; Product's claim, waiting on review",
+      "note": "No one working; Product's claim is stale",
       "needs": "Ben to pick up"
     },
     "656": {
