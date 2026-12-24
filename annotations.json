@@ -526,8 +526,7 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
-      "owner": "ray-delivery",
+      "note": "Merged",
       "prev_owner": "Product"
     },
     "509": {
