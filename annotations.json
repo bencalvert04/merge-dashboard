@@ -253,9 +253,10 @@
     },
     "414": {
       "label": "hold batches",
-      "note": "Ray's agent merging main after approval",
+      "note": "No one working; Ray to merge",
       "owner": "ray-delivery",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "ray-delivery",
+      "needs": "Ray to merge"
     },
     "365": {
       "label": "merged",
@@ -380,7 +381,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Platform pushed docs fix; CI running",
+      "note": "Ben pushed fixes; no one active",
       "prev_owner": "Platform"
     },
     "430": {
@@ -509,9 +510,10 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "owner": "ray-delivery",
-      "note": "Ray's agent fixing and reviewing; Platform waiting",
-      "prev_owner": "Platform"
+      "owner": "Platform",
+      "note": "No one working; Platform stale, Ray fixes in",
+      "prev_owner": "Platform",
+      "needs": "Agent to pick up"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -555,7 +557,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "No one working; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
