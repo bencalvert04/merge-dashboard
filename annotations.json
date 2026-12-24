@@ -634,8 +634,7 @@
     },
     "679": {
       "label": "decide-holds e2e fix",
-      "owner": "ray-delivery",
-      "note": "Ray's agent: test fix ready for Quality review"
+      "note": "Closed; superseded by #624"
     },
     "656": {
       "note": "Merged"
