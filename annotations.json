@@ -359,9 +359,8 @@
     },
     "384": {
       "label": "messages partitions",
-      "note": "Quality re-reviewing Ray's fixes",
-      "prev_owner": "ray-delivery",
-      "owner": null
+      "note": "Ben approved w/ conditions; owner merges",
+      "owner": "ray-delivery"
     },
     "474": {
       "label": "minted keys",
@@ -372,8 +371,8 @@
     "476": {
       "label": "org closures",
       "owner": "Platform",
-      "note": "no one working; waiting on Ray's review",
-      "needs": "Ray to review"
+      "note": "no one working; Platform claim stale",
+      "needs": "Agent to pick up"
     },
     "477": {
       "label": "key changes",
