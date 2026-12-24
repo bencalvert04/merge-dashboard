@@ -598,7 +598,8 @@
     },
     "590": {
       "label": "group trust keys",
-      "note": "Approved"
+      "note": "Approved; no one working",
+      "needs": "Ray to pick up"
     }
   },
   "upcoming": [
