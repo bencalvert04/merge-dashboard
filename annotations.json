@@ -568,8 +568,8 @@
     "532": {
       "label": "org deletion hold",
       "owner": "ray-delivery",
-      "note": "No one working; Ray holds claim",
-      "needs": "Ray to pick up"
+      "note": "Ben approved; waiting on Ray to merge",
+      "needs": "Ray to merge (approved)"
     },
     "595": {
       "label": "live-run guards",
