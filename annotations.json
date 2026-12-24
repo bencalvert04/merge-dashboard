@@ -380,9 +380,8 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray approved; waiting on Ben to merge",
-      "prev_owner": "Platform",
-      "needs": "Ben to merge"
+      "note": "Merged",
+      "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
