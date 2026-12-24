@@ -453,10 +453,9 @@
     },
     "493": {
       "label": "erasure",
-      "note": "No one working; lands after #587",
+      "note": "Ray's agent working; lands after #587",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ray to clear #587 first"
+      "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
@@ -568,13 +567,12 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "No one working; review changes requested",
-      "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent working; cleared, waits its turn",
+      "owner": "ray-delivery"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Draft; no one working; queued after #493",
+      "note": "Ray's agent working; lands after #493",
       "owner": "ray-delivery"
     },
     "595": {
@@ -596,10 +594,9 @@
       "label": "payment signals"
     },
     "579": {
-      "owner": "Platform",
-      "note": "No one working; Platform holds claim, queued after #493",
-      "label": "number fees",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; Platform holds claim",
+      "label": "number fees"
     },
     "581": {
       "owner": "Platform",
@@ -641,9 +638,8 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "No one working; Ray claim idle; copy strings due AM",
-      "label": "held texts",
-      "needs": "Ben to pick up"
+      "note": "Ray's copy of two strings due AM",
+      "label": "held texts"
     },
     "619": {
       "owner": "Product",
