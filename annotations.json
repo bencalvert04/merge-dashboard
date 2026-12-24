@@ -596,10 +596,11 @@
       "label": "payment signals"
     },
     "579": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent working; Platform holds claim",
+      "owner": "Platform",
+      "note": "No one working; Platform holds claim",
       "label": "number fees",
-      "prev_owner": "ray-delivery"
+      "prev_owner": "ray-delivery",
+      "needs": "Ben to pick up"
     },
     "581": {
       "owner": "Platform",
