@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Unblocked: #202 merged; no one working",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent pushing fixes",
+      "owner": "ray-delivery"
     },
     "195": {
       "label": "Postgres keys",
@@ -396,7 +396,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing docs; Platform waiting on review",
+      "note": "Ray's agent pushing; Platform waiting on review",
       "prev_owner": "Platform"
     },
     "430": {
@@ -457,7 +457,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent pushing erasure fixes; Ray reviewing",
+      "note": "Ray's agent pushing fixes; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -525,7 +525,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review"
+      "note": "Ray's agent fixing tests; Platform waiting on review"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -567,7 +567,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "Ray's agent merging main; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -666,8 +666,9 @@
     },
     "619": {
       "owner": "Product",
-      "note": "Product quiet 2 h; open to claim",
-      "label": "approve and reject"
+      "note": "No one working; Product quiet 2 h",
+      "label": "approve and reject",
+      "needs": "Ben to pick up"
     },
     "616": {
       "label": "CI fix",
