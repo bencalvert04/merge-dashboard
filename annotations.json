@@ -594,10 +594,8 @@
       "note": "Merged"
     },
     "541": {
-      "owner": "Platform",
-      "note": "No one working; Ray's review comments open",
-      "label": "payment signals",
-      "needs": "Ben to pick up"
+      "note": "Merged",
+      "label": "payment signals"
     },
     "579": {
       "owner": "Platform",
@@ -628,9 +626,9 @@
     },
     "612": {
       "owner": "Product",
-      "note": "No one working; Ray review comments open",
+      "note": "No one working; waiting on Ray's review",
       "label": "Minute trust",
-      "needs": "Ben to pick up"
+      "needs": "Ben to address Ray's review"
     },
     "613": {
       "owner": "ray-delivery",
