@@ -388,9 +388,7 @@
     },
     "476": {
       "label": "org closures",
-      "owner": "Platform",
-      "note": "No one working; waiting on Ray's review",
-      "needs": "Ray to review"
+      "note": "Closed without merge"
     },
     "477": {
       "label": "key changes",
