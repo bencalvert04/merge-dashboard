@@ -527,7 +527,7 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes"
+      "note": "Ray's agent pushing fixes; Platform waiting on review"
     },
     "508": {
       "label": "CLI and SDKs",
