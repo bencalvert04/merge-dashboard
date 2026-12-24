@@ -582,8 +582,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes; Ben to approve when ready",
-      "owner": "ray-delivery"
+      "note": "No one working; Ray waiting on Ben's approval",
+      "owner": "ray-delivery",
+      "needs": "Ben to re-review and approve"
     },
     "567": {
       "label": "reservation retry",
@@ -660,8 +661,9 @@
       "note": "Ray's agent merging main after #604"
     },
     "624": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes"
+      "owner": "Product",
+      "note": "No one working; Ray's fixes in, final review",
+      "needs": "Ben to pick up"
     }
   },
   "upcoming": [
