@@ -588,8 +588,9 @@
     },
     "579": {
       "label": "number fees",
-      "owner": "ray-delivery",
-      "note": "Ray's agent merging main, then review"
+      "owner": "Platform",
+      "note": "No one working; Platform's claim is stale",
+      "needs": "Ben to pick up"
     },
     "581": {
       "owner": "Platform",
