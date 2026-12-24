@@ -586,8 +586,9 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Ray pushing fixes; Quality reviewing",
-      "owner": "ray-delivery"
+      "note": "No one active 60+ min; Ben added a test",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "590": {
       "label": "group trust keys",
