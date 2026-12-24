@@ -621,11 +621,10 @@
       "needs": "Ben to address Ray's review"
     },
     "613": {
-      "owner": "Product",
-      "note": "No one working; Product holds claim",
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Product waiting",
       "label": "demo keys",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "617": {
       "owner": "Product",
