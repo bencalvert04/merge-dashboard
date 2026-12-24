@@ -628,9 +628,8 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "No one working; Product's claim stale; conflicts main",
-      "owner": "Product",
-      "needs": "Ben to pick up"
+      "note": "Ray's agent merging main in; no force-push",
+      "owner": "ray-delivery"
     },
     "679": {
       "label": "decide-holds e2e fix",
