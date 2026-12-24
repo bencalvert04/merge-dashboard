@@ -417,9 +417,8 @@
     },
     "487": {
       "label": "local stack",
-      "owner": "Platform",
-      "note": "Platform waiting on Ray's review",
-      "needs": "Ray to review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing deploy fixes"
     },
     "488": {
       "label": "billing holds",
