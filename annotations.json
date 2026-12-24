@@ -635,10 +635,9 @@
       "needs": "Ben to pick up"
     },
     "611": {
-      "owner": "Product",
-      "note": "No one working; claim stale 2 h; CI red",
-      "label": "Minute fix",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes; Product holds claim",
+      "label": "Minute fix"
     },
     "612": {
       "owner": "Product",
