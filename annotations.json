@@ -591,9 +591,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Changes requested; no one working",
-      "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent pushing fixes after Ben's review",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
