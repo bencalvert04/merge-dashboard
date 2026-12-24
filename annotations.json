@@ -567,7 +567,7 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent working; next in landing order",
+      "note": "Cleared; waits its turn in landing order",
       "owner": "ray-delivery"
     },
     "532": {
