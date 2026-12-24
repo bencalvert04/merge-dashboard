@@ -380,7 +380,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ben to answer Ray",
+      "note": "Ray reviewed; no one working; waiting on Ben",
       "prev_owner": "Platform",
       "needs": "Ben to answer Ray's review"
     },
@@ -625,8 +625,8 @@
     "639": {
       "label": "erasure wiring",
       "owner": "ray-delivery",
-      "note": "Ben approved; no one working; waiting on Ray to merge",
-      "needs": "Ray to merge"
+      "note": "Ray waiting on Ben's re-approval; no one working",
+      "needs": "Ben to re-approve after main merge"
     },
     "673": {
       "label": "surface follow-ups",
