@@ -242,7 +242,7 @@
       "label": "Agent API",
       "note": "Approved; no one working",
       "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "needs": "Ben to pick up"
     },
     "371": {
       "label": "key auth",
@@ -563,9 +563,10 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "No one working; Product waiting on review",
+      "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to review"
     },
     "519": {
       "label": "voice calls",
@@ -590,7 +591,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Changes requested"
+      "note": "Changes requested; no one working",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "567": {
       "label": "reservation retry",
