@@ -565,9 +565,7 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ben approved, pushed fix; Ray to re-review",
-      "owner": "ray-delivery",
-      "needs": "Ray to re-review"
+      "note": "Merged"
     },
     "532": {
       "label": "org deletion hold",
