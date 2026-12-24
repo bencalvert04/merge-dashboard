@@ -393,9 +393,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ray's review",
+      "note": "No one working; no update since 23 Dec",
       "prev_owner": "Platform",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "430": {
       "label": "sign-up guard",
@@ -588,9 +588,7 @@
     },
     "579": {
       "label": "number fees",
-      "owner": "Platform",
-      "note": "No one working; Platform's claim is stale",
-      "needs": "Ben to pick up"
+      "note": "merged"
     },
     "581": {
       "owner": "Platform",
@@ -618,10 +616,8 @@
       "label": "demo keys"
     },
     "617": {
-      "owner": "Product",
-      "note": "No one working; Product holds claim",
       "label": "demo seed",
-      "needs": "Ben to pick up"
+      "note": "merged"
     },
     "618": {
       "owner": null,
