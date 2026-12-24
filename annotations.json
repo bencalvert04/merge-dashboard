@@ -615,16 +615,14 @@
       "note": "merged"
     },
     "612": {
-      "owner": "Product",
-      "note": "No one working; Ray review comments open",
-      "label": "Minute trust",
-      "needs": "Ben to address Ray's review"
+      "note": "Merged",
+      "label": "Minute trust"
     },
     "613": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Product holds claim",
+      "owner": "Product",
+      "note": "No one working; Ray reviewed",
       "label": "demo keys",
-      "prev_owner": "Product"
+      "needs": "Ben to pick up"
     },
     "617": {
       "owner": "ray-delivery",
