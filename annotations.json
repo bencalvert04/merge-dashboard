@@ -544,7 +544,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent pushing fixes; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -569,7 +569,7 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent pushing fixes; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -622,7 +622,7 @@
     },
     "581": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent pushing fixes; Platform waiting on review",
       "label": "sign-up caps"
     },
     "604": {
