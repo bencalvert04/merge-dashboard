@@ -468,7 +468,7 @@
     "495": {
       "label": "wallet client",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing wallet test fixes"
+      "note": "Ray's agent pushing fixes; Platform waiting on review"
     },
     "410": {
       "owner": "ray-delivery",
@@ -526,7 +526,7 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent pushing fixes; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -538,7 +538,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent renumbering migration",
+      "note": "Ray's agent renumbering; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
