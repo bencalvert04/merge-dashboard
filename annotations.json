@@ -457,10 +457,9 @@
     },
     "493": {
       "label": "erasure",
-      "note": "No one working; waiting on Ray's review",
+      "note": "Ray's agent pushing erasure fixes; Ray reviewing",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
@@ -533,7 +532,7 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review"
     },
     "509": {
       "label": "faster test databases",
@@ -552,7 +551,7 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review"
     },
     "513": {
       "label": "group texts",
