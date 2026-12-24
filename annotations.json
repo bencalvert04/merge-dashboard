@@ -661,10 +661,9 @@
       "needs": "Ben to address Ray's review"
     },
     "619": {
-      "owner": "Product",
-      "note": "No one working; Product quiet 2 h",
-      "label": "approve and reject",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing approve/reject fixes",
+      "label": "approve and reject"
     },
     "616": {
       "label": "CI fix",
