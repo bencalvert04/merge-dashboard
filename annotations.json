@@ -635,9 +635,8 @@
     },
     "618": {
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ray's copy",
-      "label": "held texts",
-      "needs": "Ray to send two strings"
+      "note": "Ray's agent running CI on demo chain",
+      "label": "held texts"
     },
     "619": {
       "owner": "Product",
