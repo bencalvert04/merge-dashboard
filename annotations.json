@@ -677,7 +677,7 @@
     },
     "616": {
       "owner": "Quality",
-      "note": "Quality working; main CI fix",
+      "note": "Quality CI fix; no update for 2 h",
       "label": "CI fix"
     }
   },
