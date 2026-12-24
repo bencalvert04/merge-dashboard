@@ -593,7 +593,7 @@
       "label": "number fees",
       "owner": "Platform",
       "note": "No one working; lands after #493",
-      "needs": "Ray to clear #587 first"
+      "needs": "Ray to clear #493 first"
     },
     "581": {
       "owner": "Platform",
