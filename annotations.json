@@ -637,7 +637,7 @@
     },
     "612": {
       "owner": "Product",
-      "note": "No one working; Ray reviewed; Product waiting",
+      "note": "No one working; Ray left review comments",
       "label": "Minute trust",
       "prev_owner": "Product",
       "needs": "Ben to address Ray's review"
