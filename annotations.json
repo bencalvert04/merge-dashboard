@@ -604,10 +604,10 @@
       "needs": "Ray to review"
     },
     "579": {
-      "owner": "Platform",
-      "note": "Ray reviewed; no one working on fixes",
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes",
       "label": "number fees",
-      "needs": "Ben to answer Ray's review"
+      "prev_owner": "Platform"
     },
     "581": {
       "owner": "Platform",
