@@ -291,8 +291,7 @@
     "413": {
       "label": "stuck text",
       "owner": "ray-delivery",
-      "note": "No one working; Ray to renumber and merge",
-      "needs": "Ray to merge"
+      "note": "Ray's agent pushing fixes; Ray to renumber, merge"
     },
     "228": {
       "label": "US + DC only",
@@ -389,9 +388,8 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Stacked on #476; no one working",
-      "prev_owner": "Platform",
-      "needs": "Ben to clear #476 first"
+      "note": "Ray's agent pushing fixes; waits on #476",
+      "prev_owner": "Platform"
     },
     "430": {
       "label": "sign-up guard",
