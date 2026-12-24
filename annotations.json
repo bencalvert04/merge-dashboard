@@ -628,7 +628,7 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "No one working; conflicts with main",
+      "note": "No one working; Product's claim stale; conflicts main",
       "owner": "Product",
       "needs": "Ben to pick up"
     },
