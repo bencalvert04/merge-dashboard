@@ -667,8 +667,9 @@
     },
     "618": {
       "owner": "Product",
-      "note": "Product working",
-      "label": "held texts"
+      "note": "No one working; claim stale 2 h",
+      "label": "held texts",
+      "needs": "Ben to pick up"
     },
     "619": {
       "owner": "Product",
