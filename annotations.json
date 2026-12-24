@@ -461,9 +461,8 @@
     },
     "494": {
       "label": "charge outbox",
-      "owner": "Platform",
-      "note": "No one working; Ray reviewed, Platform waiting",
-      "needs": "Ben to address Ray's review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent on billing fixes; Platform ready"
     },
     "495": {
       "label": "wallet client",
@@ -545,10 +544,9 @@
     },
     "512": {
       "label": "policy levers",
-      "note": "No one working; waiting on Ray's review",
-      "owner": "Product",
-      "prev_owner": "Product",
-      "needs": "Ray to review"
+      "note": "Ray's agent pushing policy fixes",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "513": {
       "label": "group texts",
@@ -587,8 +585,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing migration and guard fixes",
-      "owner": "ray-delivery"
+      "note": "Ready; waiting on Ben to approve",
+      "owner": "ray-delivery",
+      "needs": "Ben to approve"
     },
     "567": {
       "label": "reservation retry",
@@ -632,11 +631,10 @@
       "note": "merged"
     },
     "612": {
-      "owner": "Product",
-      "note": "No one working; waiting on Ben to address review",
+      "owner": "ray-delivery",
+      "note": "Ray's agent on review fixes",
       "label": "Minute trust",
-      "prev_owner": "Product",
-      "needs": "Ben to address Ray's review"
+      "prev_owner": "Product"
     },
     "613": {
       "owner": "ray-delivery",
