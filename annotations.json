@@ -396,7 +396,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing; Platform waiting on review",
+      "note": "Ray's agent pushing key-change fixes",
       "prev_owner": "Platform"
     },
     "430": {
@@ -584,7 +584,7 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent merging main; storage fixes",
       "owner": "ray-delivery"
     },
     "532": {
@@ -593,7 +593,7 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes",
+      "note": "Ray's agent pushing Minute guard fixes",
       "owner": "ray-delivery"
     },
     "567": {
@@ -618,8 +618,8 @@
       "needs": "Ray to review"
     },
     "581": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review",
+      "owner": "Platform",
+      "note": "merged",
       "label": "sign-up caps"
     },
     "604": {
@@ -636,7 +636,7 @@
     },
     "611": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Product holds claim",
+      "note": "Ray's agent pushing Minute fixes",
       "label": "Minute fix"
     },
     "612": {
