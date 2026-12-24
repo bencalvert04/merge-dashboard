@@ -263,7 +263,7 @@
     "414": {
       "label": "hold batches",
       "note": "merged",
-      "owner": "ray-delivery",
+      "owner": null,
       "prev_owner": "ray-delivery"
     },
     "365": {
@@ -319,7 +319,7 @@
     "415": {
       "label": "merged",
       "note": "merged",
-      "owner": "ray-delivery"
+      "owner": null
     },
     "406": {
       "label": "merged",
@@ -354,7 +354,7 @@
     "412": {
       "label": "merged",
       "note": "merged (via #381)",
-      "owner": "ray-delivery"
+      "owner": null
     },
     "397": {
       "label": "merged",
@@ -373,7 +373,7 @@
     },
     "474": {
       "label": "minted keys",
-      "owner": "ray-delivery",
+      "owner": null,
       "note": "Merged",
       "prev_owner": "Platform"
     },
@@ -385,12 +385,12 @@
     },
     "430": {
       "label": "sign-up guard",
-      "owner": "ray-delivery",
+      "owner": null,
       "note": "merged"
     },
     "450": {
       "label": "platform user",
-      "owner": "ray-delivery",
+      "owner": null,
       "note": "Merged",
       "prev_owner": "Platform"
     },
@@ -444,7 +444,7 @@
       "note": "merged"
     },
     "410": {
-      "owner": "ray-delivery",
+      "owner": null,
       "note": "merged"
     },
     "345": {
@@ -526,7 +526,7 @@
     "514": {
       "label": "pairing and blocks",
       "note": "merged",
-      "owner": "ray-delivery",
+      "owner": null,
       "prev_owner": "Product"
     },
     "516": {
