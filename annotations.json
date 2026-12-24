@@ -451,10 +451,9 @@
     },
     "493": {
       "label": "erasure",
-      "note": "No one working; lands after #587",
+      "note": "Ben's agent pushing fixes; Ray to re-review",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ray to clear #587 first"
+      "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
