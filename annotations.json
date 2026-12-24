@@ -638,10 +638,9 @@
       "needs": "Ben to pick up"
     },
     "618": {
-      "owner": "",
-      "note": "No one working; no claim; Ray reviewed",
-      "label": "held texts",
-      "needs": "Ben to address Ray's review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent; copy for 2 strings pending",
+      "label": "held texts"
     },
     "619": {
       "owner": "Product",
