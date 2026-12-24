@@ -461,7 +461,7 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "494": {
       "label": "charge outbox",
@@ -536,7 +536,7 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "509": {
       "label": "faster test databases",
@@ -549,14 +549,14 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "512": {
       "label": "policy levers",
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "513": {
       "label": "group texts",
@@ -569,21 +569,21 @@
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "516": {
       "label": "contacts API",
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "519": {
       "label": "voice calls",
       "note": "No one working; waiting on Ray's review",
       "owner": "ray-delivery",
       "prev_owner": "Product",
-      "needs": "Ray to review"
+      "needs": "Ben to pick up"
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
