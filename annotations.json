@@ -577,9 +577,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "No one working; Ray's fixes pending",
+      "note": "No one working; waiting on Ben's approval",
       "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "needs": "Ben to approve"
     },
     "567": {
       "label": "reservation retry",
@@ -594,11 +594,10 @@
       "label": "payment signals"
     },
     "579": {
-      "owner": "Platform",
-      "note": "No one working; Ben to answer Ray's review",
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; Platform holds claim",
       "label": "number fees",
-      "prev_owner": "ray-delivery",
-      "needs": "Ben to answer Ray's review"
+      "prev_owner": "ray-delivery"
     },
     "581": {
       "owner": "Platform",
@@ -663,12 +662,13 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "No one working; ready for review",
-      "needs": "Ray to pick up"
+      "note": "No one working; waiting on Ben's approval",
+      "needs": "Ben to approve"
     },
     "670": {
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes"
+      "note": "No one working; waiting on Ben's approval",
+      "needs": "Ben to approve"
     }
   },
   "upcoming": [
