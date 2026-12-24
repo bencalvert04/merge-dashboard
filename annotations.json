@@ -610,9 +610,9 @@
       "label": "sign-up caps"
     },
     "604": {
-      "note": "No one working; Ray reviewed, CodeQL failing",
+      "note": "Ray reviewed; CodeQL failing",
       "label": "Digits keys routes",
-      "needs": "Ben to pick up"
+      "needs": "Ben to address Ray's review"
     },
     "609": {
       "owner": "Product",
