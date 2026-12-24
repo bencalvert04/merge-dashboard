@@ -594,9 +594,10 @@
       "label": "payment signals"
     },
     "579": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent working; lands after #493",
-      "label": "number fees"
+      "label": "number fees",
+      "owner": "Platform",
+      "note": "No one working; Platform holds claim",
+      "needs": "Ben to pick up"
     },
     "581": {
       "owner": "Platform",
