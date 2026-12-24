@@ -396,7 +396,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing docs; Ray reviewing",
+      "note": "Ray's agent pushing docs; Platform waiting on review",
       "prev_owner": "Platform"
     },
     "430": {
@@ -542,7 +542,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "Ray's agent merging main; Product waiting on review",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
