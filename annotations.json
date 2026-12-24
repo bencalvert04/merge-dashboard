@@ -539,9 +539,10 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent pushing KYC fixes",
+      "note": "Fixes pushed; waiting on Ray's approval",
       "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ray to approve"
     },
     "512": {
       "label": "policy levers",
