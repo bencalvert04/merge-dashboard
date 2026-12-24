@@ -451,7 +451,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ben's agent pushing fixes; Ray to re-review",
+      "note": "Ray's agent pushing fixes; Ben folding in",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -565,7 +565,7 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ben pushed migration fix; Ray to re-review",
+      "note": "Ben approved, pushed fix; Ray to re-review",
       "owner": "ray-delivery",
       "needs": "Ray to re-review"
     },
