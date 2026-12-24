@@ -395,9 +395,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working since 06:40",
+      "note": "No one working; waiting on Ray's review",
       "prev_owner": "Platform",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review, after #476"
     },
     "430": {
       "label": "sign-up guard",
@@ -582,9 +582,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "No one working; Ray waiting on Ben's approval",
-      "owner": "ray-delivery",
-      "needs": "Ben to re-review and approve"
+      "note": "Ray's agent pushing fixes; Ben's review next",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
