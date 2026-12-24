@@ -628,9 +628,7 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "No one working; waiting on Ray's review",
-      "owner": "Product",
-      "needs": "Ben to pick up"
+      "note": "Merged"
     },
     "679": {
       "label": "decide-holds e2e fix",
