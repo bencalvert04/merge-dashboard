@@ -581,7 +581,7 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent renumbering migrations; Ben's review next",
+      "note": "Ray's agent pushing migration fixes now",
       "owner": "ray-delivery"
     },
     "567": {
