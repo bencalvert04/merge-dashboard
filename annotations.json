@@ -457,16 +457,15 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "Ray's agent pushing erasure fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
     "494": {
       "label": "charge outbox",
-      "owner": "Platform",
-      "note": "No one working; waiting on Ray's review",
-      "prev_owner": "ray-delivery",
-      "needs": "Ray to review"
+      "owner": "ray-delivery",
+      "note": "Ray's agent on pre-send charge fixes",
+      "prev_owner": "Platform"
     },
     "495": {
       "label": "wallet client",
@@ -543,7 +542,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent merging main; Product waiting on review",
+      "note": "Ray's agent merging main; review fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -568,13 +567,13 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Ray's agent merging main; Product waiting on review",
+      "note": "Ray's agent merging main; review fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
     "519": {
       "label": "voice calls",
-      "note": "Ray's agent pushing fixes; Product waiting on review",
+      "note": "Ray's agent renumbering migration",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -631,7 +630,7 @@
     },
     "609": {
       "owner": "Product",
-      "note": "No one working; claim stale 2 h",
+      "note": "Ray reviewed; no one working",
       "label": "minute setup",
       "needs": "Ben to pick up"
     },
@@ -641,11 +640,10 @@
       "label": "Minute fix"
     },
     "612": {
-      "owner": "Product",
-      "note": "No one working; claim stale 2 h",
+      "owner": "ray-delivery",
+      "note": "Ray's agent on review fixes; Ray reviewing",
       "label": "Minute trust",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "613": {
       "owner": "Product",
