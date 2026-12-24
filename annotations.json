@@ -621,8 +621,8 @@
     "624": {
       "label": "v1 route wiring",
       "owner": "Product",
-      "note": "No one working; waiting on Ray's review",
-      "needs": "Ben to pick up"
+      "note": "Ray approved; no one working",
+      "needs": "Ben to merge"
     },
     "639": {
       "label": "erasure wiring",
