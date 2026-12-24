@@ -537,8 +537,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Ray's agent renumbering; Product waiting on review",
-      "owner": "ray-delivery",
+      "note": "Merged",
       "prev_owner": "Product"
     },
     "512": {
