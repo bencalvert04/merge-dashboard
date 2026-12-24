@@ -544,10 +544,9 @@
     },
     "510": {
       "label": "account verification",
-      "note": "No one working; waiting on Ray's review",
+      "note": "Ray's agent pushing fixes",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "512": {
       "label": "policy levers",
@@ -570,10 +569,9 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "No one working; waiting on Ray's review",
+      "note": "Ray's agent pushing fixes",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "519": {
       "label": "voice calls",
@@ -623,8 +621,8 @@
       "needs": "Ray to review"
     },
     "581": {
-      "owner": "Platform",
-      "note": "Merging main to clear conflict; then CI",
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes",
       "label": "sign-up caps"
     },
     "604": {
