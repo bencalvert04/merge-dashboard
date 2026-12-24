@@ -628,8 +628,9 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "Ray approved; Ray's agent pushed fixes",
-      "owner": "ray-delivery"
+      "note": "Ray approved; no one working",
+      "owner": "Product",
+      "needs": "Ben to pick up"
     },
     "679": {
       "label": "decide-holds e2e fix",
