@@ -393,9 +393,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; no update since 23 Dec",
+      "note": "Platform waiting on Ray's review",
       "prev_owner": "Platform",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review"
     },
     "430": {
       "label": "sign-up guard",
