@@ -586,12 +586,12 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray's agent pushing erasure fixes; draft",
+      "note": "Ray pushed fixes; waiting on Ben to review",
       "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes; Ben re-review next",
+      "note": "Ray pushed fixes; waiting on Ben re-review",
       "owner": "ray-delivery"
     },
     "567": {
@@ -645,10 +645,9 @@
       "needs": "Ben to address Ray's review"
     },
     "613": {
-      "owner": "Product",
-      "note": "No one working; claim stale 2 h",
-      "label": "demo keys",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; Product holds the claim",
+      "label": "demo keys"
     },
     "617": {
       "owner": "Product",
