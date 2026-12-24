@@ -601,8 +601,9 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent pushing fixes to Ben's review",
-      "owner": "ray-delivery"
+      "note": "No one working; Ray's PR, waiting on Ray",
+      "owner": "ray-delivery",
+      "needs": "Ray to pick up"
     },
     "567": {
       "label": "reservation retry",
@@ -677,8 +678,9 @@
     },
     "616": {
       "owner": "Quality",
-      "note": "Quality CI fix; no update for 2 h",
-      "label": "CI fix"
+      "note": "No one working; claim stale 2 h",
+      "label": "CI fix",
+      "needs": "Ben to pick up"
     }
   },
   "upcoming": [
