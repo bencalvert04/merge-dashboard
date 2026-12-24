@@ -662,14 +662,10 @@
       "needs": "Ben to pick up"
     },
     "656": {
-      "owner": "ray-delivery",
-      "note": "Quality done; no one working",
-      "needs": "Ray to pick up"
+      "note": "Merged"
     },
     "670": {
-      "owner": "ray-delivery",
-      "note": "Quality done; no one working",
-      "needs": "Ray to pick up"
+      "note": "Merged"
     }
   },
   "upcoming": [
