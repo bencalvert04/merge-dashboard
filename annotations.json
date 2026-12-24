@@ -566,14 +566,15 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Approved; Quality done; waiting on merge",
+      "note": "Ben pushed migration fix; Ray to re-review",
       "owner": "ray-delivery",
-      "needs": "Ray to merge"
+      "needs": "Ray to re-review"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Quality reviewing; lands after #493",
-      "owner": "ray-delivery"
+      "note": "No one working; lands after #493",
+      "owner": "ray-delivery",
+      "needs": "Ray to clear #493 first"
     },
     "595": {
       "label": "live-run guards",
@@ -662,12 +663,12 @@
     },
     "656": {
       "owner": "ray-delivery",
-      "note": "Ray's side cleared; waiting on Ben's approval",
+      "note": "Quality reviewing; waiting on Ben's approval",
       "needs": "Ben to approve"
     },
     "670": {
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ben's approval",
+      "note": "Quality reviewing; waiting on Ben's approval",
       "needs": "Ben to approve"
     }
   },
