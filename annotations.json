@@ -299,8 +299,7 @@
     },
     "413": {
       "label": "stuck text",
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes"
+      "note": "Merged"
     },
     "228": {
       "label": "US + DC only",
@@ -629,9 +628,8 @@
     },
     "581": {
       "owner": "Platform",
-      "note": "conflicting with main; sign-up caps",
-      "label": "sign-up caps",
-      "needs": "Ben to resolve conflicts"
+      "note": "Merging main to clear conflict; then CI",
+      "label": "sign-up caps"
     },
     "604": {
       "owner": "Platform",
@@ -641,7 +639,7 @@
     },
     "609": {
       "owner": "Product",
-      "note": "Product working",
+      "note": "Product working; no update in 2h",
       "label": "minute setup"
     },
     "611": {
@@ -661,7 +659,7 @@
     },
     "617": {
       "owner": "Product",
-      "note": "Product working",
+      "note": "Product working; merging branches",
       "label": "demo seed"
     },
     "618": {
