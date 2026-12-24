@@ -591,8 +591,8 @@
     "579": {
       "label": "number fees",
       "owner": "Platform",
-      "note": "No one working; lands after #493",
-      "needs": "Ray to clear #493 first"
+      "note": "No one working; #493 merged, ready to rebase",
+      "needs": "Ben to pick up"
     },
     "581": {
       "owner": "Platform",
