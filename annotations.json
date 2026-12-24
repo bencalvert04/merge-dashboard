@@ -114,7 +114,8 @@
             386,
             385,
             381,
-            412
+            412,
+            532
           ]
         },
         {
@@ -127,7 +128,16 @@
         {
           "name": "Storage",
           "prs": [
-            384
+            384,
+            587
+          ]
+        },
+        {
+          "name": "Carrier / groups",
+          "prs": [
+            595,
+            567,
+            590
           ]
         }
       ]
@@ -568,6 +578,26 @@
       "label": "paste-key sign-in (MVP)",
       "note": "Merged",
       "prev_owner": "ray-delivery"
+    },
+    "587": {
+      "label": "hold copy batches",
+      "note": "Needs main merged in"
+    },
+    "532": {
+      "label": "org deletion hold",
+      "note": "Draft"
+    },
+    "595": {
+      "label": "live-run guards",
+      "note": "Changes requested"
+    },
+    "567": {
+      "label": "reservation retry",
+      "note": "Changes requested"
+    },
+    "590": {
+      "label": "group trust keys",
+      "note": "In review"
     }
   },
   "upcoming": [
