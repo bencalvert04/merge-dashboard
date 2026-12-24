@@ -378,8 +378,9 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review",
-      "prev_owner": "Platform"
+      "note": "No one working; waiting on Ray's review",
+      "prev_owner": "Platform",
+      "needs": "Ray to review"
     },
     "430": {
       "label": "sign-up guard",
