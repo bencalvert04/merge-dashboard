@@ -599,10 +599,11 @@
       "needs": "Ben to pick up"
     },
     "579": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes",
+      "owner": "Platform",
+      "note": "Ray reviewed; no one working",
       "label": "number fees",
-      "prev_owner": "Platform"
+      "prev_owner": "ray-delivery",
+      "needs": "Ben to answer Ray's review"
     },
     "581": {
       "owner": "Platform",
