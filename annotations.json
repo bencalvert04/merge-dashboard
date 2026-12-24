@@ -587,9 +587,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ready; waiting on Ben",
-      "owner": "ray-delivery",
-      "needs": "Ben to approve"
+      "note": "Ray's agent pushing migration and guard fixes",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
@@ -634,7 +633,7 @@
     },
     "612": {
       "owner": "Product",
-      "note": "No one working; Ray reviewed",
+      "note": "No one working; waiting on Ben to address review",
       "label": "Minute trust",
       "prev_owner": "Product",
       "needs": "Ben to address Ray's review"
@@ -652,7 +651,7 @@
     },
     "618": {
       "owner": "Product",
-      "note": "Ray left review comments; no one working",
+      "note": "No one working; waiting on Ben to address review",
       "label": "held texts",
       "needs": "Ben to address Ray's review"
     },
