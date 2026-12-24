@@ -25,7 +25,8 @@
             373,
             340,
             509,
-            616
+            616,
+            679
           ]
         },
         {
@@ -151,7 +152,6 @@
           "name": "With migration",
           "prs": [
             474,
-            476,
             477,
             604
           ]
@@ -205,19 +205,10 @@
             613,
             617,
             618,
-            619
-          ]
-        }
-      ]
-    },
-    {
-      "id": "parked",
-      "title": "Parked",
-      "lanes": [
-        {
-          "name": "",
-          "prs": [
-            203
+            619,
+            624,
+            639,
+            673
           ]
         }
       ]
@@ -260,7 +251,7 @@
     },
     "195": {
       "label": "Postgres keys",
-      "note": "Ray approved",
+      "note": "Merged",
       "owner": "Ray's agent",
       "prev_owner": "ray-delivery"
     },
@@ -386,14 +377,10 @@
       "note": "Merged",
       "prev_owner": "Platform"
     },
-    "476": {
-      "label": "org closures",
-      "note": "Closed without merge"
-    },
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "No one working; waiting on Ben to answer Ray's review",
+      "note": "CI failing: make e2e",
       "prev_owner": "Platform",
       "needs": "Ben to answer Ray's review"
     },
@@ -431,7 +418,8 @@
       "prev_owner": "ray-delivery"
     },
     "475": {
-      "label": "closure check"
+      "label": "closure check",
+      "note": "Merged"
     },
     "485": {
       "label": "carrier lifecycle",
@@ -443,11 +431,6 @@
       "label": "23 Dec decisions (docs)",
       "note": "Merged",
       "prev_owner": "ray-delivery"
-    },
-    "203": {
-      "label": "Python SDK demo",
-      "note": "Ray's demo; may be closed",
-      "owner": "Ray"
     },
     "493": {
       "label": "erasure",
@@ -521,7 +504,7 @@
     },
     "509": {
       "label": "faster test databases",
-      "note": "merging once checks are green",
+      "note": "Merged",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
@@ -548,7 +531,8 @@
       "prev_owner": "Product"
     },
     "516": {
-      "label": "contacts API"
+      "label": "contacts API",
+      "note": "Merged"
     },
     "519": {
       "label": "voice calls",
@@ -635,9 +619,24 @@
       "note": "merged"
     },
     "624": {
+      "label": "v1 route wiring",
       "owner": "Product",
-      "note": "No one working; Product's claim is stale",
+      "note": "CI green; mergeability not yet known",
       "needs": "Ben to pick up"
+    },
+    "639": {
+      "label": "erasure wiring",
+      "owner": "Ray",
+      "note": "Approved; CI failing: make e2e"
+    },
+    "673": {
+      "label": "surface follow-ups",
+      "note": "Conflicts with main; CI failing"
+    },
+    "679": {
+      "label": "decide-holds e2e fix",
+      "owner": "Ray",
+      "note": "CI failing: fmt, vet, test, build"
     },
     "656": {
       "note": "Merged"
