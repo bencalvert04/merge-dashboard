@@ -566,10 +566,9 @@
     },
     "514": {
       "label": "pairing and blocks",
-      "note": "No one working; waiting on Ray's review",
+      "note": "Ray's agent pushing fixes",
       "owner": "ray-delivery",
-      "prev_owner": "Product",
-      "needs": "Ben to pick up"
+      "prev_owner": "Product"
     },
     "516": {
       "label": "contacts API",
