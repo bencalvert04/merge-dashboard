@@ -631,10 +631,11 @@
       "note": "merged"
     },
     "612": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent on review fixes",
+      "owner": "Product",
+      "note": "No one working; review comments open",
       "label": "Minute trust",
-      "prev_owner": "Product"
+      "prev_owner": "Product",
+      "needs": "Ben to pick up"
     },
     "613": {
       "owner": "ray-delivery",
