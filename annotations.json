@@ -594,9 +594,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "No one working; Product contests claim",
-      "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "note": "Ben's side pushing fixes; Ray's claim contested",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
