@@ -593,8 +593,8 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Changes requested; no one working",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent addressing Quality's review",
+      "owner": "ray-delivery"
     },
     "590": {
       "label": "group trust keys",
