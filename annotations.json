@@ -589,7 +589,8 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Draft"
+      "note": "Ray's agent pushing erasure fixes; draft",
+      "owner": "ray-delivery"
     },
     "595": {
       "label": "live-run guards",
@@ -641,7 +642,7 @@
     },
     "612": {
       "owner": "ray-delivery",
-      "note": "Ray's agent on review fixes; Ray reviewing",
+      "note": "Ray's agent pushing review fixes; Ray reviewing",
       "label": "Minute trust",
       "prev_owner": "Product"
     },
