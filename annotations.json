@@ -566,10 +566,7 @@
       "prev_owner": "Product"
     },
     "516": {
-      "label": "contacts API",
-      "note": "Ray's agent merging main; review fixes",
-      "owner": "ray-delivery",
-      "prev_owner": "Product"
+      "label": "contacts API"
     },
     "519": {
       "label": "voice calls",
