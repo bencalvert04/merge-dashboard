@@ -628,8 +628,9 @@
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "Ray's agent: MCP fix pushed; IR check next",
-      "owner": "ray-delivery"
+      "note": "No one working; waiting on Ray's review",
+      "owner": "Product",
+      "needs": "Ben to pick up"
     },
     "679": {
       "label": "decide-holds e2e fix",
