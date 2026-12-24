@@ -299,9 +299,8 @@
     },
     "413": {
       "label": "stuck text",
-      "owner": "ray-delivery",
-      "note": "No one working; approved, Ray to renumber, merge",
-      "needs": "Ray to pick up"
+      "owner": "Quality",
+      "note": "Quality renumbering for merge; claim contested"
     },
     "228": {
       "label": "US + DC only",
