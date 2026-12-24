@@ -468,8 +468,8 @@
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "No one working; Ray's review open",
-      "needs": "Ben to pick up"
+      "note": "Platform waiting on Ray's review",
+      "needs": "Ray to review"
     },
     "410": {
       "owner": "ray-delivery",
@@ -586,9 +586,8 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ready; waiting on Ben to approve",
-      "owner": "ray-delivery",
-      "needs": "Ben to approve"
+      "note": "Ray's agent pushing fixes",
+      "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
@@ -601,9 +600,9 @@
     },
     "541": {
       "owner": "Platform",
-      "note": "No one working; Ray has reviewed",
+      "note": "Ray reviewing; Platform waiting on Ray",
       "label": "payment signals",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review"
     },
     "579": {
       "owner": "Platform",
@@ -662,6 +661,14 @@
     "616": {
       "label": "CI fix",
       "note": "merged"
+    },
+    "620": {
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes"
+    },
+    "624": {
+      "owner": "ray-delivery",
+      "note": "Ray's agent pushing fixes"
     }
   },
   "upcoming": [
