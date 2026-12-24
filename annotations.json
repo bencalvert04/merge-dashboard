@@ -580,12 +580,12 @@
     },
     "595": {
       "label": "live-run guards",
-      "note": "Ray's agent merging main after #611",
+      "note": "Ray merging main; Quality reviewing",
       "owner": "ray-delivery"
     },
     "567": {
       "label": "reservation retry",
-      "note": "Ray's agent pushing fixes after Quality",
+      "note": "Ray pushing fixes; Quality reviewing",
       "owner": "ray-delivery"
     },
     "590": {
