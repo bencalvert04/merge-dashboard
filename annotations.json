@@ -529,10 +529,9 @@
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "No one working; waiting on Ray's review",
-      "owner": "Product",
-      "prev_owner": "Product",
-      "needs": "Ray to review"
+      "note": "Ray's agent merging main and fixing review items",
+      "owner": "ray-delivery",
+      "prev_owner": "Product"
     },
     "509": {
       "label": "faster test databases",
@@ -657,7 +656,7 @@
     },
     "618": {
       "owner": "Product",
-      "note": "No one working; claim stale 2 h",
+      "note": "Ray reviewing; no one working on it",
       "label": "held texts",
       "needs": "Ben to pick up"
     },
