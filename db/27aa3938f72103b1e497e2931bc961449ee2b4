@@ -1,0 +1,19 @@
+annotations.json
+  s_d0a9b8edb40227::t_4fb0eb3b198ffc 594-595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db27aa3938f72103b1e497e2931bc961449ee2b4",
+  "prompts": {},
+  "sessions": {
+    "s_d0a9b8edb40227": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "49b30575-a093-4ede-bf23-5f318c24706c",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
