@@ -465,8 +465,9 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "ray-delivery",
-      "note": "Ray's agent merging main after #494"
+      "owner": "Platform",
+      "note": "No one working; Platform holds claim",
+      "needs": "Ben to pick up"
     },
     "410": {
       "owner": "ray-delivery",
