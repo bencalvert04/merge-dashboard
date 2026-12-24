@@ -393,7 +393,7 @@
     "477": {
       "label": "key changes",
       "owner": "ray-delivery",
-      "note": "Platform waiting on Ray's review",
+      "note": "No one working; waiting on Ray's review",
       "prev_owner": "Platform",
       "needs": "Ray to review"
     },
