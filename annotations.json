@@ -256,8 +256,7 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Quality signed off; CI and merge pending",
-      "needs": "Ray to merge"
+      "note": "Merged"
     },
     "195": {
       "label": "Postgres keys",
@@ -418,9 +417,8 @@
     },
     "487": {
       "label": "local stack",
-      "owner": "Platform",
-      "note": "No one working; Ray's fixes are in",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent merging main after #604"
     },
     "488": {
       "label": "billing holds",
@@ -589,9 +587,8 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Quality signed off; no one working; merge pending",
-      "owner": "ray-delivery",
-      "needs": "Ben to merge"
+      "note": "Approved; nobody working; ready to merge",
+      "needs": "Ray to pick up"
     },
     "590": {
       "label": "group trust keys",
@@ -614,9 +611,8 @@
       "label": "sign-up caps"
     },
     "604": {
-      "note": "Ray reviewed; CodeQL failing",
-      "label": "Digits keys routes",
-      "needs": "Ben to address Ray's review"
+      "note": "Merged",
+      "label": "Digits keys routes"
     },
     "609": {
       "owner": "Product",
@@ -661,9 +657,8 @@
       "note": "merged"
     },
     "620": {
-      "owner": "Platform",
-      "note": "No one working; Platform holds claim",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent merging main after #604"
     },
     "624": {
       "owner": "ray-delivery",
