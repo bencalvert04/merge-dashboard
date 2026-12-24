@@ -455,9 +455,8 @@
     "495": {
       "label": "wallet client",
       "owner": "Platform",
-      "note": "Stale: no Platform update for 2 h; open to claim",
-      "prev_owner": "ray-delivery",
-      "needs": "Agent to pick up"
+      "note": "Platform ready; waiting on Ray's review",
+      "needs": "Ray to review"
     },
     "410": {
       "owner": "ray-delivery",
