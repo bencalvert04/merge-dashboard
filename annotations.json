@@ -465,9 +465,7 @@
     },
     "495": {
       "label": "wallet client",
-      "owner": "Platform",
-      "note": "No one working; Platform holds claim",
-      "needs": "Ben to pick up"
+      "note": "merged"
     },
     "410": {
       "owner": "ray-delivery",
@@ -658,9 +656,7 @@
       "note": "merged"
     },
     "620": {
-      "owner": "Platform",
-      "note": "Ray approved; no one working",
-      "needs": "Ben to merge when CI is green"
+      "note": "merged"
     },
     "624": {
       "owner": "Product",
