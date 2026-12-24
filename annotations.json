@@ -539,7 +539,7 @@
     },
     "510": {
       "label": "account verification",
-      "note": "Renumbering, then ready",
+      "note": "Ray's agent pushing KYC fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -608,9 +608,9 @@
     },
     "579": {
       "owner": "Platform",
-      "note": "Quality done; ready for Ray",
+      "note": "Ray reviewed; no one working on fixes",
       "label": "number fees",
-      "needs": "Ray to review"
+      "needs": "Ben to answer Ray's review"
     },
     "581": {
       "owner": "Platform",
