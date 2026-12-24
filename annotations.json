@@ -451,7 +451,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent pushing fixes; Ben folding in",
+      "note": "Ray's agent pushing fixes",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
