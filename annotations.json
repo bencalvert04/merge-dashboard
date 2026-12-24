@@ -567,9 +567,8 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "No one working; #493 now merged",
       "owner": "ray-delivery",
-      "needs": "Ray to pick up"
+      "note": "Ray's agent working; #493 merged, next"
     },
     "595": {
       "label": "live-run guards",
@@ -590,9 +589,8 @@
     },
     "579": {
       "label": "number fees",
-      "owner": "Platform",
-      "note": "No one working; #493 merged, ready to rebase",
-      "needs": "Ben to pick up"
+      "owner": "ray-delivery",
+      "note": "Ray's agent working; lands after #493 merge"
     },
     "581": {
       "owner": "Platform",
