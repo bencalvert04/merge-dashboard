@@ -592,8 +592,9 @@
     },
     "567": {
       "label": "reservation retry",
-      "note": "Ray's agent addressing Quality's review",
-      "owner": "ray-delivery"
+      "note": "Fixes pushed; waiting on Ben's re-review",
+      "owner": "ray-delivery",
+      "needs": "Ben to re-review"
     },
     "590": {
       "label": "group trust keys",
