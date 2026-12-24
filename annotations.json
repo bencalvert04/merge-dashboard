@@ -461,14 +461,12 @@
     },
     "494": {
       "label": "charge outbox",
-      "owner": "Platform",
-      "note": "No one working; Ray's review comments open",
-      "needs": "Ben to pick up"
+      "note": "Merged to main"
     },
     "495": {
       "label": "wallet client",
       "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Platform waiting on review"
+      "note": "Ray's agent merging main after #494"
     },
     "410": {
       "owner": "ray-delivery",
@@ -572,9 +570,8 @@
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Ray waiting; Ben to approve, no one working",
-      "owner": "",
-      "needs": "Ben to approve"
+      "note": "Ray's agent pushing fixes; Ben approves after",
+      "owner": "ray-delivery"
     },
     "532": {
       "label": "org deletion hold",
