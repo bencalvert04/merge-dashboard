@@ -395,7 +395,7 @@
       "owner": "ray-delivery",
       "note": "No one working; waiting on Ray's review",
       "prev_owner": "Platform",
-      "needs": "Ben to pick up"
+      "needs": "Ray to review"
     },
     "430": {
       "label": "sign-up guard",
@@ -513,8 +513,8 @@
     "504": {
       "label": "wallet check on org delete",
       "owner": "Platform",
-      "note": "No one working; Platform holds claim",
-      "needs": "Ben to pick up"
+      "note": "Platform waiting; #493 and #532 landed",
+      "needs": "Ray to review"
     },
     "508": {
       "label": "CLI and SDKs",
@@ -589,7 +589,7 @@
     "579": {
       "label": "number fees",
       "owner": "ray-delivery",
-      "note": "Ray's agent queued; lands after #493"
+      "note": "Ray's agent merging main, then review"
     },
     "581": {
       "owner": "Platform",
