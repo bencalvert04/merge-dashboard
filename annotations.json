@@ -256,8 +256,8 @@
     },
     "371": {
       "label": "key auth",
-      "note": "Base #202 merged; retarget to main",
-      "needs": "Ray to retarget onto main"
+      "note": "Unblocked: #202 merged; no one working",
+      "needs": "Ray to pick up"
     },
     "195": {
       "label": "Postgres keys",
