@@ -453,7 +453,7 @@
     },
     "493": {
       "label": "erasure",
-      "note": "Ray's agent working; lands after #587",
+      "note": "Ray's agent working; cleared, lands after #587",
       "owner": "ray-delivery",
       "prev_owner": "Product"
     },
@@ -572,7 +572,7 @@
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Ray's agent working; lands after #493",
+      "note": "Ray's agent working; cleared, lands after #493",
       "owner": "ray-delivery"
     },
     "595": {
@@ -595,7 +595,7 @@
     },
     "579": {
       "owner": "ray-delivery",
-      "note": "Ray's agent working; Platform holds claim",
+      "note": "Ray's agent working; lands after #493",
       "label": "number fees"
     },
     "581": {
