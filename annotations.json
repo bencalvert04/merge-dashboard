@@ -614,15 +614,14 @@
       "label": "Minute trust"
     },
     "613": {
-      "owner": "Product",
-      "note": "No one working; Ray reviewed",
-      "label": "demo keys",
-      "needs": "Ben to pick up"
+      "note": "merged",
+      "label": "demo keys"
     },
     "617": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Product holds claim",
-      "label": "demo seed"
+      "owner": "Product",
+      "note": "No one working; Product holds claim",
+      "label": "demo seed",
+      "needs": "Ben to pick up"
     },
     "618": {
       "owner": "ray-delivery",
@@ -630,9 +629,10 @@
       "label": "held texts"
     },
     "619": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes; Product holds claim",
-      "label": "approve and reject"
+      "owner": "Product",
+      "note": "No one working; Product holds claim",
+      "label": "approve and reject",
+      "needs": "Ben to pick up"
     },
     "616": {
       "label": "CI fix",
@@ -642,8 +642,9 @@
       "note": "merged"
     },
     "624": {
-      "owner": "ray-delivery",
-      "note": "Ray's agent pushing fixes to Ben's branch"
+      "owner": "Product",
+      "note": "No one working; Product holds claim",
+      "needs": "Ben to pick up"
     },
     "656": {
       "note": "Merged"
