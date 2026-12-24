@@ -1,0 +1,19 @@
+annotations.json
+  s_5ce6fb290efa0b::t_84ae766e9a50e7 516-517
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "79001b14a8522be1894e5f9c5fa00855144d1941",
+  "prompts": {},
+  "sessions": {
+    "s_5ce6fb290efa0b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39e0d4f3-cf9d-4382-8ec2-8f5d46d1e2c3",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
