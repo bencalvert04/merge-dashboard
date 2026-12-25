@@ -25,8 +25,7 @@
             373,
             340,
             509,
-            616,
-            679
+            616
           ]
         },
         {
@@ -153,7 +152,12 @@
           "prs": [
             474,
             477,
-            604
+            604,
+            680,
+            728,
+            729,
+            739,
+            736
           ]
         },
         {
@@ -209,6 +213,66 @@
             624,
             639,
             673
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "title": "Wave 5: Ray's new fixes and features (any order)",
+      "lanes": [
+        {
+          "name": "Send gate",
+          "prs": [
+            686,
+            690,
+            693,
+            709
+          ]
+        },
+        {
+          "name": "Messaging / database",
+          "prs": [
+            697,
+            705,
+            706,
+            742,
+            749
+          ]
+        },
+        {
+          "name": "Erasure / pairing",
+          "prs": [
+            703,
+            704,
+            731
+          ]
+        },
+        {
+          "name": "Agent API",
+          "prs": [
+            710,
+            725,
+            730
+          ]
+        },
+        {
+          "name": "Contacts API",
+          "prs": [
+            708,
+            712,
+            747
+          ]
+        },
+        {
+          "name": "Demo / dev / tests",
+          "prs": [
+            707,
+            738,
+            740,
+            748,
+            691,
+            700
           ]
         }
       ]
@@ -630,15 +694,184 @@
       "label": "surface follow-ups",
       "note": "Merged"
     },
-    "679": {
-      "label": "decide-holds e2e fix",
-      "note": "Closed; superseded by #624"
-    },
     "656": {
       "note": "Merged"
     },
     "670": {
       "note": "Merged"
+    },
+    "680": {
+      "label": "partition drop keys",
+      "owner": "Ray",
+      "note": "migration 57; clashes with #728's 57",
+      "needs": "Ray to approve"
+    },
+    "728": {
+      "label": "AI disclosure",
+      "owner": "Ray",
+      "note": "migration 57; after #680, needs renumber",
+      "needs": "Ray to approve"
+    },
+    "729": {
+      "label": "handoff build",
+      "owner": "Ray",
+      "note": "draft, do not merge; CI failing (DCO)"
+    },
+    "739": {
+      "label": "kill switch toggle",
+      "owner": "Ray",
+      "note": "migration 58; CI green",
+      "needs": "Ray to approve"
+    },
+    "736": {
+      "label": "pairing reply mask",
+      "owner": "Ray",
+      "note": "migration 59; CI green",
+      "needs": "Ray to approve"
+    },
+    "686": {
+      "label": "p2p trip window",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "690": {
+      "label": "kill switch in transaction",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "693": {
+      "label": "p2p recheck fix",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "709": {
+      "label": "p2p refusal fields",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "697": {
+      "label": "pool connection budget",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "705": {
+      "label": "probe transaction end",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "706": {
+      "label": "messaging queues",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "742": {
+      "label": "stranded job rescue",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "749": {
+      "label": "week drop locks",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "703": {
+      "label": "erased number 404",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "704": {
+      "label": "sweep completion count",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "731": {
+      "label": "pairing release paths",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "710": {
+      "label": "caller settings route",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "725": {
+      "label": "level guidance",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "730": {
+      "label": "pairing events feed",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "708": {
+      "label": "Contacts v1 routes",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "712": {
+      "label": "Contacts API surface",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "747": {
+      "label": "local contacts database",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "707": {
+      "label": "demo approve page",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "738": {
+      "label": "local fake carrier",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "740": {
+      "label": "devkeys tests in CI",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "748": {
+      "label": "agent docs update",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "691": {
+      "label": "stress test notes",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
+    },
+    "700": {
+      "label": "event-path test",
+      "owner": "Ray",
+      "note": "CI green, awaiting review",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
