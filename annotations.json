@@ -252,7 +252,7 @@
     "195": {
       "label": "Postgres keys",
       "note": "Merged",
-      "owner": "Ray's agent",
+      "owner": null,
       "prev_owner": "ray-delivery"
     },
     "380": {
