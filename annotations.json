@@ -55,7 +55,8 @@
           "prs": [
             770,
             762,
-            774
+            774,
+            777
           ]
         },
         {
@@ -318,6 +319,11 @@
       "label": "demo trust controls",
       "owner": "Quality",
       "note": "stacked on a demo branch, not main; CI running"
+    },
+    "777": {
+      "label": "demo policy preset",
+      "owner": "Product",
+      "note": "demo policy preset by trust level, CI running"
     }
   },
   "upcoming": [
