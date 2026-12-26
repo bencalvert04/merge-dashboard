@@ -44,7 +44,6 @@
           "prs": [
             705,
             731,
-            730,
             760,
             763,
             767,
@@ -94,7 +93,8 @@
             742,
             736,
             749,
-            690
+            690,
+            730
           ]
         }
       ]
@@ -202,7 +202,7 @@
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "CI test failed, investigating; not merging yet"
+      "note": "known flaky test, not this PR; rerun, merges on green"
     },
     "710": {
       "label": "caller settings route",
@@ -217,7 +217,7 @@
     "730": {
       "label": "pairing events feed",
       "owner": "Quality",
-      "note": "fixes pushed, merging on green CI"
+      "note": "merged"
     },
     "708": {
       "label": "Contacts v1 routes",
