@@ -45,16 +45,15 @@
             760,
             763,
             767,
-            770
+            770,
+            776,
+            777
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            774,
-            777,
-            776,
-            705
+            774
           ]
         },
         {
@@ -94,7 +93,8 @@
             749,
             690,
             730,
-            731
+            731,
+            705
           ]
         }
       ]
@@ -162,7 +162,7 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "conflicts resolved; CI running"
+      "note": "updated with flaky-test fix; merges on green"
     },
     "697": {
       "label": "pool connection budget",
@@ -172,7 +172,7 @@
     "705": {
       "label": "probe transaction end",
       "owner": "Quality",
-      "note": "review done, fix pushed; merges on green CI"
+      "note": "merged"
     },
     "706": {
       "label": "messaging queues",
@@ -237,7 +237,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "second flaky test; rerunning, merges on green"
+      "note": "updated with flaky-test fix; merges on green"
     },
     "738": {
       "label": "local fake carrier",
@@ -325,12 +325,14 @@
     "777": {
       "label": "demo policy preset",
       "owner": "Product",
-      "note": "make e2e failed"
+      "note": "green; in independent review",
+      "needs": "Ray to approve"
     },
     "776": {
       "label": "single-tester deploy",
       "owner": "Product",
-      "note": "reworked for the self-serve flow, CI running"
+      "note": "green; in independent review",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
