@@ -162,7 +162,7 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "next in Send gate; conflicts with main"
+      "note": "conflicts resolved; merges on green CI"
     },
     "697": {
       "label": "pool connection budget",
@@ -237,13 +237,12 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "next in Agent API chain; then #739"
+      "note": "known flaky test; rerun, merges on green"
     },
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "green; waits for Ray's OK to merge",
-      "needs": "Ray to OK merge"
+      "note": "conflicts; carrier bug being fixed, then Ray OK"
     },
     "740": {
       "label": "devkeys tests in CI",
@@ -291,7 +290,7 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "checks running; needs e2e proof before merge",
+      "note": "all green; e2e proof still needed before merge",
       "needs": "Ray to approve"
     },
     "766": {
@@ -315,7 +314,7 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "conflicts; triage check failing"
+      "note": "conflicts; waits for #731"
     },
     "774": {
       "label": "demo trust controls",
@@ -330,7 +329,7 @@
     "776": {
       "label": "single-tester deploy",
       "owner": "Product",
-      "note": "single-tester deploy, CI running"
+      "note": "being reshaped; do not merge at current head"
     }
   },
   "upcoming": [
