@@ -16,7 +16,6 @@
         {
           "name": "Send gate",
           "prs": [
-            686,
             709
           ]
         },
@@ -30,7 +29,6 @@
         {
           "name": "Migrations, one at a time",
           "prs": [
-            680,
             736,
             728,
             766
@@ -61,7 +59,6 @@
         {
           "name": "Fix checks first",
           "prs": [
-            697,
             712,
             767,
             770
@@ -90,7 +87,10 @@
             747,
             691,
             710,
-            706
+            706,
+            686,
+            680,
+            697
           ]
         }
       ]
@@ -118,7 +118,7 @@
     "680": {
       "label": "partition drop keys",
       "owner": "Quality",
-      "note": "takes the next free migration number"
+      "note": "merged"
     },
     "728": {
       "label": "AI disclosure",
@@ -138,12 +138,12 @@
     "736": {
       "label": "pairing reply mask",
       "owner": "Quality",
-      "note": "after #680; next free migration number"
+      "note": "next migration; takes next free number"
     },
     "686": {
       "label": "p2p trip window",
       "owner": "Quality",
-      "note": "conflicts with main"
+      "note": "merged"
     },
     "690": {
       "label": "kill switch in transaction",
@@ -158,12 +158,12 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "conflicts with main; after #686"
+      "note": "next in Send gate; conflicts with main"
     },
     "697": {
       "label": "pool connection budget",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "705": {
       "label": "probe transaction end",
