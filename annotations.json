@@ -61,7 +61,6 @@
         {
           "name": "Fix checks first",
           "prs": [
-            691,
             697,
             706,
             712,
@@ -89,7 +88,8 @@
             725,
             693,
             704,
-            747
+            747,
+            691
           ]
         }
       ]
@@ -252,7 +252,7 @@
     "691": {
       "label": "stress test notes",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "700": {
       "label": "event-path test",
