@@ -133,7 +133,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "after #707; next free migration number"
+      "note": "fixes pushed; waits for #707 and UI videos"
     },
     "736": {
       "label": "pairing reply mask",
@@ -178,7 +178,7 @@
     "742": {
       "label": "stranded job rescue",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "fixes pushed, merging on green CI"
     },
     "749": {
       "label": "week drop locks",
