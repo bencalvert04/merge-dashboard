@@ -46,7 +46,6 @@
             749,
             742,
             705,
-            703,
             731,
             730,
             740,
@@ -90,7 +89,8 @@
             706,
             686,
             680,
-            697
+            697,
+            703
           ]
         }
       ]
@@ -188,7 +188,7 @@
     "703": {
       "label": "erased number 404",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "704": {
       "label": "sweep completion count",
