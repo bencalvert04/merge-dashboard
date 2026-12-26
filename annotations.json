@@ -47,14 +47,13 @@
             730,
             760,
             763,
-            767
+            767,
+            770
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            770,
-            762,
             774,
             777,
             776
@@ -63,7 +62,8 @@
         {
           "name": "Fix conflicts first",
           "prs": [
-            773
+            773,
+            762
           ]
         }
       ]
@@ -172,7 +172,7 @@
     "705": {
       "label": "probe transaction end",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "green; still in review"
     },
     "706": {
       "label": "messaging queues",
@@ -202,7 +202,7 @@
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "fixes pushed, merging on green CI"
+      "note": "CI test failed, investigating; not merging yet"
     },
     "710": {
       "label": "caller settings route",
@@ -268,7 +268,7 @@
     "762": {
       "label": "tier 1 allowlist",
       "owner": "Product",
-      "note": "checks running; then Ray to review"
+      "note": "conflicts; waits for #707, #730 and #731"
     },
     "760": {
       "label": "assign number command",
@@ -309,22 +309,23 @@
     "770": {
       "label": "staff settle path",
       "owner": "Product",
-      "note": "checks running; then Ray to review"
+      "note": "green, mergeable",
+      "needs": "Ray to approve"
     },
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "new; conflicts with main"
+      "note": "conflicts; triage check failing"
     },
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "stacked on a demo branch, not main; CI running"
+      "note": "green; on a demo branch; breaking change"
     },
     "777": {
       "label": "demo policy preset",
       "owner": "Product",
-      "note": "demo policy preset by trust level, CI running"
+      "note": "make e2e failed"
     },
     "776": {
       "label": "single-tester deploy",
