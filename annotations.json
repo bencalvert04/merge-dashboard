@@ -330,7 +330,7 @@
     "776": {
       "label": "single-tester deploy",
       "owner": "Product",
-      "note": "being reshaped; do not merge at current head"
+      "note": "reworked for the self-serve flow, CI running"
     }
   },
   "upcoming": [
