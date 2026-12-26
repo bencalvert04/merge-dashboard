@@ -212,7 +212,10 @@
             619,
             624,
             639,
-            673
+            673,
+            754,
+            760,
+            762
           ]
         }
       ]
@@ -347,13 +350,13 @@
     },
     "411": {
       "label": "send leases",
-      "note": "Merged",
+      "note": "merged",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
     "413": {
       "label": "stuck text",
-      "note": "Merged"
+      "note": "merged"
     },
     "228": {
       "label": "US + DC only",
@@ -417,7 +420,7 @@
     },
     "412": {
       "label": "merged",
-      "note": "merged (via #381)",
+      "note": "merged",
       "owner": null
     },
     "397": {
@@ -438,13 +441,13 @@
     "474": {
       "label": "minted keys",
       "owner": null,
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Platform"
     },
     "477": {
       "label": "key changes",
       "owner": "",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Platform"
     },
     "430": {
@@ -455,53 +458,53 @@
     "450": {
       "label": "platform user",
       "owner": null,
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Platform"
     },
     "473": {
       "label": "superadmin",
       "owner": "Platform",
-      "note": "Merged"
+      "note": "merged"
     },
     "487": {
       "label": "local stack",
       "owner": "",
-      "note": "Merged"
+      "note": "merged"
     },
     "488": {
       "label": "billing holds",
       "owner": "Platform",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "ray-delivery"
     },
     "448": {
       "label": "decision docs",
-      "note": "Merged",
+      "note": "merged",
       "owner": "Platform",
       "prev_owner": "ray-delivery"
     },
     "475": {
       "label": "closure check",
-      "note": "Merged"
+      "note": "merged"
     },
     "485": {
       "label": "carrier lifecycle",
       "owner": "Product",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Product"
     },
     "484": {
       "label": "23 Dec decisions (docs)",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "ray-delivery"
     },
     "493": {
       "label": "erasure",
-      "note": "Merged"
+      "note": "merged"
     },
     "494": {
       "label": "charge outbox",
-      "note": "Merged to main"
+      "note": "merged"
     },
     "495": {
       "label": "wallet client",
@@ -548,7 +551,8 @@
       "owner": "Quality"
     },
     "407": {
-      "owner": "Quality"
+      "owner": "Quality",
+      "note": "merged"
     },
     "354": {
       "owner": "Quality"
@@ -558,27 +562,27 @@
     },
     "504": {
       "label": "wallet check on org delete",
-      "note": "Merged"
+      "note": "merged"
     },
     "508": {
       "label": "CLI and SDKs",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Product"
     },
     "509": {
       "label": "faster test databases",
-      "note": "Merged",
+      "note": "merged",
       "owner": "Quality",
       "prev_owner": "ray-delivery"
     },
     "510": {
       "label": "account verification",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Product"
     },
     "512": {
       "label": "policy levers",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "Product"
     },
     "513": {
@@ -595,40 +599,40 @@
     },
     "516": {
       "label": "contacts API",
-      "note": "Merged"
+      "note": "merged"
     },
     "519": {
       "label": "voice calls",
-      "note": "Merged"
+      "note": "merged"
     },
     "524": {
       "label": "paste-key sign-in (MVP)",
-      "note": "Merged",
+      "note": "merged",
       "prev_owner": "ray-delivery"
     },
     "587": {
       "label": "hold copy batches",
-      "note": "Merged"
+      "note": "merged"
     },
     "532": {
       "label": "org deletion hold",
-      "note": "Merged"
+      "note": "merged"
     },
     "595": {
       "label": "live-run guards",
-      "note": "Merged",
+      "note": "merged",
       "owner": null
     },
     "567": {
       "label": "reservation retry",
-      "note": "Merged"
+      "note": "merged"
     },
     "590": {
       "label": "group trust keys",
-      "note": "Merged"
+      "note": "merged"
     },
     "541": {
-      "note": "Merged",
+      "note": "merged",
       "label": "payment signals"
     },
     "579": {
@@ -641,11 +645,11 @@
       "label": "sign-up caps"
     },
     "604": {
-      "note": "Merged",
+      "note": "merged",
       "label": "Digits keys routes"
     },
     "609": {
-      "note": "Merged",
+      "note": "merged",
       "label": "minute setup"
     },
     "611": {
@@ -653,7 +657,7 @@
       "note": "merged"
     },
     "612": {
-      "note": "Merged",
+      "note": "merged",
       "label": "Minute trust"
     },
     "613": {
@@ -666,12 +670,12 @@
     },
     "618": {
       "owner": null,
-      "note": "Merged",
+      "note": "merged",
       "label": "held texts"
     },
     "619": {
       "owner": null,
-      "note": "Merged",
+      "note": "merged",
       "label": "approve and reject"
     },
     "616": {
@@ -683,195 +687,181 @@
     },
     "624": {
       "label": "v1 route wiring",
-      "note": "Merged"
+      "note": "merged"
     },
     "639": {
       "label": "erasure wiring",
       "owner": "",
-      "note": "Merged to main"
+      "note": "merged"
     },
     "673": {
       "label": "surface follow-ups",
-      "note": "Merged"
+      "note": "merged"
     },
     "656": {
-      "note": "Merged"
+      "note": "merged"
     },
     "670": {
-      "note": "Merged"
+      "note": "merged"
     },
     "680": {
       "label": "partition drop keys",
-      "owner": "Ray",
-      "note": "migration 57; clashes with #728's 57",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "728": {
       "label": "AI disclosure",
-      "owner": "Ray",
-      "note": "migration 57; after #680, needs renumber",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "729": {
       "label": "handoff build",
-      "owner": "Ray",
-      "note": "draft, do not merge; CI failing (DCO)"
+      "owner": "Quality",
+      "note": "do not merge: handoff build"
     },
     "739": {
       "label": "kill switch toggle",
-      "owner": "Ray",
-      "note": "migration 58; CI green",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "736": {
       "label": "pairing reply mask",
-      "owner": "Ray",
-      "note": "migration 59; CI green",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "686": {
       "label": "p2p trip window",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "6 check(s) failing"
     },
     "690": {
       "label": "kill switch in transaction",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "693": {
       "label": "p2p recheck fix",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "709": {
       "label": "p2p refusal fields",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "697": {
       "label": "pool connection budget",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "705": {
       "label": "probe transaction end",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "706": {
       "label": "messaging queues",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "742": {
       "label": "stranded job rescue",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "749": {
       "label": "week drop locks",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "703": {
       "label": "erased number 404",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "704": {
       "label": "sweep completion count",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "731": {
       "label": "pairing release paths",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "710": {
       "label": "caller settings route",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "725": {
       "label": "level guidance",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "3 check(s) failing"
     },
     "730": {
       "label": "pairing events feed",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "708": {
       "label": "Contacts v1 routes",
       "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "712": {
       "label": "Contacts API surface",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "6 check(s) failing"
     },
     "747": {
       "label": "local contacts database",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "707": {
       "label": "demo approve page",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "738": {
       "label": "local fake carrier",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "conflicts with main",
+      "needs": "Ray to OK merge"
     },
     "740": {
       "label": "devkeys tests in CI",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "748": {
       "label": "agent docs update",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "691": {
       "label": "stress test notes",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "in Quality review"
     },
     "700": {
       "label": "event-path test",
-      "owner": "Ray",
-      "note": "CI green, awaiting review",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "5 check(s) failing"
+    },
+    "762": {
+      "owner": "Product",
+      "note": "conflicts with main"
+    },
+    "760": {
+      "owner": "Product",
+      "note": "open, not merged"
+    },
+    "754": {
+      "owner": "Product",
+      "note": "open; waiting on proof run",
+      "needs": "Ben to OK proof run"
     }
   },
   "upcoming": [
