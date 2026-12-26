@@ -4,719 +4,125 @@
   "waves": [
     {
       "id": "w1",
-      "title": "Wave 1: Ray's MVP list (migrations land in number order)",
+      "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
-        {
-          "name": "Message flow",
-          "prs": [
-            345,
-            339,
-            357
-          ]
-        },
-        {
-          "name": "Fixes",
-          "prs": [
-            342,
-            355,
-            369,
-            392,
-            382,
-            373,
-            340,
-            509,
-            616
-          ]
-        },
-        {
-          "name": "Send gate / flow",
-          "prs": [
-            349,
-            358,
-            353,
-            366
-          ]
-        },
         {
           "name": "Agent API",
           "prs": [
-            193,
-            202,
-            371
+            710,
+            707,
+            739
           ]
         },
         {
-          "name": "Storage keys",
+          "name": "Send gate",
           "prs": [
-            380,
-            414,
-            195
+            686,
+            709
           ]
         },
         {
-          "name": "Number keys",
+          "name": "Platform keys",
           "prs": [
-            365,
-            404
+            765,
+            754
           ]
         },
         {
-          "name": "Sends",
+          "name": "Migrations, one at a time",
           "prs": [
-            363,
-            411,
-            413
-          ]
-        },
-        {
-          "name": "US only",
-          "prs": [
-            228,
-            375,
-            356
+            680,
+            736,
+            728,
+            766
           ]
         }
       ]
     },
     {
       "id": "w2",
-      "title": "Wave 2: Ray's other PRs (Issue Resolution, any order)",
+      "title": "2 · Ready to merge any time once approved (no dependencies)",
       "lanes": [
         {
-          "name": "Security / docs",
+          "name": "Checks green",
           "prs": [
-            368,
-            389,
-            407,
-            354,
-            374,
-            410
+            749,
+            742,
+            705,
+            703,
+            731,
+            730,
+            740,
+            747,
+            748,
+            700,
+            760
           ]
         },
         {
-          "name": "Triage / checks",
+          "name": "Fix checks first",
           "prs": [
-            396,
-            398,
-            415
+            691,
+            697,
+            706,
+            712,
+            763,
+            767
           ]
         },
         {
-          "name": "UI",
+          "name": "Fix conflicts first",
           "prs": [
-            406,
-            391,
-            376
-          ]
-        },
-        {
-          "name": "Platform / identity",
-          "prs": [
-            386,
-            385,
-            381,
-            412,
-            532
-          ]
-        },
-        {
-          "name": "Billing / CI",
-          "prs": [
-            397,
-            377
-          ]
-        },
-        {
-          "name": "Storage",
-          "prs": [
-            384,
-            587
-          ]
-        },
-        {
-          "name": "Carrier / groups",
-          "prs": [
-            595,
-            567,
-            590
+            690,
+            762
           ]
         }
       ]
     },
     {
       "id": "w3",
-      "title": "Wave 3: Platform (migrations 57-68 merge after wave 1)",
+      "title": "Merged today",
       "lanes": [
         {
-          "name": "With migration",
-          "prs": [
-            474,
-            477,
-            604,
-            680,
-            728,
-            729,
-            766,
-            739,
-            736
-          ]
-        },
-        {
-          "name": "No migration",
-          "prs": [
-            430,
-            450,
-            473,
-            487,
-            448,
-            475,
-            504,
-            524,
-            581
-          ]
-        },
-        {
-          "name": "Billing stack",
-          "prs": [
-            488,
-            494,
-            495,
-            541,
-            579
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w4",
-      "title": "Wave 4: Product (migrations 71+ go last)",
-      "lanes": [
-        {
-          "name": "Open",
-          "prs": [
-            485,
-            484,
-            493,
-            513,
-            510,
-            512,
-            514,
-            508,
-            516,
-            519,
-            609,
-            611,
-            612,
-            613,
-            617,
-            618,
-            619,
-            624,
-            639,
-            673,
-            754,
-            760,
-            762,
-            763,
-            765,
-            767
-          ]
-        }
-      ]
-    },
-    {
-      "id": "w5",
-      "title": "Wave 5: Ray's new fixes and features (any order)",
-      "lanes": [
-        {
-          "name": "Send gate",
-          "prs": [
-            686,
-            690,
-            693,
-            709
-          ]
-        },
-        {
-          "name": "Messaging / database",
-          "prs": [
-            697,
-            705,
-            706,
-            742,
-            749
-          ]
-        },
-        {
-          "name": "Erasure / pairing",
-          "prs": [
-            703,
-            704,
-            731
-          ]
-        },
-        {
-          "name": "Agent API",
-          "prs": [
-            710,
-            725,
-            730
-          ]
-        },
-        {
-          "name": "Contacts API",
+          "name": "",
           "prs": [
             708,
-            712,
-            747
+            725,
+            693,
+            704
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parked",
+      "title": "On hold",
+      "lanes": [
+        {
+          "name": "Waits for Ray's OK to merge",
+          "prs": [
+            738
           ]
         },
         {
-          "name": "Demo / dev / tests",
+          "name": "Do not merge",
           "prs": [
-            707,
-            738,
-            740,
-            748,
-            691,
-            700
+            729
           ]
         }
       ]
     }
   ],
   "prs": {
-    "349": {
-      "label": "blocks",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "358": {
-      "label": "held decisions",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "353": {
-      "label": "first-text limits",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "366": {
-      "label": "account UUIDs",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "193": {
-      "label": "contacts",
-      "note": "Quality done: merged",
-      "owner": "Quality",
-      "prev_owner": "Quality"
-    },
-    "202": {
-      "label": "Agent API",
-      "note": "Merged"
-    },
-    "371": {
-      "label": "key auth",
-      "note": "Merged"
-    },
-    "195": {
-      "label": "Postgres keys",
-      "note": "Merged",
-      "owner": null,
-      "prev_owner": "ray-delivery"
-    },
-    "380": {
-      "label": "hold copies",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "414": {
-      "label": "hold batches",
-      "note": "merged",
-      "owner": null,
-      "prev_owner": "ray-delivery"
-    },
-    "365": {
-      "label": "merged",
-      "note": "merged",
-      "owner": "IR"
-    },
-    "404": {
-      "label": "master-key check",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "363": {
-      "label": "sweep lock",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "411": {
-      "label": "send leases",
-      "note": "merged",
-      "owner": "Quality",
-      "prev_owner": "ray-delivery"
-    },
-    "413": {
-      "label": "stuck text",
-      "note": "merged"
-    },
-    "228": {
-      "label": "US + DC only",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "375": {
-      "label": "NANPA list",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "356": {
-      "label": "unopenable inbound",
-      "note": "merged",
-      "owner": "Quality"
-    },
-    "396": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "398": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "415": {
-      "label": "merged",
-      "note": "merged",
-      "owner": null
-    },
-    "406": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "391": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "376": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "386": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "385": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "381": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "412": {
-      "label": "merged",
-      "note": "merged",
-      "owner": null
-    },
-    "397": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "377": {
-      "label": "merged",
-      "owner": "IR",
-      "note": "merged"
-    },
-    "384": {
-      "label": "messages partitions",
-      "note": "Merged",
-      "owner": ""
-    },
-    "474": {
-      "label": "minted keys",
-      "owner": null,
-      "note": "merged",
-      "prev_owner": "Platform"
-    },
-    "477": {
-      "label": "key changes",
-      "owner": "",
-      "note": "merged",
-      "prev_owner": "Platform"
-    },
-    "430": {
-      "label": "sign-up guard",
-      "owner": null,
-      "note": "merged"
-    },
-    "450": {
-      "label": "platform user",
-      "owner": null,
-      "note": "merged",
-      "prev_owner": "Platform"
-    },
-    "473": {
-      "label": "superadmin",
-      "owner": "Platform",
-      "note": "merged"
-    },
-    "487": {
-      "label": "local stack",
-      "owner": "",
-      "note": "merged"
-    },
-    "488": {
-      "label": "billing holds",
-      "owner": "Platform",
-      "note": "merged",
-      "prev_owner": "ray-delivery"
-    },
-    "448": {
-      "label": "decision docs",
-      "note": "merged",
-      "owner": "Platform",
-      "prev_owner": "ray-delivery"
-    },
-    "475": {
-      "label": "closure check",
-      "note": "merged"
-    },
-    "485": {
-      "label": "carrier lifecycle",
-      "owner": "Product",
-      "note": "merged",
-      "prev_owner": "Product"
-    },
-    "484": {
-      "label": "23 Dec decisions (docs)",
-      "note": "merged",
-      "prev_owner": "ray-delivery"
-    },
-    "493": {
-      "label": "erasure",
-      "note": "merged"
-    },
-    "494": {
-      "label": "charge outbox",
-      "note": "merged"
-    },
-    "495": {
-      "label": "wallet client",
-      "note": "merged"
-    },
-    "410": {
-      "owner": null,
-      "note": "merged"
-    },
-    "345": {
-      "owner": "Quality"
-    },
-    "339": {
-      "owner": "Quality"
-    },
-    "357": {
-      "owner": "Quality"
-    },
-    "342": {
-      "owner": "Quality"
-    },
-    "355": {
-      "owner": "Quality"
-    },
-    "369": {
-      "owner": "Quality"
-    },
-    "392": {
-      "owner": "Quality"
-    },
-    "382": {
-      "owner": "Quality"
-    },
-    "373": {
-      "owner": "Quality"
-    },
-    "340": {
-      "owner": "Quality"
-    },
-    "368": {
-      "owner": "Quality"
-    },
-    "389": {
-      "owner": "Quality"
-    },
-    "407": {
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "354": {
-      "owner": "Quality"
-    },
-    "374": {
-      "owner": "Quality"
-    },
-    "504": {
-      "label": "wallet check on org delete",
-      "note": "merged"
-    },
-    "508": {
-      "label": "CLI and SDKs",
-      "note": "merged",
-      "prev_owner": "Product"
-    },
-    "509": {
-      "label": "faster test databases",
-      "note": "merged",
-      "owner": "Quality",
-      "prev_owner": "ray-delivery"
-    },
-    "510": {
-      "label": "account verification",
-      "note": "merged",
-      "prev_owner": "Product"
-    },
-    "512": {
-      "label": "policy levers",
-      "note": "merged",
-      "prev_owner": "Product"
-    },
-    "513": {
-      "label": "group texts",
-      "note": "merged",
-      "owner": "Product",
-      "prev_owner": "ray-review"
-    },
-    "514": {
-      "label": "pairing and blocks",
-      "note": "merged",
-      "owner": null,
-      "prev_owner": "Product"
-    },
-    "516": {
-      "label": "contacts API",
-      "note": "merged"
-    },
-    "519": {
-      "label": "voice calls",
-      "note": "merged"
-    },
-    "524": {
-      "label": "paste-key sign-in (MVP)",
-      "note": "merged",
-      "prev_owner": "ray-delivery"
-    },
-    "587": {
-      "label": "hold copy batches",
-      "note": "merged"
-    },
-    "532": {
-      "label": "org deletion hold",
-      "note": "merged"
-    },
-    "595": {
-      "label": "live-run guards",
-      "note": "merged",
-      "owner": null
-    },
-    "567": {
-      "label": "reservation retry",
-      "note": "merged"
-    },
-    "590": {
-      "label": "group trust keys",
-      "note": "merged"
-    },
-    "541": {
-      "note": "merged",
-      "label": "payment signals"
-    },
-    "579": {
-      "label": "number fees",
-      "note": "merged"
-    },
-    "581": {
-      "owner": "Platform",
-      "note": "merged",
-      "label": "sign-up caps"
-    },
-    "604": {
-      "note": "merged",
-      "label": "Digits keys routes"
-    },
-    "609": {
-      "note": "merged",
-      "label": "minute setup"
-    },
-    "611": {
-      "label": "Minute fix",
-      "note": "merged"
-    },
-    "612": {
-      "note": "merged",
-      "label": "Minute trust"
-    },
-    "613": {
-      "note": "merged",
-      "label": "demo keys"
-    },
-    "617": {
-      "label": "demo seed",
-      "note": "merged"
-    },
-    "618": {
-      "owner": null,
-      "note": "merged",
-      "label": "held texts"
-    },
-    "619": {
-      "owner": null,
-      "note": "merged",
-      "label": "approve and reject"
-    },
-    "616": {
-      "label": "CI fix",
-      "note": "merged"
-    },
-    "620": {
-      "note": "merged"
-    },
-    "624": {
-      "label": "v1 route wiring",
-      "note": "merged"
-    },
-    "639": {
-      "label": "erasure wiring",
-      "owner": "",
-      "note": "merged"
-    },
-    "673": {
-      "label": "surface follow-ups",
-      "note": "merged"
-    },
-    "656": {
-      "note": "merged"
-    },
-    "670": {
-      "note": "merged"
-    },
     "680": {
       "label": "partition drop keys",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "takes the next free migration number"
     },
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "conflicts with main"
+      "note": "conflicts; after #736, next free number"
     },
     "729": {
       "label": "handoff build",
@@ -726,14 +132,12 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "after #707",
-      "needs": "Ray to approve"
+      "note": "after #707; next free migration number"
     },
     "736": {
       "label": "pairing reply mask",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "after #680; next free migration number"
     },
     "686": {
       "label": "p2p trip window",
@@ -758,14 +162,12 @@
     "697": {
       "label": "pool connection budget",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "705": {
       "label": "probe transaction end",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "706": {
       "label": "messaging queues",
@@ -775,31 +177,27 @@
     "742": {
       "label": "stranded job rescue",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "749": {
       "label": "week drop locks",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "703": {
       "label": "erased number 404",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "704": {
       "label": "sweep completion count",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "710": {
       "label": "caller settings route",
@@ -814,8 +212,7 @@
     "730": {
       "label": "pairing events feed",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "708": {
       "label": "Contacts v1 routes",
@@ -835,8 +232,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "after #710",
-      "needs": "Ray to approve"
+      "note": "after #710"
     },
     "738": {
       "label": "local fake carrier",
@@ -846,14 +242,12 @@
     "740": {
       "label": "devkeys tests in CI",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "748": {
       "label": "agent docs update",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "691": {
       "label": "stress test notes",
@@ -863,8 +257,7 @@
     "700": {
       "label": "event-path test",
       "owner": "Quality",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "green, awaiting review"
     },
     "762": {
       "label": "tier 1 allowlist",
@@ -891,11 +284,11 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "conflicts with main; CI running"
+      "note": "checks failing; then #754 follows"
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "CI failing: closure coverage complete"
+      "note": "after #728; next free migration number"
     },
     "767": {
       "label": "approval wording docs",
