@@ -1,0 +1,14 @@
+annotations.json
+  h_fcc5af580a40b8 333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "64df10f991b584dcf64b194062c05e871bb47213",
+  "prompts": {},
+  "humans": {
+    "h_fcc5af580a40b8": {
+      "author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
