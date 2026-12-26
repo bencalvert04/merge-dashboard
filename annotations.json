@@ -9,7 +9,6 @@
         {
           "name": "Agent API",
           "prs": [
-            707,
             739
           ]
         },
@@ -94,7 +93,8 @@
             690,
             730,
             731,
-            705
+            705,
+            707
           ]
         }
       ]
@@ -137,7 +137,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "fixes pushed; waits for #707 and UI videos"
+      "note": "updating to main; recording UI videos"
     },
     "736": {
       "label": "pairing reply mask",
@@ -237,7 +237,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "updated with flaky-test fix; merges on green"
+      "note": "merged"
     },
     "738": {
       "label": "local fake carrier",
@@ -268,7 +268,7 @@
     "762": {
       "label": "tier 1 allowlist",
       "owner": "Product",
-      "note": "conflicts; waits for #707, #730 and #731"
+      "note": "being updated to main"
     },
     "760": {
       "label": "assign number command",
