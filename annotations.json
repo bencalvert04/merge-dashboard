@@ -63,7 +63,8 @@
           "prs": [
             697,
             712,
-            767
+            767,
+            770
           ]
         },
         {
@@ -295,6 +296,11 @@
       "label": "approval wording docs",
       "owner": "Product",
       "note": "CI running"
+    },
+    "770": {
+      "label": "staff settle path",
+      "owner": "Product",
+      "note": "Product working; checks pending"
     }
   },
   "upcoming": [
