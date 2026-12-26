@@ -50,24 +50,23 @@
             730,
             740,
             748,
-            700,
             760,
-            763
+            763,
+            767
           ]
         },
         {
-          "name": "Fix checks first",
+          "name": "Checks running",
           "prs": [
             712,
-            767,
-            770
+            770,
+            762
           ]
         },
         {
           "name": "Fix conflicts first",
           "prs": [
-            690,
-            762
+            690
           ]
         }
       ]
@@ -90,7 +89,8 @@
             686,
             680,
             697,
-            703
+            703,
+            700
           ]
         }
       ]
@@ -258,12 +258,12 @@
     "700": {
       "label": "event-path test",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "762": {
       "label": "tier 1 allowlist",
       "owner": "Product",
-      "note": "conflicts with main"
+      "note": "checks running; then Ray to review"
     },
     "760": {
       "label": "assign number command",
@@ -274,7 +274,7 @@
     "754": {
       "label": "dashboard Digits keys",
       "owner": "Product",
-      "note": "merge after #401, once keys are proven end to end",
+      "note": "merge after #765 is proven end to end",
       "needs": "Ray to approve"
     },
     "763": {
@@ -286,21 +286,23 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "checks failing; then #754 follows"
+      "note": "green; needs e2e proof before merge",
+      "needs": "Ray to approve"
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "after #728; next free migration number"
+      "note": "checks running; then Ray to review"
     },
     "767": {
       "label": "approval wording docs",
       "owner": "Product",
-      "note": "CI running"
+      "note": "docs only; green, awaiting review",
+      "needs": "Ray to approve"
     },
     "770": {
       "label": "staff settle path",
       "owner": "Product",
-      "note": "Product working; checks pending"
+      "note": "checks running; then Ray to review"
     }
   },
   "upcoming": [
