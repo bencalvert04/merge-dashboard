@@ -237,7 +237,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "CI rerunning (flaky test); then #739"
+      "note": "second flaky test; rerunning, merges on green"
     },
     "738": {
       "label": "local fake carrier",
