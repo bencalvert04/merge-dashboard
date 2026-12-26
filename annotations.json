@@ -61,7 +61,6 @@
           "name": "Fix checks first",
           "prs": [
             697,
-            706,
             712,
             763,
             767
@@ -89,7 +88,8 @@
             704,
             747,
             691,
-            710
+            710,
+            706
           ]
         }
       ]
@@ -172,7 +172,7 @@
     "706": {
       "label": "messaging queues",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "742": {
       "label": "stranded job rescue",
