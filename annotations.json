@@ -54,7 +54,8 @@
             740,
             748,
             700,
-            760
+            760,
+            763
           ]
         },
         {
@@ -62,7 +63,6 @@
           "prs": [
             697,
             712,
-            763,
             767
           ]
         },
@@ -279,7 +279,8 @@
     "763": {
       "label": "degraded banner fix",
       "owner": "Product",
-      "note": "CI running"
+      "note": "green, cubic clean, awaiting review",
+      "needs": "Ray to approve"
     },
     "765": {
       "label": "platform key auth",
