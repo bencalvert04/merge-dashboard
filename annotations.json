@@ -242,7 +242,8 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "conflicts; carrier bug being fixed, then Ray OK"
+      "note": "carrier bug; nothing being pushed",
+      "needs": "Ray to say who fixes it, then OK merge"
     },
     "740": {
       "label": "devkeys tests in CI",
