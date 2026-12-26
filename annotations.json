@@ -722,7 +722,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "after #707"
     },
     "736": {
       "label": "pairing reply mask",
@@ -747,7 +747,7 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "after #686"
     },
     "697": {
       "label": "pool connection budget",
@@ -822,7 +822,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "after #710"
     },
     "738": {
       "label": "local fake carrier",
@@ -860,8 +860,7 @@
     },
     "754": {
       "owner": "Product",
-      "note": "open; waiting on proof run",
-      "needs": "Ben to OK proof run"
+      "note": "merge after #401, once keys are proven end to end"
     }
   },
   "upcoming": [
