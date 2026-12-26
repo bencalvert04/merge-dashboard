@@ -54,8 +54,7 @@
             774,
             777,
             776,
-            705,
-            731
+            705
           ]
         },
         {
@@ -94,7 +93,8 @@
             736,
             749,
             690,
-            730
+            730,
+            731
           ]
         }
       ]
@@ -202,7 +202,7 @@
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "CI rerunning (flaky test); merges on green"
+      "note": "merged"
     },
     "710": {
       "label": "caller settings route",
@@ -315,7 +315,7 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "conflicts; waits for #731"
+      "note": "review and conflict fixes started"
     },
     "774": {
       "label": "demo trust controls",
