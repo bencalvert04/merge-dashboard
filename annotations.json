@@ -48,8 +48,6 @@
             705,
             731,
             730,
-            740,
-            748,
             760,
             763,
             767
@@ -90,7 +88,9 @@
             680,
             697,
             703,
-            700
+            700,
+            748,
+            740
           ]
         }
       ]
@@ -243,12 +243,12 @@
     "740": {
       "label": "devkeys tests in CI",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "748": {
       "label": "agent docs update",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "691": {
       "label": "stress test notes",
