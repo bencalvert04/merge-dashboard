@@ -156,6 +156,7 @@
             680,
             728,
             729,
+            766,
             739,
             736
           ]
@@ -215,7 +216,10 @@
             673,
             754,
             760,
-            762
+            762,
+            763,
+            765,
+            767
           ]
         }
       ]
@@ -707,12 +711,12 @@
     "680": {
       "label": "partition drop keys",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "conflicts with main"
     },
     "729": {
       "label": "handoff build",
@@ -722,87 +726,96 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "after #707"
+      "note": "after #707",
+      "needs": "Ray to approve"
     },
     "736": {
       "label": "pairing reply mask",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "686": {
       "label": "p2p trip window",
       "owner": "Quality",
-      "note": "6 check(s) failing"
+      "note": "conflicts with main"
     },
     "690": {
       "label": "kill switch in transaction",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "conflicts with main; CI running"
     },
     "693": {
       "label": "p2p recheck fix",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "merged"
     },
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "after #686"
+      "note": "conflicts with main; after #686"
     },
     "697": {
       "label": "pool connection budget",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "705": {
       "label": "probe transaction end",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "706": {
       "label": "messaging queues",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "742": {
       "label": "stranded job rescue",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "749": {
       "label": "week drop locks",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "703": {
       "label": "erased number 404",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "704": {
       "label": "sweep completion count",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "710": {
       "label": "caller settings route",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "725": {
       "label": "level guidance",
       "owner": "Quality",
-      "note": "3 check(s) failing"
+      "note": "merged"
     },
     "730": {
       "label": "pairing events feed",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "708": {
       "label": "Contacts v1 routes",
@@ -812,55 +825,82 @@
     "712": {
       "label": "Contacts API surface",
       "owner": "Quality",
-      "note": "6 check(s) failing"
+      "note": "CI running"
     },
     "747": {
       "label": "local contacts database",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "after #710"
+      "note": "after #710",
+      "needs": "Ray to approve"
     },
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "conflicts with main",
-      "needs": "Ray to OK merge"
+      "note": "CI running"
     },
     "740": {
       "label": "devkeys tests in CI",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "748": {
       "label": "agent docs update",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "691": {
       "label": "stress test notes",
       "owner": "Quality",
-      "note": "in Quality review"
+      "note": "CI running"
     },
     "700": {
       "label": "event-path test",
       "owner": "Quality",
-      "note": "5 check(s) failing"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "762": {
+      "label": "tier 1 allowlist",
       "owner": "Product",
       "note": "conflicts with main"
     },
     "760": {
+      "label": "assign number command",
       "owner": "Product",
-      "note": "open, not merged"
+      "note": "green, awaiting review",
+      "needs": "Ray to approve"
     },
     "754": {
+      "label": "dashboard Digits keys",
       "owner": "Product",
-      "note": "merge after #401, once keys are proven end to end"
+      "note": "merge after #401, once keys are proven end to end",
+      "needs": "Ray to approve"
+    },
+    "763": {
+      "label": "degraded banner fix",
+      "owner": "Product",
+      "note": "CI running"
+    },
+    "765": {
+      "label": "platform key auth",
+      "owner": "Product",
+      "note": "conflicts with main; CI running"
+    },
+    "766": {
+      "label": "dashboard API mount",
+      "note": "CI failing: closure coverage complete"
+    },
+    "767": {
+      "label": "approval wording docs",
+      "owner": "Product",
+      "note": "CI running"
     }
   },
   "upcoming": [
