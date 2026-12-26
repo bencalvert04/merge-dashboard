@@ -55,7 +55,6 @@
           "prs": [
             770,
             762,
-            690,
             774
           ]
         },
@@ -92,7 +91,8 @@
             712,
             742,
             736,
-            749
+            749,
+            690
           ]
         }
       ]
@@ -150,7 +150,7 @@
     "690": {
       "label": "kill switch in transaction",
       "owner": "Quality",
-      "note": "conflicts cleared; CI running"
+      "note": "merged"
     },
     "693": {
       "label": "p2p recheck fix",
@@ -200,7 +200,7 @@
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "fixes pushed, merging on green CI"
     },
     "710": {
       "label": "caller settings route",
