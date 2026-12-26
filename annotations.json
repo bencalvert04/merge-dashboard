@@ -42,7 +42,6 @@
         {
           "name": "Checks green",
           "prs": [
-            749,
             705,
             731,
             730,
@@ -92,7 +91,8 @@
             740,
             712,
             742,
-            736
+            736,
+            749
           ]
         }
       ]
@@ -185,7 +185,7 @@
     "749": {
       "label": "week drop locks",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "merged"
     },
     "703": {
       "label": "erased number 404",
@@ -215,7 +215,7 @@
     "730": {
       "label": "pairing events feed",
       "owner": "Quality",
-      "note": "green, awaiting review"
+      "note": "fixes pushed, merging on green CI"
     },
     "708": {
       "label": "Contacts v1 routes",
