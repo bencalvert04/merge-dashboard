@@ -56,7 +56,8 @@
             770,
             762,
             774,
-            777
+            777,
+            776
           ]
         },
         {
@@ -324,6 +325,11 @@
       "label": "demo policy preset",
       "owner": "Product",
       "note": "demo policy preset by trust level, CI running"
+    },
+    "776": {
+      "label": "single-tester deploy",
+      "owner": "Product",
+      "note": "single-tester deploy, CI running"
     }
   },
   "upcoming": [
