@@ -56,7 +56,6 @@
         {
           "name": "Checks running",
           "prs": [
-            712,
             770,
             762
           ]
@@ -90,7 +89,8 @@
             703,
             700,
             748,
-            740
+            740,
+            712
           ]
         }
       ]
@@ -223,7 +223,7 @@
     "712": {
       "label": "Contacts API surface",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "747": {
       "label": "local contacts database",
