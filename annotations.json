@@ -42,8 +42,6 @@
         {
           "name": "Checks green",
           "prs": [
-            705,
-            731,
             760,
             763,
             767,
@@ -55,7 +53,9 @@
           "prs": [
             774,
             777,
-            776
+            776,
+            705,
+            731
           ]
         },
         {
@@ -162,7 +162,7 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "conflicts resolved; merges on green CI"
+      "note": "conflicts resolved; CI running"
     },
     "697": {
       "label": "pool connection budget",
@@ -172,7 +172,7 @@
     "705": {
       "label": "probe transaction end",
       "owner": "Quality",
-      "note": "green; still in review"
+      "note": "review done, fix pushed; merges on green CI"
     },
     "706": {
       "label": "messaging queues",
@@ -202,7 +202,7 @@
     "731": {
       "label": "pairing release paths",
       "owner": "Quality",
-      "note": "known flaky test, not this PR; rerun, merges on green"
+      "note": "CI rerunning (flaky test); merges on green"
     },
     "710": {
       "label": "caller settings route",
@@ -237,12 +237,12 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "known flaky test; rerun, merges on green"
+      "note": "CI rerunning (flaky test); then #739"
     },
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "carrier bug; nothing being pushed",
+      "note": "waiting on Ray; nothing being pushed",
       "needs": "Ray to say who fixes it, then OK merge"
     },
     "740": {
