@@ -9,7 +9,6 @@
         {
           "name": "Agent API",
           "prs": [
-            710,
             707,
             739
           ]
@@ -89,7 +88,8 @@
             693,
             704,
             747,
-            691
+            691,
+            710
           ]
         }
       ]
@@ -202,7 +202,7 @@
     "710": {
       "label": "caller settings route",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "725": {
       "label": "level guidance",
@@ -232,7 +232,7 @@
     "707": {
       "label": "demo approve page",
       "owner": "Quality",
-      "note": "after #710"
+      "note": "next in Agent API chain; then #739"
     },
     "738": {
       "label": "local fake carrier",
