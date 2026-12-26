@@ -13,12 +13,6 @@
           ]
         },
         {
-          "name": "Send gate",
-          "prs": [
-            709
-          ]
-        },
-        {
           "name": "Platform keys",
           "prs": [
             765,
@@ -94,7 +88,8 @@
             730,
             731,
             705,
-            707
+            707,
+            709
           ]
         }
       ]
@@ -162,7 +157,7 @@
     "709": {
       "label": "p2p refusal fields",
       "owner": "Quality",
-      "note": "updated with flaky-test fix; merges on green"
+      "note": "merged"
     },
     "697": {
       "label": "pool connection budget",
