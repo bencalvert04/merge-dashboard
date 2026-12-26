@@ -53,7 +53,6 @@
             731,
             730,
             740,
-            747,
             748,
             700,
             760
@@ -89,7 +88,8 @@
             708,
             725,
             693,
-            704
+            704,
+            747
           ]
         }
       ]
@@ -227,7 +227,7 @@
     "747": {
       "label": "local contacts database",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "707": {
       "label": "demo approve page",
