@@ -291,7 +291,9 @@
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "checks running; then Ray to review"
+      "note": "all green, ready for review",
+      "owner": "Product",
+      "needs": "Ray to approve"
     },
     "767": {
       "label": "approval wording docs",
