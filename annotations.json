@@ -44,7 +44,6 @@
           "name": "Checks green",
           "prs": [
             749,
-            742,
             705,
             731,
             730,
@@ -90,7 +89,8 @@
             700,
             748,
             740,
-            712
+            712,
+            742
           ]
         }
       ]
@@ -178,7 +178,7 @@
     "742": {
       "label": "stranded job rescue",
       "owner": "Quality",
-      "note": "fixes pushed, merging on green CI"
+      "note": "merged"
     },
     "749": {
       "label": "week drop locks",
