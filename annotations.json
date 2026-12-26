@@ -29,7 +29,6 @@
         {
           "name": "Migrations, one at a time",
           "prs": [
-            736,
             728,
             766
           ]
@@ -56,13 +55,15 @@
           "name": "Checks running",
           "prs": [
             770,
-            762
+            762,
+            690,
+            774
           ]
         },
         {
           "name": "Fix conflicts first",
           "prs": [
-            690
+            773
           ]
         }
       ]
@@ -90,7 +91,8 @@
             748,
             740,
             712,
-            742
+            742,
+            736
           ]
         }
       ]
@@ -123,7 +125,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "conflicts; after #736, next free number"
+      "note": "next migration; conflicts with main"
     },
     "729": {
       "label": "handoff build",
@@ -138,7 +140,7 @@
     "736": {
       "label": "pairing reply mask",
       "owner": "Quality",
-      "note": "next migration; takes next free number"
+      "note": "merged"
     },
     "686": {
       "label": "p2p trip window",
@@ -148,7 +150,7 @@
     "690": {
       "label": "kill switch in transaction",
       "owner": "Quality",
-      "note": "conflicts with main; CI running"
+      "note": "conflicts cleared; CI running"
     },
     "693": {
       "label": "p2p recheck fix",
@@ -238,7 +240,8 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "green; waits for Ray's OK to merge",
+      "needs": "Ray to OK merge"
     },
     "740": {
       "label": "devkeys tests in CI",
@@ -286,7 +289,7 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "green; needs e2e proof before merge",
+      "note": "checks running; needs e2e proof before merge",
       "needs": "Ray to approve"
     },
     "766": {
@@ -305,6 +308,16 @@
       "label": "staff settle path",
       "owner": "Product",
       "note": "checks running; then Ray to review"
+    },
+    "773": {
+      "label": "owner pairing calls",
+      "owner": "Quality",
+      "note": "new; conflicts with main"
+    },
+    "774": {
+      "label": "demo trust controls",
+      "owner": "Quality",
+      "note": "stacked on a demo branch, not main; CI running"
     }
   },
   "upcoming": [
