@@ -18,6 +18,13 @@
             792,
             799
           ]
+        },
+        {
+          "name": "Number orders",
+          "prs": [
+            803,
+            831
+          ]
         }
       ]
     },
@@ -35,7 +42,6 @@
             795,
             796,
             798,
-            803,
             814,
             826,
             827,
@@ -158,6 +164,12 @@
       "label": "flaky erasure test fix",
       "owner": "Quality",
       "note": "reviewed",
+      "needs": "Ray to approve"
+    },
+    "831": {
+      "label": "dashboard number orders",
+      "owner": "Product",
+      "note": "reviewed; stacked on #803",
       "needs": "Ray to approve"
     }
   },
