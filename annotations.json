@@ -381,7 +381,8 @@
     "814": {
       "label": "held-text deadline in history",
       "owner": "Product",
-      "note": "Quality reviewing"
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
