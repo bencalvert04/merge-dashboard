@@ -113,7 +113,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "combined with main; tests running; after #773"
+      "note": "reviewed and pushed; checks running; after #773"
     },
     "729": {
       "label": "handoff build",
