@@ -37,7 +37,8 @@
             798,
             803,
             814,
-            811
+            811,
+            826
           ]
         },
         {
@@ -138,6 +139,11 @@
       "label": "demo path e2e tests",
       "owner": "Quality",
       "note": "Ray’s PR; Quality working"
+    },
+    "826": {
+      "label": "pulled event render fix",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
