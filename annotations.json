@@ -369,7 +369,8 @@
     "793": {
       "label": "sign-in links",
       "owner": "Quality",
-      "note": "conflicts with main; Quality working"
+      "note": "fixes done locally, being re-checked",
+      "needs": "Ben to approve sign-in link wording"
     },
     "803": {
       "label": "self-serve number orders core",
