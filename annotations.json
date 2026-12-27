@@ -43,9 +43,7 @@
             796,
             798,
             814,
-            826,
-            827,
-            828
+            826
           ]
         },
         {
@@ -63,7 +61,9 @@
           "prs": [
             791,
             811,
-            793
+            793,
+            827,
+            828
           ]
         }
       ]
@@ -89,21 +89,18 @@
     },
     "765": {
       "label": "platform key auth",
-      "owner": "Product",
-      "note": "CI running",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "approved; merges after #803"
     },
     "792": {
       "label": "access-key token exchange",
-      "owner": "Product",
-      "note": "all checks green",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "approved; merging after checks"
     },
     "795": {
       "label": "erased-number dashboard reads",
-      "owner": "Product",
-      "note": "CI running",
-      "needs": "Ray to approve and make one choice"
+      "owner": "Quality",
+      "note": "approved; merging after combined test run"
     },
     "791": {
       "label": "tier-1 list without verification history",
@@ -138,9 +135,8 @@
     },
     "814": {
       "label": "held-text deadline in history",
-      "owner": "Product",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "approved; merging after combined test run"
     },
     "811": {
       "label": "demo path e2e tests",
@@ -149,21 +145,18 @@
     },
     "826": {
       "label": "pulled event render fix",
-      "owner": "Product",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "owner": "Quality",
+      "note": "approved; merging after combined test run"
     },
     "827": {
       "label": "fake carrier unique message IDs",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "828": {
       "label": "flaky erasure test fix",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "831": {
       "label": "dashboard number orders",
