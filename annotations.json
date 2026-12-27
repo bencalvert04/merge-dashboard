@@ -37,7 +37,8 @@
             798,
             803,
             814,
-            826
+            826,
+            827
           ]
         },
         {
@@ -144,6 +145,12 @@
       "label": "pulled event render fix",
       "owner": "Product",
       "note": "Quality reviewing"
+    },
+    "827": {
+      "label": "fake carrier unique message IDs",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
