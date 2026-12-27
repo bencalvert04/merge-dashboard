@@ -332,7 +332,7 @@
     "792": {
       "label": "access-key token exchange",
       "owner": "Product",
-      "note": "CI running",
+      "note": "all checks green",
       "needs": "Ray to approve"
     },
     "794": {
@@ -343,7 +343,8 @@
     "795": {
       "label": "erased-number dashboard reads",
       "owner": "Product",
-      "note": "fixing; non-breaking version"
+      "note": "CI running",
+      "needs": "Ray to approve and make one choice"
     },
     "791": {
       "label": "tier-1 list without verification history",
