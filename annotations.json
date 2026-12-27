@@ -299,7 +299,7 @@
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "moved onto main; replacement PR coming"
+      "note": "targets main; checks running; sign-off check open"
     },
     "777": {
       "label": "demo policy preset",
