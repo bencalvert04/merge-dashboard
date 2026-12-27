@@ -89,7 +89,8 @@
             762,
             776,
             777,
-            754
+            754,
+            738
           ]
         }
       ]
@@ -98,12 +99,6 @@
       "id": "parked",
       "title": "On hold",
       "lanes": [
-        {
-          "name": "Waits for Ray's OK to merge",
-          "prs": [
-            738
-          ]
-        },
         {
           "name": "Do not merge",
           "prs": [
@@ -237,8 +232,7 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "conflicts with main (docs only)",
-      "needs": "Ray to OK merge"
+      "note": "merged"
     },
     "740": {
       "label": "devkeys tests in CI",
