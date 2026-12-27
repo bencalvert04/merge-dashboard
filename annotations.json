@@ -54,49 +54,7 @@
         {
           "name": "",
           "prs": [
-            708,
-            725,
-            693,
-            704,
-            747,
-            691,
-            710,
-            706,
-            686,
-            680,
-            697,
-            703,
-            700,
-            748,
-            740,
-            712,
-            742,
-            736,
-            749,
-            690,
-            730,
-            731,
-            705,
-            707,
-            709,
-            763,
-            767,
-            770,
-            782,
-            762,
-            776,
-            777,
-            754,
-            738,
-            760,
-            766,
-            739,
-            794,
-            791,
-            773,
-            728,
-            788,
-            774
+            791
           ]
         }
       ]
@@ -115,170 +73,10 @@
     }
   ],
   "prs": {
-    "680": {
-      "label": "partition drop keys",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "728": {
-      "label": "AI disclosure",
-      "owner": "Quality",
-      "note": "merged"
-    },
     "729": {
       "label": "handoff build",
       "owner": "Quality",
       "note": "do not merge: handoff build"
-    },
-    "739": {
-      "label": "kill switch toggle",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "736": {
-      "label": "pairing reply mask",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "686": {
-      "label": "p2p trip window",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "690": {
-      "label": "kill switch in transaction",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "693": {
-      "label": "p2p recheck fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "709": {
-      "label": "p2p refusal fields",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "697": {
-      "label": "pool connection budget",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "705": {
-      "label": "probe transaction end",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "706": {
-      "label": "messaging queues",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "742": {
-      "label": "stranded job rescue",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "749": {
-      "label": "week drop locks",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "703": {
-      "label": "erased number 404",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "704": {
-      "label": "sweep completion count",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "731": {
-      "label": "pairing release paths",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "710": {
-      "label": "caller settings route",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "725": {
-      "label": "level guidance",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "730": {
-      "label": "pairing events feed",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "708": {
-      "label": "Contacts v1 routes",
-      "owner": "Ray",
-      "note": "merged"
-    },
-    "712": {
-      "label": "Contacts API surface",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "747": {
-      "label": "local contacts database",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "707": {
-      "label": "demo approve page",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "738": {
-      "label": "local fake carrier",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "740": {
-      "label": "devkeys tests in CI",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "748": {
-      "label": "agent docs update",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "691": {
-      "label": "stress test notes",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "700": {
-      "label": "event-path test",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "762": {
-      "label": "tier 1 allowlist",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "760": {
-      "label": "assign number command",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "754": {
-      "label": "dashboard Digits keys",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "763": {
-      "label": "degraded banner fix",
-      "owner": "Product",
-      "note": "merged"
     },
     "765": {
       "label": "platform key auth",
@@ -286,61 +84,11 @@
       "note": "CI running",
       "needs": "Ray to approve"
     },
-    "766": {
-      "label": "dashboard API mount",
-      "note": "merged",
-      "owner": "Product"
-    },
-    "767": {
-      "label": "approval wording docs",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "770": {
-      "label": "staff settle path",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "773": {
-      "label": "owner pairing calls",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "774": {
-      "label": "demo trust controls",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "777": {
-      "label": "demo policy preset",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "776": {
-      "label": "single-tester deploy",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "782": {
-      "label": "held-text events pull fix",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "788": {
-      "label": "demo preset docs",
-      "owner": "Product",
-      "note": "merged"
-    },
     "792": {
       "label": "access-key token exchange",
       "owner": "Product",
       "note": "all checks green",
       "needs": "Ray to approve"
-    },
-    "794": {
-      "label": "held-again page fix",
-      "owner": "Product",
-      "note": "merged"
     },
     "795": {
       "label": "erased-number dashboard reads",
