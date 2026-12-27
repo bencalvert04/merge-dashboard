@@ -7,12 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "Agent API",
-          "prs": [
-            739
-          ]
-        },
-        {
           "name": "Platform keys",
           "prs": [
             765
@@ -22,7 +16,8 @@
           "name": "Migrations, one at a time",
           "prs": [
             728,
-            766
+            766,
+            739
           ]
         }
       ]
@@ -127,7 +122,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "videos recorded; final checks running"
+      "note": "review clean; checks running; merges after #766"
     },
     "736": {
       "label": "pairing reply mask",
@@ -282,9 +277,8 @@
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "in independent review",
-      "owner": "Product",
-      "needs": "Ray to approve"
+      "note": "review found a must-fix; Product fixing",
+      "owner": "Product"
     },
     "767": {
       "label": "approval wording docs",
