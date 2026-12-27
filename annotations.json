@@ -101,8 +101,8 @@
     },
     "796": {
       "label": "log cause of API 503s",
-      "owner": "Product",
-      "note": "ready for review; lower priority",
+      "owner": "Quality",
+      "note": "reviewed",
       "needs": "Ray to approve"
     },
     "798": {
