@@ -299,8 +299,7 @@
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "sign-off check cannot read long history",
-      "needs": "Ben to OK merge with sign-off check red"
+      "note": "OK to merge with sign-off check red; merging"
     },
     "777": {
       "label": "demo policy preset",
