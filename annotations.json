@@ -283,7 +283,8 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "small fix and merge with main, then Ray"
+      "note": "CI running",
+      "needs": "Ray to approve"
     },
     "766": {
       "label": "dashboard API mount",
