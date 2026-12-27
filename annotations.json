@@ -7,17 +7,17 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "Platform keys",
+          "name": "Next merges",
           "prs": [
-            765
+            739,
+            773,
+            728
           ]
         },
         {
-          "name": "Migrations, one at a time",
+          "name": "Platform keys",
           "prs": [
-            728,
-            766,
-            739
+            765
           ]
         }
       ]
@@ -34,15 +34,12 @@
           "name": "Checks running",
           "prs": [
             774,
-            760,
             788
           ]
         },
         {
           "name": "Fix conflicts first",
-          "prs": [
-            773
-          ]
+          "prs": []
         }
       ]
     },
@@ -86,7 +83,9 @@
             776,
             777,
             754,
-            738
+            738,
+            760,
+            766
           ]
         }
       ]
@@ -113,7 +112,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "new worker finishing the AI disclosure"
+      "note": "full tests running; migration after #739"
     },
     "729": {
       "label": "handoff build",
@@ -123,7 +122,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "review clean; checks running; merges after #766"
+      "note": "checks running; merges first"
     },
     "736": {
       "label": "pairing reply mask",
@@ -258,7 +257,7 @@
     "760": {
       "label": "assign number command",
       "owner": "Product",
-      "note": "Ray added a change; checks running, then Ray"
+      "note": "merged"
     },
     "754": {
       "label": "dashboard Digits keys",
@@ -278,7 +277,7 @@
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "review found a must-fix; Product fixing",
+      "note": "merged",
       "owner": "Product"
     },
     "767": {
@@ -294,12 +293,12 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "merging main and rerunning checks"
+      "note": "review done; adding #739, rerunning tests"
     },
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "breaking change accepted; moving to main, review"
+      "note": "moved onto main; replacement PR coming"
     },
     "777": {
       "label": "demo policy preset",
