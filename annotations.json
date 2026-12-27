@@ -25,6 +25,13 @@
             728,
             766
           ]
+        },
+        {
+          "name": "Held texts",
+          "prs": [
+            782,
+            777
+          ]
         }
       ]
     },
@@ -40,15 +47,13 @@
             767,
             770,
             776,
-            762,
-            777
+            762
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            774,
-            782
+            774
           ]
         },
         {
@@ -334,7 +339,8 @@
     "782": {
       "label": "held-text events pull fix",
       "owner": "Product",
-      "note": "CI running"
+      "note": "green; in independent review",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
