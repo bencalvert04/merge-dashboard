@@ -368,8 +368,8 @@
     },
     "793": {
       "label": "sign-in links",
-      "owner": "Ray",
-      "note": "conflicts with main; Quality reviewing"
+      "owner": "Quality",
+      "note": "conflicts with main; Quality working"
     },
     "803": {
       "label": "self-serve number orders core",
