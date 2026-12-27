@@ -22,7 +22,6 @@
         {
           "name": "Number orders",
           "prs": [
-            803,
             831
           ]
         }
@@ -39,11 +38,8 @@
         {
           "name": "Checks running",
           "prs": [
-            795,
             796,
-            798,
-            814,
-            826
+            798
           ]
         },
         {
@@ -63,7 +59,11 @@
             811,
             793,
             827,
-            828
+            828,
+            795,
+            814,
+            826,
+            803
           ]
         }
       ]
@@ -90,7 +90,7 @@
     "765": {
       "label": "platform key auth",
       "owner": "Quality",
-      "note": "approved; merges after #803"
+      "note": "approved; merging main in"
     },
     "792": {
       "label": "access-key token exchange",
@@ -100,7 +100,7 @@
     "795": {
       "label": "erased-number dashboard reads",
       "owner": "Quality",
-      "note": "approved; merging after combined test run"
+      "note": "merged"
     },
     "791": {
       "label": "tier-1 list without verification history",
@@ -130,13 +130,12 @@
     "803": {
       "label": "self-serve number orders core",
       "owner": "Product",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "814": {
       "label": "held-text deadline in history",
       "owner": "Quality",
-      "note": "approved; merging after combined test run"
+      "note": "merged"
     },
     "811": {
       "label": "demo path e2e tests",
@@ -146,7 +145,7 @@
     "826": {
       "label": "pulled event render fix",
       "owner": "Quality",
-      "note": "approved; merging after combined test run"
+      "note": "merged"
     },
     "827": {
       "label": "fake carrier unique message IDs",
@@ -161,7 +160,7 @@
     "831": {
       "label": "dashboard number orders",
       "owner": "Product",
-      "note": "reviewed; stacked on #803",
+      "note": "reviewed; #803 merged",
       "needs": "Ray to approve"
     }
   },
