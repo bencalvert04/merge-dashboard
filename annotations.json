@@ -374,7 +374,7 @@
     "803": {
       "label": "self-serve number orders core",
       "owner": "Product",
-      "note": "in independent review"
+      "note": "review done; fixes needed before merge"
     }
   },
   "upcoming": [
