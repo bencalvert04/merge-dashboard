@@ -15,7 +15,6 @@
         {
           "name": "Deploy guards",
           "prs": [
-            792,
             799
           ]
         },
@@ -63,7 +62,8 @@
             795,
             814,
             826,
-            803
+            803,
+            792
           ]
         }
       ]
@@ -95,7 +95,7 @@
     "792": {
       "label": "access-key token exchange",
       "owner": "Quality",
-      "note": "approved; merging after checks"
+      "note": "merged"
     },
     "795": {
       "label": "erased-number dashboard reads",
@@ -120,7 +120,7 @@
     "799": {
       "label": "single-tester deploy guards",
       "owner": "Product",
-      "note": "fixing; merges after #792"
+      "note": "fixing; #792 merged"
     },
     "793": {
       "label": "sign-in links",
