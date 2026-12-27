@@ -114,8 +114,7 @@
     "798": {
       "label": "numbers-first dashboard",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "fixing automated review findings"
     },
     "799": {
       "label": "single-tester deploy guards",
@@ -166,8 +165,7 @@
     "835": {
       "label": "approve held texts in demos",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "fixing automated review findings"
     }
   },
   "upcoming": [
