@@ -107,8 +107,9 @@
     },
     "798": {
       "label": "numbers-first dashboard",
-      "owner": "Product",
-      "note": "conflicts with main"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     },
     "799": {
       "label": "single-tester deploy guards",
