@@ -40,7 +40,8 @@
             767,
             770,
             776,
-            762
+            762,
+            777
           ]
         },
         {
@@ -53,8 +54,7 @@
         {
           "name": "Fix conflicts first",
           "prs": [
-            773,
-            777
+            773
           ]
         }
       ]
@@ -264,7 +264,7 @@
     "762": {
       "label": "tier 1 allowlist",
       "owner": "Product",
-      "note": "conflicts fixed, checks green; review next",
+      "note": "green; in independent review",
       "needs": "Ray to approve"
     },
     "760": {
@@ -322,7 +322,8 @@
     "777": {
       "label": "demo policy preset",
       "owner": "Product",
-      "note": "conflicts with main; being updated"
+      "note": "conflicts fixed, green; in independent review",
+      "needs": "Ray to approve"
     },
     "776": {
       "label": "single-tester deploy",
