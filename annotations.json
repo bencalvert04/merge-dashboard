@@ -28,7 +28,8 @@
             792,
             795,
             796,
-            798
+            798,
+            799
           ]
         },
         {
@@ -348,6 +349,11 @@
     },
     "798": {
       "label": "numbers-first dashboard",
+      "owner": "Product",
+      "note": "in review"
+    },
+    "799": {
+      "label": "single-tester deploy guards",
       "owner": "Product",
       "note": "in review"
     }
