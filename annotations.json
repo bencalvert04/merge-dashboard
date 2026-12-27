@@ -9,7 +9,6 @@
         {
           "name": "Next merges",
           "prs": [
-            739,
             773,
             728
           ]
@@ -85,7 +84,8 @@
             754,
             738,
             760,
-            766
+            766,
+            739
           ]
         }
       ]
@@ -122,7 +122,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "checks running; merges first"
+      "note": "merged"
     },
     "736": {
       "label": "pairing reply mask",
@@ -293,7 +293,7 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "review done; adding #739, rerunning tests"
+      "note": "review done; rerunning tests; merges next"
     },
     "774": {
       "label": "demo trust controls",
