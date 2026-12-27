@@ -25,13 +25,6 @@
             728,
             766
           ]
-        },
-        {
-          "name": "Held texts",
-          "prs": [
-            782,
-            777
-          ]
         }
       ]
     },
@@ -43,8 +36,7 @@
           "name": "Checks green",
           "prs": [
             760,
-            776,
-            762
+            777
           ]
         },
         {
@@ -95,7 +87,10 @@
             709,
             763,
             767,
-            770
+            770,
+            782,
+            762,
+            776
           ]
         }
       ]
@@ -243,7 +238,7 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "fix pushed, all checks green",
+      "note": "conflicts with main (docs only)",
       "needs": "Ray to OK merge"
     },
     "740": {
@@ -269,8 +264,7 @@
     "762": {
       "label": "tier 1 allowlist",
       "owner": "Product",
-      "note": "green; in independent review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "760": {
       "label": "assign number command",
@@ -297,9 +291,8 @@
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "all green, ready for review",
-      "owner": "Product",
-      "needs": "Ray to approve"
+      "note": "conflicts with main (docs only); being updated",
+      "owner": "Product"
     },
     "767": {
       "label": "approval wording docs",
@@ -330,14 +323,12 @@
     "776": {
       "label": "single-tester deploy",
       "owner": "Product",
-      "note": "green; in independent review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "782": {
       "label": "held-text events pull fix",
       "owner": "Product",
-      "note": "green; in independent review",
-      "needs": "Ray to approve"
+      "note": "merged"
     }
   },
   "upcoming": [
