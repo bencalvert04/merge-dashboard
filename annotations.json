@@ -11,6 +11,13 @@
           "prs": [
             765
           ]
+        },
+        {
+          "name": "Deploy guards",
+          "prs": [
+            792,
+            799
+          ]
         }
       ]
     },
@@ -25,11 +32,9 @@
         {
           "name": "Checks running",
           "prs": [
-            792,
             795,
             796,
-            798,
-            799
+            798
           ]
         },
         {
@@ -325,7 +330,7 @@
     "792": {
       "label": "access-key token exchange",
       "owner": "Product",
-      "note": "fixing three review findings"
+      "note": "re-check of the fixes"
     },
     "794": {
       "label": "held-again page fix",
@@ -335,7 +340,7 @@
     "795": {
       "label": "erased-number dashboard reads",
       "owner": "Product",
-      "note": "in independent review"
+      "note": "fixing; non-breaking version"
     },
     "791": {
       "label": "tier-1 list without verification history",
@@ -345,17 +350,17 @@
     "796": {
       "label": "log cause of API 503s",
       "owner": "Product",
-      "note": "in independent review"
+      "note": "fixing review findings, lower priority"
     },
     "798": {
       "label": "numbers-first dashboard",
       "owner": "Product",
-      "note": "in review"
+      "note": "fixing review findings"
     },
     "799": {
       "label": "single-tester deploy guards",
       "owner": "Product",
-      "note": "in review"
+      "note": "fixing; merges after #792"
     }
   },
   "upcoming": [
