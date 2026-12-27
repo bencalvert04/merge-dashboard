@@ -117,7 +117,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "next migration; conflicts with main"
+      "note": "new worker finishing the AI disclosure"
     },
     "729": {
       "label": "handoff build",
@@ -127,7 +127,7 @@
     "739": {
       "label": "kill switch toggle",
       "owner": "Quality",
-      "note": "updating to main; recording UI videos"
+      "note": "videos recorded; final checks running"
     },
     "736": {
       "label": "pairing reply mask",
@@ -277,13 +277,14 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "conflicts with main; being updated",
-      "needs": "Ben to make product decision"
+      "note": "decision made; in review; main merge pending",
+      "needs": "Ray to approve"
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "Ray added a change; checks running, then Ray",
-      "owner": "Product"
+      "note": "in independent review",
+      "owner": "Product",
+      "needs": "Ray to approve"
     },
     "767": {
       "label": "approval wording docs",
@@ -298,12 +299,12 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "review and conflict fixes started"
+      "note": "merging main and rerunning checks"
     },
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "green; on a demo branch; breaking change"
+      "note": "breaking change accepted; moving to main, review"
     },
     "777": {
       "label": "demo policy preset",
