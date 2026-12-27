@@ -9,7 +9,6 @@
         {
           "name": "Next merges",
           "prs": [
-            773,
             728
           ]
         },
@@ -89,7 +88,8 @@
             766,
             739,
             794,
-            791
+            791,
+            773
           ]
         }
       ]
@@ -116,7 +116,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "reviewed and pushed; checks running; after #773"
+      "note": "merges next, once checks pass"
     },
     "729": {
       "label": "handoff build",
@@ -297,7 +297,7 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "reviewed and pushed; checks running, merges on green"
+      "note": "merged"
     },
     "774": {
       "label": "demo trust controls",
@@ -322,13 +322,13 @@
     "788": {
       "label": "demo preset docs",
       "owner": "Product",
-      "note": "reviewed, clean; approve once checks pass",
+      "note": "reviewed and green",
       "needs": "Ray to approve"
     },
     "792": {
       "label": "access-key token exchange",
       "owner": "Product",
-      "note": "independent review running"
+      "note": "fixing three review findings"
     },
     "794": {
       "label": "held-again page fix",
@@ -338,7 +338,7 @@
     "795": {
       "label": "erased-number dashboard reads",
       "owner": "Product",
-      "note": "in review"
+      "note": "in independent review"
     },
     "791": {
       "label": "tier-1 list without verification history",
