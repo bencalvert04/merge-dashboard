@@ -43,9 +43,6 @@
           "name": "Checks green",
           "prs": [
             760,
-            763,
-            767,
-            770,
             776,
             762
           ]
@@ -95,7 +92,10 @@
             731,
             705,
             707,
-            709
+            709,
+            763,
+            767,
+            770
           ]
         }
       ]
@@ -243,8 +243,8 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "Ray fixing carrier bug; merge on hold",
-      "needs": "Ray to fix, then OK merge"
+      "note": "new version, conflicts gone, checks running",
+      "needs": "Ray to OK merge"
     },
     "740": {
       "label": "devkeys tests in CI",
@@ -287,8 +287,7 @@
     "763": {
       "label": "degraded banner fix",
       "owner": "Product",
-      "note": "green, cubic clean, awaiting review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "765": {
       "label": "platform key auth",
@@ -305,14 +304,12 @@
     "767": {
       "label": "approval wording docs",
       "owner": "Product",
-      "note": "docs only; green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "770": {
       "label": "staff settle path",
       "owner": "Product",
-      "note": "green, mergeable",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "773": {
       "label": "owner pairing calls",
