@@ -112,8 +112,9 @@
     },
     "799": {
       "label": "single-tester deploy guards",
-      "owner": "Product",
-      "note": "conflicts with main"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     },
     "793": {
       "label": "sign-in links",
