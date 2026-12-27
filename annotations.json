@@ -46,7 +46,8 @@
         {
           "name": "Checks running",
           "prs": [
-            774
+            774,
+            782
           ]
         },
         {
@@ -328,6 +329,11 @@
       "owner": "Product",
       "note": "green; in independent review",
       "needs": "Ray to approve"
+    },
+    "782": {
+      "label": "held-text events pull fix",
+      "owner": "Product",
+      "note": "CI running"
     }
   },
   "upcoming": [
