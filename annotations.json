@@ -7,12 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "Next merges",
-          "prs": [
-            728
-          ]
-        },
-        {
           "name": "Platform keys",
           "prs": [
             765
@@ -31,8 +25,6 @@
         {
           "name": "Checks running",
           "prs": [
-            774,
-            788,
             792,
             795
           ]
@@ -89,7 +81,10 @@
             739,
             794,
             791,
-            773
+            773,
+            728,
+            788,
+            774
           ]
         }
       ]
@@ -116,7 +111,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "merges next, once checks pass"
+      "note": "merged"
     },
     "729": {
       "label": "handoff build",
@@ -302,7 +297,7 @@
     "774": {
       "label": "demo trust controls",
       "owner": "Quality",
-      "note": "OK to merge with sign-off check red; merging"
+      "note": "merged"
     },
     "777": {
       "label": "demo policy preset",
@@ -322,8 +317,7 @@
     "788": {
       "label": "demo preset docs",
       "owner": "Product",
-      "note": "reviewed and green",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "792": {
       "label": "access-key token exchange",
