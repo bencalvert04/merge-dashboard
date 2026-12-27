@@ -112,7 +112,7 @@
     "728": {
       "label": "AI disclosure",
       "owner": "Quality",
-      "note": "full tests running; migration after #739"
+      "note": "combined with main; tests running; after #773"
     },
     "729": {
       "label": "handoff build",
@@ -293,7 +293,7 @@
     "773": {
       "label": "owner pairing calls",
       "owner": "Quality",
-      "note": "review done; rerunning tests; merges next"
+      "note": "reviewed and pushed; checks running, merges on green"
     },
     "774": {
       "label": "demo trust controls",
