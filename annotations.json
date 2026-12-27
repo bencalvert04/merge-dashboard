@@ -88,7 +88,8 @@
             760,
             766,
             739,
-            794
+            794,
+            791
           ]
         }
       ]
@@ -338,6 +339,11 @@
       "label": "erased-number dashboard reads",
       "owner": "Product",
       "note": "in review"
+    },
+    "791": {
+      "label": "tier-1 list without verification history",
+      "owner": "Product",
+      "note": "merged"
     }
   },
   "upcoming": [
