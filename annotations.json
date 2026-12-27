@@ -243,7 +243,7 @@
     "738": {
       "label": "local fake carrier",
       "owner": "Quality",
-      "note": "new version, conflicts gone, checks running",
+      "note": "fix pushed, all checks green",
       "needs": "Ray to OK merge"
     },
     "740": {
@@ -292,8 +292,8 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "all green; e2e proof still needed before merge",
-      "needs": "Ray to approve"
+      "note": "Ray changed key recheck timing; checks running",
+      "needs": "Ben to make product decision"
     },
     "766": {
       "label": "dashboard API mount",
