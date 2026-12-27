@@ -36,7 +36,8 @@
             796,
             798,
             803,
-            814
+            814,
+            811
           ]
         },
         {
@@ -132,6 +133,11 @@
       "owner": "Product",
       "note": "reviewed",
       "needs": "Ray to approve"
+    },
+    "811": {
+      "label": "demo path e2e tests",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality working"
     }
   },
   "upcoming": [
