@@ -318,7 +318,7 @@
     "788": {
       "label": "demo preset docs",
       "owner": "Product",
-      "note": "docs follow-up to #777; ready for review",
+      "note": "reviewed, clean; approve once checks pass",
       "needs": "Ray to approve"
     }
   },
