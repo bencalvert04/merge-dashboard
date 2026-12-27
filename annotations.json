@@ -144,7 +144,8 @@
     "826": {
       "label": "pulled event render fix",
       "owner": "Product",
-      "note": "Quality reviewing"
+      "note": "reviewed",
+      "needs": "Ray to approve"
     },
     "827": {
       "label": "fake carrier unique message IDs",
