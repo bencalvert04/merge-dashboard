@@ -26,7 +26,8 @@
           "name": "Checks running",
           "prs": [
             792,
-            795
+            795,
+            796
           ]
         },
         {
@@ -338,6 +339,11 @@
       "label": "tier-1 list without verification history",
       "owner": "Product",
       "note": "merged"
+    },
+    "796": {
+      "label": "log cause of API 503s",
+      "owner": "Product",
+      "note": "in review"
     }
   },
   "upcoming": [
