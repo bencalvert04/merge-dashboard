@@ -32,18 +32,15 @@
       "lanes": [
         {
           "name": "Checks green",
-          "prs": []
-        },
-        {
-          "name": "Checks running",
           "prs": [
-            796,
-            798
+            796
           ]
         },
         {
           "name": "Fix conflicts first",
-          "prs": []
+          "prs": [
+            798
+          ]
         }
       ]
     },
@@ -90,7 +87,7 @@
     "765": {
       "label": "platform key auth",
       "owner": "Quality",
-      "note": "approved; merging main in"
+      "note": "approved; CI running"
     },
     "792": {
       "label": "access-key token exchange",
@@ -110,17 +107,18 @@
     "796": {
       "label": "log cause of API 503s",
       "owner": "Product",
-      "note": "fixing review findings, lower priority"
+      "note": "ready for review; lower priority",
+      "needs": "Ray to approve"
     },
     "798": {
       "label": "numbers-first dashboard",
       "owner": "Product",
-      "note": "review fixes"
+      "note": "conflicts with main"
     },
     "799": {
       "label": "single-tester deploy guards",
       "owner": "Product",
-      "note": "fixing; #792 merged"
+      "note": "conflicts with main"
     },
     "793": {
       "label": "sign-in links",
@@ -160,8 +158,7 @@
     "831": {
       "label": "dashboard number orders",
       "owner": "Product",
-      "note": "reviewed; #803 merged",
-      "needs": "Ray to approve"
+      "note": "conflicts with main; #803 merged"
     }
   },
   "upcoming": [
