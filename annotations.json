@@ -15,8 +15,7 @@
         {
           "name": "Platform keys",
           "prs": [
-            765,
-            754
+            765
           ]
         },
         {
@@ -34,15 +33,13 @@
       "lanes": [
         {
           "name": "Checks green",
-          "prs": [
-            760,
-            777
-          ]
+          "prs": []
         },
         {
           "name": "Checks running",
           "prs": [
-            774
+            774,
+            760
           ]
         },
         {
@@ -90,7 +87,9 @@
             770,
             782,
             762,
-            776
+            776,
+            777,
+            754
           ]
         }
       ]
@@ -269,14 +268,12 @@
     "760": {
       "label": "assign number command",
       "owner": "Product",
-      "note": "green, awaiting review",
-      "needs": "Ray to approve"
+      "note": "Ray added a change; checks running, then Ray"
     },
     "754": {
       "label": "dashboard Digits keys",
       "owner": "Product",
-      "note": "merge after #765 is proven end to end",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "763": {
       "label": "degraded banner fix",
@@ -286,12 +283,12 @@
     "765": {
       "label": "platform key auth",
       "owner": "Product",
-      "note": "Ray changed key recheck timing; checks running",
+      "note": "conflicts with main; being updated",
       "needs": "Ben to make product decision"
     },
     "766": {
       "label": "dashboard API mount",
-      "note": "conflicts with main (docs only); being updated",
+      "note": "Ray added a change; checks running, then Ray",
       "owner": "Product"
     },
     "767": {
@@ -317,8 +314,7 @@
     "777": {
       "label": "demo policy preset",
       "owner": "Product",
-      "note": "conflicts fixed, green; in independent review",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "776": {
       "label": "single-tester deploy",
