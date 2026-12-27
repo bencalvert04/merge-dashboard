@@ -34,7 +34,8 @@
           "name": "Checks running",
           "prs": [
             774,
-            760
+            760,
+            788
           ]
         },
         {
@@ -314,6 +315,12 @@
       "label": "held-text events pull fix",
       "owner": "Product",
       "note": "merged"
+    },
+    "788": {
+      "label": "demo preset docs",
+      "owner": "Product",
+      "note": "docs follow-up to #777; ready for review",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
