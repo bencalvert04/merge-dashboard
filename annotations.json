@@ -52,7 +52,6 @@
         {
           "name": "Checks running",
           "prs": [
-            846,
             866,
             868
           ]
@@ -76,7 +75,8 @@
             835,
             837,
             836,
-            845
+            845,
+            846
           ]
         }
       ]
@@ -177,8 +177,7 @@
     "846": {
       "label": "carrier number ordering",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "866": {
       "label": "CLI reply and send-limit hints",
