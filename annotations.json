@@ -45,7 +45,6 @@
         {
           "name": "Checks running",
           "prs": [
-            845,
             846,
             866,
             868
@@ -69,7 +68,8 @@
             798,
             835,
             837,
-            836
+            836,
+            845
           ]
         }
       ]
@@ -165,12 +165,13 @@
     "845": {
       "label": "single-tester stack carrier update",
       "owner": "",
-      "note": "fixes and review in progress"
+      "note": "merged"
     },
     "846": {
       "label": "carrier number ordering",
-      "owner": "",
-      "note": "fixes and review in progress"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     },
     "866": {
       "label": "CLI reply and send-limit hints",
