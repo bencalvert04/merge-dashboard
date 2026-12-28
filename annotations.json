@@ -5,14 +5,7 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": [
-        {
-          "name": "Merges last",
-          "prs": [
-            836
-          ]
-        }
-      ]
+      "lanes": []
     },
     {
       "id": "w2",
@@ -45,7 +38,8 @@
             799,
             798,
             835,
-            837
+            837,
+            836
           ]
         }
       ]
@@ -98,8 +92,7 @@
     "836": {
       "label": "name and checkmark demo contacts",
       "owner": "Quality",
-      "note": "main merged in; earlier PRs merged",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "837": {
       "label": "moved approve button click fix",
