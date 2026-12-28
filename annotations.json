@@ -107,7 +107,8 @@
     "836": {
       "label": "name and checkmark demo contacts",
       "owner": "Quality",
-      "note": "merging main after #831"
+      "note": "main merged in; merges last",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
