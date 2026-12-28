@@ -12,6 +12,20 @@
             854,
             853
           ]
+        },
+        {
+          "name": "Contact restore",
+          "prs": [
+            841,
+            840
+          ]
+        },
+        {
+          "name": "Number activation",
+          "prs": [
+            843,
+            842
+          ]
         }
       ]
     },
@@ -29,7 +43,10 @@
           "name": "Checks running",
           "prs": [
             838,
-            839
+            839,
+            845,
+            846,
+            857
           ]
         },
         {
@@ -54,26 +71,9 @@
           ]
         }
       ]
-    },
-    {
-      "id": "parked",
-      "title": "On hold",
-      "lanes": [
-        {
-          "name": "Do not merge",
-          "prs": [
-            729
-          ]
-        }
-      ]
     }
   ],
   "prs": {
-    "729": {
-      "label": "handoff build",
-      "owner": "Quality",
-      "note": "do not merge: handoff build"
-    },
     "796": {
       "label": "log cause of API 503s",
       "owner": "Quality",
@@ -133,6 +133,41 @@
       "owner": "Quality",
       "note": "after #854 merges into it",
       "needs": "Ray to approve"
+    },
+    "840": {
+      "label": "contact restore plan",
+      "owner": "",
+      "note": "plan PR; #841 merges into it first"
+    },
+    "841": {
+      "label": "human approval to restore contacts",
+      "owner": "",
+      "note": "stacked on #840"
+    },
+    "842": {
+      "label": "number activation plan",
+      "owner": "",
+      "note": "plan PR; #843 merges into it first"
+    },
+    "843": {
+      "label": "keep unresolved activations for review",
+      "owner": "",
+      "note": "stacked on #842"
+    },
+    "845": {
+      "label": "single-tester stack carrier update",
+      "owner": "",
+      "note": "fixes and review in progress"
+    },
+    "846": {
+      "label": "carrier number ordering",
+      "owner": "",
+      "note": "fixes and review in progress"
+    },
+    "857": {
+      "label": "contact buttons on Contacts tab only",
+      "owner": "",
+      "note": "checks running"
     }
   },
   "upcoming": [
