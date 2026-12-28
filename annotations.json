@@ -180,8 +180,9 @@
     },
     "868": {
       "label": "skip expired refs in event pages",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
