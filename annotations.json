@@ -5,7 +5,15 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "History windows",
+          "prs": [
+            854,
+            853
+          ]
+        }
+      ]
     },
     {
       "id": "w2",
@@ -112,6 +120,18 @@
       "label": "Keys tab banner wrap fix",
       "owner": "Quality",
       "note": "reviewed",
+      "needs": "Ray to approve"
+    },
+    "854": {
+      "label": "history window enforcement",
+      "owner": "Quality",
+      "note": "merges into #853 first",
+      "needs": "Ray to approve"
+    },
+    "853": {
+      "label": "history visibility plan",
+      "owner": "Quality",
+      "note": "after #854 merges into it",
       "needs": "Ray to approve"
     }
   },
