@@ -19,7 +19,9 @@
         },
         {
           "name": "Checks running",
-          "prs": []
+          "prs": [
+            838
+          ]
         },
         {
           "name": "Fix conflicts first",
@@ -98,6 +100,12 @@
       "label": "moved approve button click fix",
       "owner": "Quality",
       "note": "merged"
+    },
+    "838": {
+      "label": "account cleanup retry fix",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
