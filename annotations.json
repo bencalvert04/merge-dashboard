@@ -7,12 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "Deploy guards",
-          "prs": [
-            799
-          ]
-        },
-        {
           "name": "Merges last",
           "prs": [
             836
@@ -38,9 +32,7 @@
         },
         {
           "name": "Fix conflicts first",
-          "prs": [
-            798
-          ]
+          "prs": []
         }
       ]
     },
@@ -51,7 +43,9 @@
         {
           "name": "",
           "prs": [
-            831
+            831,
+            799,
+            798
           ]
         }
       ]
@@ -84,14 +78,12 @@
     "798": {
       "label": "numbers-first dashboard",
       "owner": "Quality",
-      "note": "main merged in",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "799": {
       "label": "single-tester deploy guards",
       "owner": "Quality",
-      "note": "main merged in",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "831": {
       "label": "dashboard number orders",
