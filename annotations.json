@@ -33,6 +33,13 @@
             870,
             865
           ]
+        },
+        {
+          "name": "MCP discovery",
+          "prs": [
+            859,
+            872
+          ]
         }
       ]
     },
@@ -46,20 +53,17 @@
             796,
             838,
             839,
-            857
+            857,
+            866,
+            868,
+            867
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            866,
-            868,
             871
           ]
-        },
-        {
-          "name": "Fix conflicts first",
-          "prs": []
         }
       ]
     },
@@ -85,9 +89,9 @@
   ],
   "prs": {
     "796": {
-      "label": "log cause of API 503s",
+      "label": "log API 503 causes",
       "owner": "Quality",
-      "note": "reviewed",
+      "note": "green, ready for approval",
       "needs": "Ray to approve"
     },
     "798": {
@@ -106,69 +110,81 @@
       "note": "merged"
     },
     "835": {
-      "label": "approve held texts in demos",
+      "label": "approve held demo texts",
       "owner": "Quality",
       "note": "merged"
     },
     "836": {
-      "label": "name and checkmark demo contacts",
+      "label": "named, checkmarked demo contacts",
       "owner": "Quality",
       "note": "merged"
     },
     "837": {
-      "label": "moved approve button click fix",
+      "label": "approve button click fix",
       "owner": "Quality",
       "note": "merged"
     },
     "838": {
       "label": "account cleanup retry fix",
       "owner": "Quality",
-      "note": "reviewed",
+      "note": "green, ready for approval",
       "needs": "Ray to approve"
     },
     "839": {
-      "label": "Keys tab banner wrap fix",
+      "label": "Keys tab banner fix",
       "owner": "Quality",
-      "note": "reviewed",
+      "note": "green, ready for approval",
       "needs": "Ray to approve"
     },
     "854": {
       "label": "history window enforcement",
       "owner": "Quality",
-      "note": "new head, ready for review; merges into #853",
+      "note": "green; merges into #853 first",
       "needs": "Ray to approve"
     },
     "853": {
       "label": "history visibility plan",
       "owner": "Quality",
-      "note": "after #854 merges into it",
+      "note": "plan PR; after #854 merges into it",
       "needs": "Ray to approve"
     },
     "840": {
       "label": "contact restore plan",
       "owner": "",
-      "note": "plan PR; #841 merges into it first"
+      "note": "plan PR; after #841 merges into it",
+      "needs": "Ray to approve"
     },
     "841": {
-      "label": "human approval to restore contacts",
+      "label": "approve contact restores",
       "owner": "",
-      "note": "stacked on #840"
+      "note": "green; stacked on #840",
+      "needs": "Ray to approve"
     },
     "842": {
       "label": "number activation plan",
       "owner": "",
-      "note": "plan PR; #843 merges into it first"
+      "note": "plan PR; conflicts with main"
     },
     "843": {
-      "label": "keep unresolved activations for review",
+      "label": "keep unresolved activations",
       "owner": "",
-      "note": "stacked on #842"
+      "note": "green; stacked on #842; adds migration 00065",
+      "needs": "Ray to approve"
     },
     "857": {
-      "label": "contact buttons on Contacts tab only",
+      "label": "Contacts-tab-only contact buttons",
       "owner": "Quality",
-      "note": "reviewed and green",
+      "note": "green, ready for approval",
       "needs": "Ray to approve"
+    },
+    "859": {
+      "label": "MCP discovery plan",
+      "note": "plan PR; #872 stacked on it",
+      "needs": "Ray to approve"
+    },
+    "872": {
+      "label": "MCP grants and numbers",
+      "note": "CI running; stacked on #859"
     },
     "845": {
       "label": "single-tester stack carrier update",
@@ -181,32 +197,38 @@
       "note": "merged"
     },
     "866": {
-      "label": "CLI reply and send-limit hints",
+      "label": "CLI reply hints",
       "owner": "Quality",
-      "note": "reviewed, ready for approval",
+      "note": "green, ready for approval",
+      "needs": "Ray to approve"
+    },
+    "867": {
+      "label": "dashboard key presets plan",
+      "owner": "Quality",
+      "note": "plan PR; green, ready for approval",
       "needs": "Ray to approve"
     },
     "868": {
-      "label": "skip expired refs in event pages",
+      "label": "skip expired event refs",
       "owner": "Quality",
-      "note": "reviewed",
+      "note": "green, ready for approval",
       "needs": "Ray to approve"
     },
     "870": {
       "label": "SDK resume with saved key",
       "owner": "Product",
-      "note": "Quality reviewing; stacked on #865"
+      "note": "CI running; stacked on #865"
     },
     "865": {
       "label": "SDK send recovery plan",
       "owner": "",
-      "note": "plan PR; #870 merges into it first"
+      "note": "plan PR; after #870 merges into it",
+      "needs": "Ray to approve"
     },
     "871": {
-      "label": "policy holds vs queued texts docs",
+      "label": "policy hold docs",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "CI running"
     }
   },
   "upcoming": [
