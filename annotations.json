@@ -44,7 +44,9 @@
         {
           "name": "Checks running",
           "prs": [
-            857
+            857,
+            845,
+            846
           ]
         },
         {
@@ -156,6 +158,16 @@
       "label": "contact buttons on Contacts tab only",
       "owner": "",
       "note": "checks running"
+    },
+    "845": {
+      "label": "single-tester stack carrier update",
+      "owner": "",
+      "note": "fixes and review in progress"
+    },
+    "846": {
+      "label": "carrier number ordering",
+      "owner": "",
+      "note": "fixes and review in progress"
     }
   },
   "upcoming": [
