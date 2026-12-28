@@ -26,9 +26,7 @@
         },
         {
           "name": "Checks running",
-          "prs": [
-            835
-          ]
+          "prs": []
         },
         {
           "name": "Fix conflicts first",
@@ -45,7 +43,8 @@
           "prs": [
             831,
             799,
-            798
+            798,
+            835
           ]
         }
       ]
@@ -93,8 +92,7 @@
     "835": {
       "label": "approve held texts in demos",
       "owner": "Quality",
-      "note": "main merged in",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "836": {
       "label": "name and checkmark demo contacts",
