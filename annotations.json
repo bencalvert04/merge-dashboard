@@ -204,8 +204,9 @@
     },
     "871": {
       "label": "policy holds vs queued texts docs",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
