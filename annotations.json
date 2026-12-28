@@ -36,14 +36,14 @@
         {
           "name": "Checks green",
           "prs": [
-            796
+            796,
+            838,
+            839
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            838,
-            839,
             845,
             846,
             857
