@@ -216,8 +216,9 @@
     },
     "870": {
       "label": "SDK resume with saved key",
-      "owner": "Product",
-      "note": "CI running; stacked on #865"
+      "owner": "Quality",
+      "note": "reviewed; stacked on #865",
+      "needs": "Ray to approve"
     },
     "865": {
       "label": "SDK send recovery plan",
