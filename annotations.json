@@ -20,7 +20,8 @@
         {
           "name": "Checks running",
           "prs": [
-            838
+            838,
+            839
           ]
         },
         {
@@ -103,6 +104,12 @@
     },
     "838": {
       "label": "account cleanup retry fix",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
+    },
+    "839": {
+      "label": "Keys tab banner wrap fix",
       "owner": "Quality",
       "note": "reviewed",
       "needs": "Ray to approve"
