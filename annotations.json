@@ -26,6 +26,13 @@
             843,
             842
           ]
+        },
+        {
+          "name": "SDK send recovery",
+          "prs": [
+            870,
+            865
+          ]
         }
       ]
     },
@@ -184,6 +191,16 @@
       "owner": "Quality",
       "note": "reviewed",
       "needs": "Ray to approve"
+    },
+    "870": {
+      "label": "SDK resume with saved key",
+      "owner": "Product",
+      "note": "Quality reviewing; stacked on #865"
+    },
+    "865": {
+      "label": "SDK send recovery plan",
+      "owner": "",
+      "note": "plan PR; #870 merges into it first"
     }
   },
   "upcoming": [
