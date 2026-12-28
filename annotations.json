@@ -44,8 +44,6 @@
         {
           "name": "Checks running",
           "prs": [
-            845,
-            846,
             857
           ]
         },
@@ -153,16 +151,6 @@
       "label": "keep unresolved activations for review",
       "owner": "",
       "note": "stacked on #842"
-    },
-    "845": {
-      "label": "single-tester stack carrier update",
-      "owner": "",
-      "note": "fixes and review in progress"
-    },
-    "846": {
-      "label": "carrier number ordering",
-      "owner": "",
-      "note": "fixes and review in progress"
     },
     "857": {
       "label": "contact buttons on Contacts tab only",
