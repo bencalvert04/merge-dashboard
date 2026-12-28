@@ -26,7 +26,9 @@
         },
         {
           "name": "Checks running",
-          "prs": []
+          "prs": [
+            837
+          ]
         },
         {
           "name": "Fix conflicts first",
@@ -97,7 +99,13 @@
     "836": {
       "label": "name and checkmark demo contacts",
       "owner": "Quality",
-      "note": "main merged in; merges last",
+      "note": "main merged in; earlier PRs merged",
+      "needs": "Ray to approve"
+    },
+    "837": {
+      "label": "moved approve button click fix",
+      "owner": "Quality",
+      "note": "reviewed",
       "needs": "Ray to approve"
     }
   },
