@@ -53,7 +53,8 @@
           "name": "Checks running",
           "prs": [
             866,
-            868
+            868,
+            871
           ]
         },
         {
@@ -200,6 +201,11 @@
       "label": "SDK send recovery plan",
       "owner": "",
       "note": "plan PR; #870 merges into it first"
+    },
+    "871": {
+      "label": "policy holds vs queued texts docs",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
