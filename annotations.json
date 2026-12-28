@@ -13,12 +13,6 @@
           ]
         },
         {
-          "name": "Number orders",
-          "prs": [
-            831
-          ]
-        },
-        {
           "name": "Merges last",
           "prs": [
             836
@@ -57,17 +51,7 @@
         {
           "name": "",
           "prs": [
-            791,
-            811,
-            793,
-            827,
-            828,
-            795,
-            814,
-            826,
-            803,
-            792,
-            765
+            831
           ]
         }
       ]
@@ -91,26 +75,6 @@
       "owner": "Quality",
       "note": "do not merge: handoff build"
     },
-    "765": {
-      "label": "platform key auth",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "792": {
-      "label": "access-key token exchange",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "795": {
-      "label": "erased-number dashboard reads",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "791": {
-      "label": "tier-1 list without verification history",
-      "owner": "Product",
-      "note": "merged"
-    },
     "796": {
       "label": "log cause of API 503s",
       "owner": "Quality",
@@ -120,66 +84,27 @@
     "798": {
       "label": "numbers-first dashboard",
       "owner": "Quality",
-      "note": "review findings fixed",
-      "needs": "Ray to approve"
+      "note": "merging main after #831"
     },
     "799": {
       "label": "single-tester deploy guards",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
-    },
-    "793": {
-      "label": "sign-in links",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "803": {
-      "label": "self-serve number orders core",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "814": {
-      "label": "held-text deadline in history",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "811": {
-      "label": "demo path e2e tests",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "826": {
-      "label": "pulled event render fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "827": {
-      "label": "fake carrier unique message IDs",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "828": {
-      "label": "flaky erasure test fix",
-      "owner": "Quality",
-      "note": "merged"
+      "note": "merging main after #831"
     },
     "831": {
       "label": "dashboard number orders",
       "owner": "Product",
-      "note": "conflicts with main; #803 merged"
+      "note": "merged"
     },
     "835": {
       "label": "approve held texts in demos",
       "owner": "Quality",
-      "note": "review findings fixed",
-      "needs": "Ray to approve"
+      "note": "merging main after #831"
     },
     "836": {
       "label": "name and checkmark demo contacts",
       "owner": "Quality",
-      "note": "merges last, after #831, #798, #835",
-      "needs": "Ray to approve"
+      "note": "merging main after #831"
     }
   },
   "upcoming": [
