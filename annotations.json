@@ -47,7 +47,8 @@
           "prs": [
             845,
             846,
-            866
+            866,
+            868
           ]
         },
         {
@@ -176,6 +177,11 @@
       "owner": "Quality",
       "note": "reviewed, ready for approval",
       "needs": "Ray to approve"
+    },
+    "868": {
+      "label": "skip expired refs in event pages",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
