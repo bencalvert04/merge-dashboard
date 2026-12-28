@@ -26,9 +26,7 @@
         },
         {
           "name": "Checks running",
-          "prs": [
-            837
-          ]
+          "prs": []
         },
         {
           "name": "Fix conflicts first",
@@ -46,7 +44,8 @@
             831,
             799,
             798,
-            835
+            835,
+            837
           ]
         }
       ]
@@ -105,8 +104,7 @@
     "837": {
       "label": "moved approve button click fix",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     }
   },
   "upcoming": [
