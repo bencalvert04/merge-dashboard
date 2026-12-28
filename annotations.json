@@ -38,13 +38,13 @@
           "prs": [
             796,
             838,
-            839
+            839,
+            857
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            857,
             845,
             846
           ]
@@ -125,7 +125,7 @@
     "854": {
       "label": "history window enforcement",
       "owner": "Quality",
-      "note": "merges into #853 first",
+      "note": "new head, ready for review; merges into #853",
       "needs": "Ray to approve"
     },
     "853": {
@@ -156,8 +156,9 @@
     },
     "857": {
       "label": "contact buttons on Contacts tab only",
-      "owner": "",
-      "note": "checks running"
+      "owner": "Quality",
+      "note": "reviewed and green",
+      "needs": "Ray to approve"
     },
     "845": {
       "label": "single-tester stack carrier update",
