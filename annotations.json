@@ -64,7 +64,6 @@
         {
           "name": "Checks running",
           "prs": [
-            888,
             892,
             896
           ]
@@ -105,7 +104,8 @@
             854,
             889,
             893,
-            894
+            894,
+            888
           ]
         }
       ]
@@ -316,7 +316,7 @@
     "888": {
       "label": "say when texts are not sent to phones",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "merged"
     },
     "889": {
       "label": "sent/received times in Conversations",
