@@ -59,7 +59,6 @@
           "prs": [
             796,
             838,
-            839,
             866,
             868,
             867
@@ -68,8 +67,6 @@
         {
           "name": "Checks running",
           "prs": [
-            871,
-            874,
             880,
             881
           ]
@@ -95,7 +92,10 @@
             842,
             883,
             884,
-            876
+            876,
+            839,
+            871,
+            874
           ]
         }
       ]
@@ -147,8 +147,7 @@
     "839": {
       "label": "Keys tab banner fix",
       "owner": "Quality",
-      "note": "green, ready for approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "854": {
       "label": "history window enforcement",
@@ -244,13 +243,12 @@
     "871": {
       "label": "policy hold docs",
       "owner": "Quality",
-      "note": "CI running"
+      "note": "merged"
     },
     "874": {
       "label": "audit log sheet test wait",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "879": {
       "label": "single contact editor with trusted badge",
