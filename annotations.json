@@ -274,8 +274,9 @@
     },
     "879": {
       "label": "single contact editor with trusted badge",
-      "owner": "Product",
-      "note": "Quality reviewing; stacked on #857"
+      "owner": "Quality",
+      "note": "reviewed; merges after #857",
+      "needs": "Ray to approve"
     },
     "877": {
       "label": "webhook grant checks",
