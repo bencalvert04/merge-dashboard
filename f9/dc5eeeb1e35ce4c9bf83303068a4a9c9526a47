@@ -1,0 +1,19 @@
+annotations.json
+  s_573d8364b1d54f::t_7e9d92d87f69d1 39-40,184-185,334-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f9dc5eeeb1e35ce4c9bf83303068a4a9c9526a47",
+  "prompts": {},
+  "sessions": {
+    "s_573d8364b1d54f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c013-030f-7462-8bce-2717a45de266",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
