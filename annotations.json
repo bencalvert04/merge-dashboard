@@ -65,7 +65,6 @@
           "name": "Checks running",
           "prs": [
             888,
-            889,
             892,
             893,
             894,
@@ -105,7 +104,8 @@
             796,
             838,
             853,
-            854
+            854,
+            889
           ]
         }
       ]
@@ -321,7 +321,7 @@
     "889": {
       "label": "sent/received times in Conversations",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "merged"
     },
     "892": {
       "label": "erasure retry fix",
