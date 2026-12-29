@@ -80,7 +80,8 @@
           "name": "Checks running",
           "prs": [
             871,
-            874
+            874,
+            880
           ]
         }
       ]
@@ -272,6 +273,11 @@
       "label": "webhook permissions plan",
       "owner": "",
       "note": "plan PR; #877 merges into it first"
+    },
+    "880": {
+      "label": "phone numbers accepted as number IDs",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
