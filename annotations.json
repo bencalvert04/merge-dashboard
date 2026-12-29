@@ -5,15 +5,7 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": [
-        {
-          "name": "Connect your agent",
-          "prs": [
-            895,
-            905
-          ]
-        }
-      ]
+      "lanes": []
     },
     {
       "id": "w2",
@@ -28,8 +20,10 @@
           "prs": [
             898,
             900,
-            903,
-            907
+            907,
+            905,
+            908,
+            909
           ]
         }
       ]
@@ -86,7 +80,9 @@
             899,
             879,
             867,
-            904
+            904,
+            895,
+            903
           ]
         }
       ]
@@ -310,8 +306,7 @@
     "895": {
       "label": "key presets: supported ops only",
       "owner": "Quality",
-      "note": "reviewed; targets main",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "896": {
       "label": "history check before withdrawing",
@@ -338,14 +333,12 @@
     "905": {
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
-      "note": "panel wording; lands after #895",
-      "needs": "Ben to approve panel wording"
+      "note": "Quality working; #895 merged"
     },
     "903": {
       "label": "plan doc line references refresh",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "904": {
       "label": "restore guidance names both scopes",
@@ -355,7 +348,17 @@
     "907": {
       "label": "one-command single-tester setup",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "Quality working"
+    },
+    "908": {
+      "label": "e2e wait before hold retry",
+      "owner": "Product",
+      "note": "Quality reviewing"
+    },
+    "909": {
+      "label": "CLI redelivery docs",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
