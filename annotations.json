@@ -67,8 +67,10 @@
         {
           "name": "Checks running",
           "prs": [
-            880,
-            881
+            881,
+            885,
+            886,
+            887
           ]
         }
       ]
@@ -95,7 +97,8 @@
             876,
             839,
             871,
-            874
+            874,
+            880
           ]
         }
       ]
@@ -105,7 +108,7 @@
     "796": {
       "label": "log API 503 causes",
       "owner": "Quality",
-      "note": "green, ready for approval",
+      "note": "new head; full retest finishing",
       "needs": "Ray to approve"
     },
     "798": {
@@ -186,7 +189,7 @@
     "857": {
       "label": "Contacts-tab-only contact buttons",
       "owner": "Quality",
-      "note": "green, ready for approval",
+      "note": "conflict fixed, tests pass",
       "needs": "Ray to approve"
     },
     "859": {
@@ -270,7 +273,7 @@
     "880": {
       "label": "phone numbers accepted as number IDs",
       "owner": "Quality",
-      "note": "Quality working"
+      "note": "merged"
     },
     "881": {
       "label": "account check before manual assignment",
@@ -291,6 +294,21 @@
       "label": "log failed number order requests",
       "owner": "Quality",
       "note": "merged"
+    },
+    "885": {
+      "label": "demo page in-progress label",
+      "owner": "Quality",
+      "note": "approved; merging when checks finish"
+    },
+    "886": {
+      "label": "Dangerous label checkbox fix",
+      "owner": "Product",
+      "note": "Quality reviewing"
+    },
+    "887": {
+      "label": "single tester Projects pages",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
