@@ -275,8 +275,8 @@
     "879": {
       "label": "single contact editor with trusted badge",
       "owner": "Quality",
-      "note": "reviewed; merges after #857",
-      "needs": "Ray to approve"
+      "note": "merges after #857",
+      "needs": "Ben to decide on a wording line"
     },
     "877": {
       "label": "webhook grant checks",
