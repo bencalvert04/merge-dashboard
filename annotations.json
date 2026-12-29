@@ -19,9 +19,9 @@
           "name": "Checks running",
           "prs": [
             898,
-            900,
-            907,
-            905
+            905,
+            910,
+            911
           ]
         }
       ]
@@ -33,308 +33,38 @@
         {
           "name": "",
           "prs": [
-            831,
-            799,
-            798,
-            835,
-            837,
-            836,
-            845,
-            846,
-            843,
-            842,
-            883,
-            884,
-            876,
-            839,
-            871,
-            874,
-            880,
-            881,
-            887,
-            885,
-            886,
-            796,
-            838,
-            853,
-            854,
-            889,
-            893,
-            894,
-            888,
-            892,
-            841,
-            896,
-            868,
-            840,
-            877,
-            875,
-            857,
-            859,
-            866,
-            870,
-            865,
-            872,
-            899,
-            879,
-            867,
             904,
             895,
             903,
             908,
-            909
+            909,
+            907,
+            900
           ]
         }
       ]
     }
   ],
   "prs": {
-    "796": {
-      "label": "log API 503 causes",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "798": {
-      "label": "numbers-first dashboard",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "799": {
-      "label": "single-tester deploy guards",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "831": {
-      "label": "dashboard number orders",
-      "owner": "Product",
-      "note": "merged"
-    },
-    "835": {
-      "label": "approve held demo texts",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "836": {
-      "label": "named, checkmarked demo contacts",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "837": {
-      "label": "approve button click fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "838": {
-      "label": "account cleanup retry fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "839": {
-      "label": "Keys tab banner fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "854": {
-      "label": "history window enforcement",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "853": {
-      "label": "history visibility plan",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "840": {
-      "label": "contact restore plan",
-      "owner": "",
-      "note": "merged"
-    },
-    "841": {
-      "label": "approve contact restores",
-      "owner": "",
-      "note": "merged"
-    },
-    "842": {
-      "label": "number activation plan",
-      "owner": "",
-      "note": "merged"
-    },
-    "843": {
-      "label": "keep unresolved activations",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "857": {
-      "label": "Contacts-tab-only contact buttons",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "859": {
-      "label": "MCP discovery plan",
-      "note": "merged"
-    },
-    "872": {
-      "label": "MCP grant and number discovery",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "845": {
-      "label": "single-tester stack carrier update",
-      "owner": "",
-      "note": "merged"
-    },
-    "846": {
-      "label": "carrier number ordering",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "866": {
-      "label": "CLI reply hints",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "867": {
-      "label": "dashboard key presets plan",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "868": {
-      "label": "skip expired event refs",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "870": {
-      "label": "SDK resume with saved key",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "865": {
-      "label": "SDK send recovery plan",
-      "owner": "",
-      "note": "merged"
-    },
-    "871": {
-      "label": "policy hold docs",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "874": {
-      "label": "audit log sheet test wait",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "879": {
-      "label": "single contact editor with trusted badge",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "877": {
-      "label": "webhook grant checks",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "875": {
-      "label": "webhook permissions plan",
-      "owner": "",
-      "note": "merged"
-    },
-    "880": {
-      "label": "phone numbers accepted as number IDs",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "881": {
-      "label": "account check before manual assignment",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "876": {
-      "label": "manual assignment plan",
-      "owner": "",
-      "note": "merged"
-    },
-    "883": {
-      "label": "address field on number orders",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "884": {
-      "label": "log failed number order requests",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "885": {
-      "label": "demo page in-progress label",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "886": {
-      "label": "Dangerous label checkbox fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "887": {
-      "label": "single tester Projects pages",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "888": {
-      "label": "say when texts are not sent to phones",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "889": {
-      "label": "sent/received times in Conversations",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "892": {
-      "label": "erasure retry fix",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "893": {
-      "label": "keep key's number limit on edit",
-      "owner": "Quality",
-      "note": "merged"
-    },
-    "894": {
-      "label": "one main region per page",
-      "owner": "Quality",
-      "note": "merged"
-    },
     "895": {
       "label": "key presets: supported ops only",
       "owner": "Quality",
       "note": "merged"
     },
-    "896": {
-      "label": "history check before withdrawing",
-      "owner": "Product",
-      "note": "merged"
-    },
     "898": {
       "label": "live new texts on number page",
       "owner": "Quality",
-      "note": "fixes tested, ready to push",
-      "needs": "Ben to approve live refresh"
-    },
-    "899": {
-      "label": "single tester org rename and service accounts",
-      "owner": "Quality",
-      "note": "merged"
+      "note": "Quality working"
     },
     "900": {
       "label": "show API address with new key",
       "owner": "Quality",
-      "note": "API address field",
-      "needs": "Ben to approve API address field"
+      "note": "merged"
     },
     "905": {
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
-      "note": "panel wording",
-      "needs": "Ben to approve panel wording"
+      "note": "Quality working"
     },
     "903": {
       "label": "plan doc line references refresh",
@@ -349,8 +79,7 @@
     "907": {
       "label": "one-command single-tester setup",
       "owner": "Quality",
-      "note": "number limit and incoming-text setup",
-      "needs": "Ben to decide test-copy setup"
+      "note": "merged"
     },
     "908": {
       "label": "e2e wait before hold retry",
@@ -361,6 +90,16 @@
       "label": "CLI redelivery docs",
       "owner": "Quality",
       "note": "merged"
+    },
+    "910": {
+      "label": "CLI exit code for missing phone item",
+      "owner": "Product",
+      "note": "Quality reviewing"
+    },
+    "911": {
+      "label": "agent-reachable API URL on previews",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
