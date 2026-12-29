@@ -27,7 +27,6 @@
           "name": "Checks running",
           "prs": [
             898,
-            879,
             900
           ]
         }
@@ -82,7 +81,8 @@
             870,
             865,
             872,
-            899
+            899,
+            879
           ]
         }
       ]
@@ -227,7 +227,7 @@
     "879": {
       "label": "single contact editor with trusted badge",
       "owner": "Quality",
-      "note": "Quality working; now targets main"
+      "note": "merged"
     },
     "877": {
       "label": "webhook grant checks",
