@@ -36,9 +36,13 @@
         },
         {
           "name": "MCP discovery",
+          "prs": []
+        },
+        {
+          "name": "MCP discovery",
           "prs": [
-            859,
-            872
+            872,
+            859
           ]
         }
       ]
@@ -184,8 +188,10 @@
       "needs": "Ray to approve"
     },
     "872": {
-      "label": "MCP grants and numbers",
-      "note": "CI running; stacked on #859"
+      "label": "MCP grant and number discovery",
+      "owner": "Quality",
+      "note": "reviewed; stacked on #859",
+      "needs": "Ray to approve"
     },
     "845": {
       "label": "single-tester stack carrier update",
