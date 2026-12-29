@@ -64,7 +64,8 @@
         {
           "name": "Checks running",
           "prs": [
-            896
+            896,
+            898
           ]
         }
       ]
@@ -347,6 +348,11 @@
       "label": "history check before withdrawing",
       "owner": "Product",
       "note": "Quality reviewing"
+    },
+    "898": {
+      "label": "live new texts on number page",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
     }
   },
   "upcoming": [
