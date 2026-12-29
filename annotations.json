@@ -9,7 +9,6 @@
         {
           "name": "Contact restore",
           "prs": [
-            841,
             840
           ]
         },
@@ -57,14 +56,12 @@
         {
           "name": "Checks green",
           "prs": [
-            866,
-            868
+            866
           ]
         },
         {
           "name": "Checks running",
           "prs": [
-            896,
             898
           ]
         }
@@ -106,7 +103,10 @@
             893,
             894,
             888,
-            892
+            892,
+            841,
+            896,
+            868
           ]
         }
       ]
@@ -177,8 +177,7 @@
     "841": {
       "label": "approve contact restores",
       "owner": "",
-      "note": "green; stacked on #840",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "842": {
       "label": "number activation plan",
@@ -232,8 +231,7 @@
     "868": {
       "label": "skip expired event refs",
       "owner": "Quality",
-      "note": "green, ready for approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "870": {
       "label": "SDK resume with saved key",
@@ -347,7 +345,7 @@
     "896": {
       "label": "history check before withdrawing",
       "owner": "Product",
-      "note": "Quality reviewing"
+      "note": "merged"
     },
     "898": {
       "label": "live new texts on number page",
