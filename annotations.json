@@ -28,13 +28,6 @@
           ]
         },
         {
-          "name": "Webhook permissions",
-          "prs": [
-            877,
-            875
-          ]
-        },
-        {
           "name": "Key presets",
           "prs": [
             895,
@@ -101,7 +94,9 @@
             841,
             896,
             868,
-            840
+            840,
+            877,
+            875
           ]
         }
       ]
@@ -258,13 +253,12 @@
     "877": {
       "label": "webhook grant checks",
       "owner": "Quality",
-      "note": "reviewed; stacked on #875",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "875": {
       "label": "webhook permissions plan",
       "owner": "",
-      "note": "plan PR; #877 merges into it first"
+      "note": "merged"
     },
     "880": {
       "label": "phone numbers accepted as number IDs",
