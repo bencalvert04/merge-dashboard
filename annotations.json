@@ -44,6 +44,13 @@
             872,
             859
           ]
+        },
+        {
+          "name": "Contact editor",
+          "prs": [
+            857,
+            879
+          ]
         }
       ]
     },
@@ -57,7 +64,6 @@
             796,
             838,
             839,
-            857,
             866,
             868,
             867
@@ -243,6 +249,11 @@
       "owner": "Quality",
       "note": "reviewed",
       "needs": "Ray to approve"
+    },
+    "879": {
+      "label": "single contact editor with trusted badge",
+      "owner": "Product",
+      "note": "Quality reviewing; stacked on #857"
     }
   },
   "upcoming": [
