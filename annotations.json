@@ -7,6 +7,12 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
+          "name": "Urgent, first",
+          "prs": [
+            883
+          ]
+        },
+        {
           "name": "History windows",
           "prs": [
             854,
@@ -295,6 +301,12 @@
       "label": "manual assignment plan",
       "owner": "",
       "note": "#881 merges into it first"
+    },
+    "883": {
+      "label": "address field on number orders",
+      "owner": "Quality",
+      "note": "urgent; first in the merge plan",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
