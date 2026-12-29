@@ -66,9 +66,7 @@
         },
         {
           "name": "Checks running",
-          "prs": [
-            886
-          ]
+          "prs": []
         }
       ]
     },
@@ -98,7 +96,8 @@
             880,
             881,
             887,
-            885
+            885,
+            886
           ]
         }
       ]
@@ -303,7 +302,7 @@
     "886": {
       "label": "Dangerous label checkbox fix",
       "owner": "Quality",
-      "note": "approved; merging when checks finish"
+      "note": "merged"
     },
     "887": {
       "label": "single tester Projects pages",
