@@ -9,7 +9,6 @@
         {
           "name": "Urgent, first",
           "prs": [
-            883,
             884
           ]
         },
@@ -105,7 +104,8 @@
             845,
             846,
             843,
-            842
+            842,
+            883
           ]
         }
       ]
@@ -298,13 +298,12 @@
     "883": {
       "label": "address field on number orders",
       "owner": "Quality",
-      "note": "urgent; first in the merge plan",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "884": {
       "label": "log failed number order requests",
       "owner": "Product",
-      "note": "Quality reviewing; merges after #883"
+      "note": "Quality reviewing; #883 merged"
     }
   },
   "upcoming": [
