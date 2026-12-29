@@ -333,7 +333,8 @@
     "905": {
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
-      "note": "Quality working; #895 merged"
+      "note": "panel wording",
+      "needs": "Ben to approve panel wording"
     },
     "903": {
       "label": "plan doc line references refresh",
@@ -348,12 +349,14 @@
     "907": {
       "label": "one-command single-tester setup",
       "owner": "Quality",
-      "note": "Quality working"
+      "note": "number limit and incoming-text setup",
+      "needs": "Ben to decide test-copy setup"
     },
     "908": {
       "label": "e2e wait before hold retry",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     },
     "909": {
       "label": "CLI redelivery docs",
