@@ -286,8 +286,9 @@
     },
     "881": {
       "label": "account check before manual assignment",
-      "owner": "Product",
-      "note": "Quality reviewing; stacked on #876"
+      "owner": "Quality",
+      "note": "reviewed; stacked on #876",
+      "needs": "Ray to approve"
     },
     "876": {
       "label": "manual assignment plan",
