@@ -36,7 +36,8 @@
             898,
             879,
             872,
-            899
+            899,
+            900
           ]
         }
       ]
@@ -180,7 +181,8 @@
     "872": {
       "label": "MCP grant and number discovery",
       "owner": "Quality",
-      "note": "Quality reviewing; now targets main"
+      "note": "agent wording when a key is refused",
+      "needs": "Ben to approve agent wording"
     },
     "845": {
       "label": "single-tester stack carrier update",
@@ -327,6 +329,11 @@
     },
     "899": {
       "label": "single tester org rename and service accounts",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "900": {
+      "label": "show API address with new key",
       "owner": "Quality",
       "note": "Ray’s PR; Quality reviewing"
     }
