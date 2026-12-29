@@ -58,7 +58,9 @@
         {
           "name": "Checks running",
           "prs": [
-            854
+            854,
+            888,
+            889
           ]
         }
       ]
@@ -300,6 +302,16 @@
       "label": "single tester Projects pages",
       "owner": "Quality",
       "note": "merged"
+    },
+    "888": {
+      "label": "say when texts are not sent to phones",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "889": {
+      "label": "sent/received times in Conversations",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
     }
   },
   "upcoming": [
