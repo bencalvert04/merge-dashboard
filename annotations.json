@@ -28,22 +28,11 @@
           ]
         },
         {
-          "name": "Number activation",
-          "prs": [
-            843,
-            842
-          ]
-        },
-        {
           "name": "SDK send recovery",
           "prs": [
             870,
             865
           ]
-        },
-        {
-          "name": "MCP discovery",
-          "prs": []
         },
         {
           "name": "MCP discovery",
@@ -114,7 +103,9 @@
             837,
             836,
             845,
-            846
+            846,
+            843,
+            842
           ]
         }
       ]
@@ -196,13 +187,12 @@
     "842": {
       "label": "number activation plan",
       "owner": "",
-      "note": "plan PR; conflicts with main"
+      "note": "merged"
     },
     "843": {
       "label": "keep unresolved activations",
       "owner": "Quality",
-      "note": "reviewed; stacked on #842",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "857": {
       "label": "Contacts-tab-only contact buttons",
