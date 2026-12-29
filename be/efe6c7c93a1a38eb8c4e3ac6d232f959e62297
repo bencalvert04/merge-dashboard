@@ -1,0 +1,19 @@
+annotations.json
+  s_9c8b34b8f488d0::t_a7d37410423e80 84-85,179,326,331-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "beefe6c7c93a1a38eb8c4e3ac6d232f959e62297",
+  "prompts": {},
+  "sessions": {
+    "s_9c8b34b8f488d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d87fd52-2764-4340-b2f2-7a69c662f593",
+        "model": "unknown"
+      },
+      "human_author": "bencalvert04-design <bencalvert04@gmail.com>"
+    }
+  }
+}
