@@ -64,7 +64,6 @@
         {
           "name": "Checks running",
           "prs": [
-            892,
             896
           ]
         }
@@ -105,7 +104,8 @@
             889,
             893,
             894,
-            888
+            888,
+            892
           ]
         }
       ]
@@ -326,7 +326,7 @@
     "892": {
       "label": "erasure retry fix",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "merged"
     },
     "893": {
       "label": "keep key's number limit on edit",
