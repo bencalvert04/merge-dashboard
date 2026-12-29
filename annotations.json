@@ -14,13 +14,6 @@
           ]
         },
         {
-          "name": "MCP discovery",
-          "prs": [
-            872,
-            859
-          ]
-        },
-        {
           "name": "Key presets",
           "prs": [
             895,
@@ -35,15 +28,15 @@
       "lanes": [
         {
           "name": "Checks green",
-          "prs": [
-            866
-          ]
+          "prs": []
         },
         {
           "name": "Checks running",
           "prs": [
             898,
-            879
+            879,
+            872,
+            899
           ]
         }
       ]
@@ -91,7 +84,9 @@
             840,
             877,
             875,
-            857
+            857,
+            859,
+            866
           ]
         }
       ]
@@ -180,14 +175,12 @@
     },
     "859": {
       "label": "MCP discovery plan",
-      "note": "plan PR; #872 stacked on it",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "872": {
       "label": "MCP grant and number discovery",
       "owner": "Quality",
-      "note": "reviewed; stacked on #859",
-      "needs": "Ray to approve"
+      "note": "Quality reviewing; now targets main"
     },
     "845": {
       "label": "single-tester stack carrier update",
@@ -202,8 +195,7 @@
     "866": {
       "label": "CLI reply hints",
       "owner": "Quality",
-      "note": "guide wording",
-      "needs": "Ben to approve guide wording"
+      "note": "merged"
     },
     "867": {
       "label": "dashboard key presets plan",
@@ -330,6 +322,11 @@
     },
     "898": {
       "label": "live new texts on number page",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "899": {
+      "label": "single tester org rename and service accounts",
       "owner": "Quality",
       "note": "Ray’s PR; Quality reviewing"
     }
