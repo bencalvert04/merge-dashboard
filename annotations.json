@@ -360,8 +360,9 @@
     },
     "909": {
       "label": "CLI redelivery docs",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
