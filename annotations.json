@@ -67,7 +67,6 @@
         {
           "name": "Checks running",
           "prs": [
-            881,
             885,
             886,
             887
@@ -98,7 +97,8 @@
             839,
             871,
             874,
-            880
+            880,
+            881
           ]
         }
       ]
@@ -108,7 +108,7 @@
     "796": {
       "label": "log API 503 causes",
       "owner": "Quality",
-      "note": "new head; full retest finishing",
+      "note": "full retest passed",
       "needs": "Ray to approve"
     },
     "798": {
@@ -278,7 +278,7 @@
     "881": {
       "label": "account check before manual assignment",
       "owner": "Quality",
-      "note": "Quality reviewing; now targets main"
+      "note": "merged"
     },
     "876": {
       "label": "manual assignment plan",
