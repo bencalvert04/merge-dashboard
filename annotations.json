@@ -5,15 +5,7 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": [
-        {
-          "name": "Key presets",
-          "prs": [
-            895,
-            867
-          ]
-        }
-      ]
+      "lanes": []
     },
     {
       "id": "w2",
@@ -28,7 +20,9 @@
           "prs": [
             898,
             900,
-            905
+            905,
+            895,
+            903
           ]
         }
       ]
@@ -83,7 +77,8 @@
             865,
             872,
             899,
-            879
+            879,
+            867
           ]
         }
       ]
@@ -197,8 +192,7 @@
     "867": {
       "label": "dashboard key presets plan",
       "owner": "Quality",
-      "note": "plan PR; green, ready for approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "868": {
       "label": "skip expired event refs",
@@ -307,8 +301,8 @@
     },
     "895": {
       "label": "key presets: supported ops only",
-      "owner": "Product",
-      "note": "Quality reviewing; stacked on #867"
+      "owner": "Quality",
+      "note": "Quality reviewing; now targets main"
     },
     "896": {
       "label": "history check before withdrawing",
@@ -336,6 +330,12 @@
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
       "note": "Ray’s PR; Quality reviewing"
+    },
+    "903": {
+      "label": "plan doc line references refresh",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
