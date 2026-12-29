@@ -185,8 +185,8 @@
     },
     "843": {
       "label": "keep unresolved activations",
-      "owner": "",
-      "note": "green; stacked on #842; adds migration 00065",
+      "owner": "Quality",
+      "note": "reviewed; stacked on #842",
       "needs": "Ray to approve"
     },
     "857": {
