@@ -5,7 +5,15 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "Decision receipts",
+          "prs": [
+            914,
+            915
+          ]
+        }
+      ]
     },
     {
       "id": "w2",
@@ -13,16 +21,19 @@
       "lanes": [
         {
           "name": "Checks green",
-          "prs": []
+          "prs": [
+            910,
+            911,
+            917
+          ]
         },
         {
           "name": "Checks running",
           "prs": [
             898,
             905,
-            910,
-            911,
-            913
+            913,
+            918
           ]
         }
       ]
@@ -55,7 +66,7 @@
     "898": {
       "label": "live new texts on number page",
       "owner": "Quality",
-      "note": "Quality working"
+      "note": "merged"
     },
     "900": {
       "label": "show API address with new key",
@@ -65,7 +76,7 @@
     "905": {
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
-      "note": "Quality working"
+      "note": "merged"
     },
     "903": {
       "label": "plan doc line references refresh",
@@ -95,18 +106,37 @@
     "910": {
       "label": "CLI exit code for missing phone item",
       "owner": "Product",
-      "note": "Quality reviewing"
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
     },
     "911": {
       "label": "agent-reachable API URL on previews",
       "owner": "Product",
-      "note": "Quality reviewing"
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
     },
     "913": {
       "label": "remove Trusted contact helper line",
       "owner": "Quality",
-      "note": "reviewed",
+      "note": "merged"
+    },
+    "914": {
+      "label": "decision receipt reader",
+      "note": "draft"
+    },
+    "915": {
+      "label": "expired decision receipts",
+      "note": "draft, after #914"
+    },
+    "917": {
+      "label": "disabled permission styling",
+      "owner": "Product",
+      "note": "green, awaiting approval",
       "needs": "Ray to approve"
+    },
+    "918": {
+      "label": "Minute numbers office address",
+      "note": "CI running"
     }
   },
   "upcoming": [
