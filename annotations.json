@@ -62,7 +62,8 @@
         {
           "name": "Checks running",
           "prs": [
-            871
+            871,
+            874
           ]
         }
       ]
@@ -230,6 +231,12 @@
       "label": "policy hold docs",
       "owner": "Quality",
       "note": "CI running"
+    },
+    "874": {
+      "label": "audit log sheet test wait",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
