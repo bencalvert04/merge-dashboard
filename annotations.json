@@ -22,7 +22,8 @@
             900,
             905,
             895,
-            903
+            903,
+            904
           ]
         }
       ]
@@ -333,6 +334,12 @@
     },
     "903": {
       "label": "plan doc line references refresh",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
+    },
+    "904": {
+      "label": "restore guidance names both scopes",
       "owner": "Quality",
       "note": "reviewed",
       "needs": "Ray to approve"
