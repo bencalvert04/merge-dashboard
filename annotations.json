@@ -60,7 +60,10 @@
           "prs": [
             854,
             888,
-            889
+            889,
+            892,
+            893,
+            894
           ]
         }
       ]
@@ -150,7 +153,8 @@
     "854": {
       "label": "history window enforcement",
       "owner": "Quality",
-      "note": "moved onto main; Quality retesting"
+      "note": "retested on main",
+      "needs": "Ray to approve"
     },
     "853": {
       "label": "history visibility plan",
@@ -310,6 +314,21 @@
     },
     "889": {
       "label": "sent/received times in Conversations",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "892": {
+      "label": "erasure retry fix",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "893": {
+      "label": "keep key's number limit on edit",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
+    },
+    "894": {
+      "label": "one main region per page",
       "owner": "Quality",
       "note": "Ray’s PR; Quality reviewing"
     }
