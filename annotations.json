@@ -5,7 +5,15 @@
     {
       "id": "w1",
       "title": "1 · Merge in this order (each PR waits on the one before it)",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "Connect your agent",
+          "prs": [
+            895,
+            905
+          ]
+        }
+      ]
     },
     {
       "id": "w2",
@@ -20,10 +28,9 @@
           "prs": [
             898,
             900,
-            905,
-            895,
             903,
-            904
+            904,
+            907
           ]
         }
       ]
@@ -331,7 +338,8 @@
     "905": {
       "label": "connect-an-agent help on keyless number",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "panel wording; lands after #895",
+      "needs": "Ben to approve panel wording"
     },
     "903": {
       "label": "plan doc line references refresh",
@@ -344,6 +352,11 @@
       "owner": "Quality",
       "note": "reviewed",
       "needs": "Ray to approve"
+    },
+    "907": {
+      "label": "one-command single-tester setup",
+      "owner": "Quality",
+      "note": "Ray’s PR; Quality reviewing"
     }
   },
   "upcoming": [
