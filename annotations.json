@@ -302,13 +302,13 @@
     },
     "886": {
       "label": "Dangerous label checkbox fix",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "approved; merging when checks finish"
     },
     "887": {
       "label": "single tester Projects pages",
-      "owner": "Product",
-      "note": "Quality reviewing"
+      "owner": "Quality",
+      "note": "approved; merging when checks finish"
     }
   },
   "upcoming": [
