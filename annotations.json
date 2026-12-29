@@ -21,9 +21,7 @@
             898,
             900,
             907,
-            905,
-            908,
-            909
+            905
           ]
         }
       ]
@@ -82,7 +80,9 @@
             867,
             904,
             895,
-            903
+            903,
+            908,
+            909
           ]
         }
       ]
@@ -355,14 +355,12 @@
     "908": {
       "label": "e2e wait before hold retry",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "909": {
       "label": "CLI redelivery docs",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     }
   },
   "upcoming": [
