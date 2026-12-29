@@ -7,13 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "History windows",
-          "prs": [
-            854,
-            853
-          ]
-        },
-        {
           "name": "Contact restore",
           "prs": [
             841,
@@ -57,7 +50,6 @@
         {
           "name": "Checks green",
           "prs": [
-            838,
             866,
             868,
             867
@@ -65,7 +57,9 @@
         },
         {
           "name": "Checks running",
-          "prs": []
+          "prs": [
+            854
+          ]
         }
       ]
     },
@@ -97,7 +91,9 @@
             887,
             885,
             886,
-            796
+            796,
+            838,
+            853
           ]
         }
       ]
@@ -142,8 +138,7 @@
     "838": {
       "label": "account cleanup retry fix",
       "owner": "Quality",
-      "note": "green, ready for approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "839": {
       "label": "Keys tab banner fix",
@@ -153,14 +148,12 @@
     "854": {
       "label": "history window enforcement",
       "owner": "Quality",
-      "note": "green; merges into #853 first",
-      "needs": "Ray to approve"
+      "note": "moved onto main; Quality retesting"
     },
     "853": {
       "label": "history visibility plan",
       "owner": "Quality",
-      "note": "plan PR; after #854 merges into it",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "840": {
       "label": "contact restore plan",
