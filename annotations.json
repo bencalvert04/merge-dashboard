@@ -21,7 +21,8 @@
             898,
             905,
             910,
-            911
+            911,
+            913
           ]
         }
       ]
@@ -100,6 +101,12 @@
       "label": "agent-reachable API URL on previews",
       "owner": "Product",
       "note": "Quality reviewing"
+    },
+    "913": {
+      "label": "remove Trusted contact helper line",
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
