@@ -302,8 +302,9 @@
     },
     "884": {
       "label": "log failed number order requests",
-      "owner": "Product",
-      "note": "Quality reviewing; #883 merged"
+      "owner": "Quality",
+      "note": "reviewed",
+      "needs": "Ray to approve"
     }
   },
   "upcoming": [
