@@ -7,12 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "Urgent, first",
-          "prs": [
-            884
-          ]
-        },
-        {
           "name": "History windows",
           "prs": [
             854,
@@ -105,7 +99,8 @@
             846,
             843,
             842,
-            883
+            883,
+            884
           ]
         }
       ]
@@ -303,8 +298,7 @@
     "884": {
       "label": "log failed number order requests",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     }
   },
   "upcoming": [
