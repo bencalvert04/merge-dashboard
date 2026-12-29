@@ -51,6 +51,13 @@
             857,
             879
           ]
+        },
+        {
+          "name": "Webhook permissions",
+          "prs": [
+            877,
+            875
+          ]
         }
       ]
     },
@@ -254,6 +261,17 @@
       "label": "single contact editor with trusted badge",
       "owner": "Product",
       "note": "Quality reviewing; stacked on #857"
+    },
+    "877": {
+      "label": "webhook grant checks",
+      "owner": "Quality",
+      "note": "reviewed; stacked on #875",
+      "needs": "Ray to approve"
+    },
+    "875": {
+      "label": "webhook permissions plan",
+      "owner": "",
+      "note": "plan PR; #877 merges into it first"
     }
   },
   "upcoming": [
