@@ -57,7 +57,6 @@
         {
           "name": "Checks green",
           "prs": [
-            796,
             838,
             866,
             868,
@@ -97,7 +96,8 @@
             881,
             887,
             885,
-            886
+            886,
+            796
           ]
         }
       ]
@@ -107,8 +107,7 @@
     "796": {
       "label": "log API 503 causes",
       "owner": "Quality",
-      "note": "full retest passed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "798": {
       "label": "numbers-first dashboard",
