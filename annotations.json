@@ -7,13 +7,6 @@
       "title": "1 · Merge in this order (each PR waits on the one before it)",
       "lanes": [
         {
-          "name": "SDK send recovery",
-          "prs": [
-            870,
-            865
-          ]
-        },
-        {
           "name": "Key presets",
           "prs": [
             895,
@@ -87,7 +80,9 @@
             875,
             857,
             859,
-            866
+            866,
+            870,
+            865
           ]
         }
       ]
@@ -213,14 +208,12 @@
     "870": {
       "label": "SDK resume with saved key",
       "owner": "Quality",
-      "note": "guide examples and plan status",
-      "needs": "Ben to decide on guide and plan"
+      "note": "merged"
     },
     "865": {
       "label": "SDK send recovery plan",
       "owner": "",
-      "note": "plan PR; after #870 merges into it",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "871": {
       "label": "policy hold docs",
@@ -325,7 +318,8 @@
     "898": {
       "label": "live new texts on number page",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "live-refresh behaviour",
+      "needs": "Ben to approve live refresh"
     },
     "899": {
       "label": "single tester org rename and service accounts",
