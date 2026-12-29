@@ -21,13 +21,6 @@
           ]
         },
         {
-          "name": "Contact editor",
-          "prs": [
-            857,
-            879
-          ]
-        },
-        {
           "name": "Key presets",
           "prs": [
             895,
@@ -49,7 +42,8 @@
         {
           "name": "Checks running",
           "prs": [
-            898
+            898,
+            879
           ]
         }
       ]
@@ -96,7 +90,8 @@
             868,
             840,
             877,
-            875
+            875,
+            857
           ]
         }
       ]
@@ -181,8 +176,7 @@
     "857": {
       "label": "Contacts-tab-only contact buttons",
       "owner": "Quality",
-      "note": "all checks green",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "859": {
       "label": "MCP discovery plan",
@@ -208,8 +202,8 @@
     "866": {
       "label": "CLI reply hints",
       "owner": "Quality",
-      "note": "conflict fixed and tested",
-      "needs": "Ray to approve"
+      "note": "guide wording",
+      "needs": "Ben to approve guide wording"
     },
     "867": {
       "label": "dashboard key presets plan",
@@ -225,8 +219,8 @@
     "870": {
       "label": "SDK resume with saved key",
       "owner": "Quality",
-      "note": "reviewed; stacked on #865",
-      "needs": "Ray to approve"
+      "note": "guide examples and plan status",
+      "needs": "Ben to decide on guide and plan"
     },
     "865": {
       "label": "SDK send recovery plan",
@@ -247,8 +241,7 @@
     "879": {
       "label": "single contact editor with trusted badge",
       "owner": "Quality",
-      "note": "merges after #857",
-      "needs": "Ben to decide on a wording line"
+      "note": "Quality working; now targets main"
     },
     "877": {
       "label": "webhook grant checks",
