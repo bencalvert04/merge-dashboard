@@ -67,9 +67,7 @@
         {
           "name": "Checks running",
           "prs": [
-            885,
-            886,
-            887
+            886
           ]
         }
       ]
@@ -98,7 +96,9 @@
             871,
             874,
             880,
-            881
+            881,
+            887,
+            885
           ]
         }
       ]
@@ -298,7 +298,7 @@
     "885": {
       "label": "demo page in-progress label",
       "owner": "Quality",
-      "note": "approved; merging when checks finish"
+      "note": "merged"
     },
     "886": {
       "label": "Dangerous label checkbox fix",
@@ -308,7 +308,7 @@
     "887": {
       "label": "single tester Projects pages",
       "owner": "Quality",
-      "note": "approved; merging when checks finish"
+      "note": "merged"
     }
   },
   "upcoming": [
