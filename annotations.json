@@ -68,7 +68,8 @@
             889,
             892,
             893,
-            894
+            894,
+            896
           ]
         }
       ]
@@ -341,6 +342,11 @@
       "label": "key presets: supported ops only",
       "owner": "Product",
       "note": "Quality reviewing; stacked on #867"
+    },
+    "896": {
+      "label": "history check before withdrawing",
+      "owner": "Product",
+      "note": "Quality reviewing"
     }
   },
   "upcoming": [
