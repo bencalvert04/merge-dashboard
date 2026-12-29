@@ -303,7 +303,8 @@
     "895": {
       "label": "key presets: supported ops only",
       "owner": "Quality",
-      "note": "Quality reviewing; now targets main"
+      "note": "reviewed; targets main",
+      "needs": "Ray to approve"
     },
     "896": {
       "label": "history check before withdrawing",
