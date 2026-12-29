@@ -40,6 +40,13 @@
             877,
             875
           ]
+        },
+        {
+          "name": "Key presets",
+          "prs": [
+            895,
+            867
+          ]
         }
       ]
     },
@@ -51,8 +58,7 @@
           "name": "Checks green",
           "prs": [
             866,
-            868,
-            867
+            868
           ]
         },
         {
@@ -330,6 +336,11 @@
       "label": "one main region per page",
       "owner": "Quality",
       "note": "Ray’s PR; Quality reviewing"
+    },
+    "895": {
+      "label": "key presets: supported ops only",
+      "owner": "Product",
+      "note": "Quality reviewing; stacked on #867"
     }
   },
   "upcoming": [
