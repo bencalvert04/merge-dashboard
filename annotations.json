@@ -28,7 +28,6 @@
           "prs": [
             898,
             879,
-            872,
             899,
             900
           ]
@@ -82,7 +81,8 @@
             859,
             866,
             870,
-            865
+            865,
+            872
           ]
         }
       ]
@@ -176,8 +176,7 @@
     "872": {
       "label": "MCP grant and number discovery",
       "owner": "Quality",
-      "note": "agent wording when a key is refused",
-      "needs": "Ben to approve agent wording"
+      "note": "merged"
     },
     "845": {
       "label": "single-tester stack carrier update",
@@ -324,12 +323,13 @@
     "899": {
       "label": "single tester org rename and service accounts",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "approved; merging when checks pass"
     },
     "900": {
       "label": "show API address with new key",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "API address field",
+      "needs": "Ben to approve API address field"
     }
   },
   "upcoming": [
