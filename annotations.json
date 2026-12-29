@@ -66,7 +66,6 @@
           "prs": [
             888,
             892,
-            894,
             896
           ]
         }
@@ -105,7 +104,8 @@
             853,
             854,
             889,
-            893
+            893,
+            894
           ]
         }
       ]
@@ -336,7 +336,7 @@
     "894": {
       "label": "one main region per page",
       "owner": "Quality",
-      "note": "Ray’s PR; Quality reviewing"
+      "note": "merged"
     },
     "895": {
       "label": "key presets: supported ops only",
