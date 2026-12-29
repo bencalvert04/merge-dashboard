@@ -58,6 +58,13 @@
             877,
             875
           ]
+        },
+        {
+          "name": "Manual number assignment",
+          "prs": [
+            881,
+            876
+          ]
         }
       ]
     },
@@ -278,6 +285,16 @@
       "label": "phone numbers accepted as number IDs",
       "owner": "Product",
       "note": "Quality reviewing"
+    },
+    "881": {
+      "label": "account check before manual assignment",
+      "owner": "Product",
+      "note": "Quality reviewing; stacked on #876"
+    },
+    "876": {
+      "label": "manual assignment plan",
+      "owner": "",
+      "note": "#881 merges into it first"
     }
   },
   "upcoming": [
