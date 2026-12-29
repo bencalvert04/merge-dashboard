@@ -189,7 +189,7 @@
     "857": {
       "label": "Contacts-tab-only contact buttons",
       "owner": "Quality",
-      "note": "conflict fixed, tests pass",
+      "note": "all checks green",
       "needs": "Ray to approve"
     },
     "859": {
@@ -216,7 +216,7 @@
     "866": {
       "label": "CLI reply hints",
       "owner": "Quality",
-      "note": "green, ready for approval",
+      "note": "conflict fixed and tested",
       "needs": "Ray to approve"
     },
     "867": {
