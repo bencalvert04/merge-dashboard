@@ -29,7 +29,6 @@
             898,
             900,
             903,
-            904,
             907
           ]
         }
@@ -86,7 +85,8 @@
             872,
             899,
             879,
-            867
+            867,
+            904
           ]
         }
       ]
@@ -350,8 +350,7 @@
     "904": {
       "label": "restore guidance names both scopes",
       "owner": "Quality",
-      "note": "reviewed",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "907": {
       "label": "one-command single-tester setup",
