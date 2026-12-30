@@ -106,8 +106,7 @@
     "910": {
       "label": "CLI exit code for missing phone item",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "911": {
       "label": "agent-reachable API URL on previews",
@@ -131,12 +130,11 @@
     "917": {
       "label": "disabled permission styling",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "918": {
       "label": "Minute numbers office address",
-      "note": "CI running"
+      "note": "merged"
     }
   },
   "upcoming": [
