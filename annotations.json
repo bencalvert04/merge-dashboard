@@ -24,7 +24,54 @@
           "prs": [
             910,
             911,
-            917
+            917,
+            922,
+            923,
+            924,
+            925,
+            926,
+            927,
+            928,
+            929,
+            930,
+            931,
+            932,
+            933,
+            934,
+            935,
+            936,
+            937,
+            938,
+            939,
+            940,
+            941,
+            942,
+            943,
+            944,
+            945,
+            946,
+            947,
+            948,
+            949,
+            950,
+            951,
+            952,
+            953,
+            954,
+            955,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968
           ]
         },
         {
@@ -33,7 +80,8 @@
             898,
             905,
             913,
-            918
+            918,
+            969
           ]
         }
       ]
@@ -59,42 +107,42 @@
   ],
   "prs": {
     "895": {
-      "label": "key presets: supported ops only",
+      "label": "key preset ops",
       "owner": "Quality",
       "note": "merged"
     },
     "898": {
-      "label": "live new texts on number page",
+      "label": "live number page texts",
       "owner": "Quality",
       "note": "merged"
     },
     "900": {
-      "label": "show API address with new key",
+      "label": "API address with key",
       "owner": "Quality",
       "note": "merged"
     },
     "905": {
-      "label": "connect-an-agent help on keyless number",
+      "label": "keyless number agent help",
       "owner": "Quality",
       "note": "merged"
     },
     "903": {
-      "label": "plan doc line references refresh",
+      "label": "plan doc references refresh",
       "owner": "Quality",
       "note": "merged"
     },
     "904": {
-      "label": "restore guidance names both scopes",
+      "label": "restore guidance scopes",
       "owner": "Quality",
       "note": "merged"
     },
     "907": {
-      "label": "one-command single-tester setup",
+      "label": "single-tester setup",
       "owner": "Quality",
       "note": "merged"
     },
     "908": {
-      "label": "e2e wait before hold retry",
+      "label": "e2e hold retry wait",
       "owner": "Quality",
       "note": "merged"
     },
@@ -104,18 +152,18 @@
       "note": "merged"
     },
     "910": {
-      "label": "CLI exit code for missing phone item",
+      "label": "CLI missing-item exit code",
       "owner": "Product",
       "note": "merged"
     },
     "911": {
-      "label": "agent-reachable API URL on previews",
+      "label": "agent API URL previews",
       "owner": "Product",
       "note": "green, awaiting approval",
       "needs": "Ray to approve"
     },
     "913": {
-      "label": "remove Trusted contact helper line",
+      "label": "remove Trusted contact line",
       "owner": "Quality",
       "note": "merged"
     },
@@ -135,6 +183,293 @@
     "918": {
       "label": "Minute numbers office address",
       "note": "merged"
+    },
+    "922": {
+      "label": "inbound MMS guard",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "923": {
+      "label": "sign-out session test isolation",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "924": {
+      "label": "Platform retry replay plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "925": {
+      "label": "scoped number validation plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "926": {
+      "label": "Contacts search index plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "927": {
+      "label": "number fees race test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "928": {
+      "label": "event feed pagination plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "929": {
+      "label": "inbound SMS staging plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "930": {
+      "label": "delivery report staging plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "931": {
+      "label": "record minimums version",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "932": {
+      "label": "external invoice payments plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "933": {
+      "label": "custom role key reads",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "934": {
+      "label": "reservation retry plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "935": {
+      "label": "first test text plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "936": {
+      "label": "batch number list reads",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "937": {
+      "label": "SDK number-bound readers plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "938": {
+      "label": "Contacts write check plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "939": {
+      "label": "Contacts API error logging",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "940": {
+      "label": "billing catalog sync",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "941": {
+      "label": "dashboard held access plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "942": {
+      "label": "week rollover test isolation",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "943": {
+      "label": "bound inbound routing batches",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "944": {
+      "label": "erasure final charges plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "945": {
+      "label": "nested manifest checks",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "946": {
+      "label": "member funds read path",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "947": {
+      "label": "stuck charge recovery plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "948": {
+      "label": "webhook health monitoring plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "949": {
+      "label": "exclude cancelled logins",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "950": {
+      "label": "erasure dashboard cleanup plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "951": {
+      "label": "identity reconciler test sync",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "952": {
+      "label": "identity pacing test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "953": {
+      "label": "local limiter capacity plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "954": {
+      "label": "shared number provisioning",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "955": {
+      "label": "Rust-to-Go token test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "956": {
+      "label": "number limits on restore",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "957": {
+      "label": "skill helper tests in CI",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "958": {
+      "label": "lease renewal test fix",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "959": {
+      "label": "deep-review ref updates",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "960": {
+      "label": "org event feed scope plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "961": {
+      "label": "keep submitted key visible",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "962": {
+      "label": "superadmin grant recovery test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "963": {
+      "label": "load older messages",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "964": {
+      "label": "number tabs docs",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "965": {
+      "label": "OAuth token exchange errors",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "966": {
+      "label": "Checkout recovery on deletion",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "967": {
+      "label": "isolate sighting writes",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "968": {
+      "label": "multipart SMS reassembly plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "969": {
+      "label": "invoice PDF golden test",
+      "owner": "Quality",
+      "note": "CI running"
     }
   },
   "upcoming": [
