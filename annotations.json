@@ -12,6 +12,43 @@
             914,
             915
           ]
+        },
+        {
+          "name": "Retention and migrations",
+          "prs": [
+            1025,
+            1034,
+            1072
+          ]
+        },
+        {
+          "name": "Long polls",
+          "prs": [
+            982,
+            1008,
+            1011
+          ]
+        },
+        {
+          "name": "Erasure restore",
+          "prs": [
+            1017,
+            1026
+          ]
+        },
+        {
+          "name": "Receive counts",
+          "prs": [
+            1041,
+            1071
+          ]
+        },
+        {
+          "name": "Named senders",
+          "prs": [
+            1050,
+            1048
+          ]
         }
       ]
     },
@@ -56,7 +93,6 @@
             950,
             951,
             952,
-            953,
             954,
             955,
             956,
@@ -71,7 +107,30 @@
             965,
             966,
             967,
-            968
+            968,
+            975,
+            976,
+            977,
+            978,
+            979,
+            987,
+            989,
+            990,
+            992,
+            993,
+            994,
+            998,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1052,
+            1053,
+            1057,
+            1064,
+            1067
           ]
         },
         {
@@ -82,6 +141,110 @@
             913,
             918,
             969
+          ]
+        },
+        {
+          "name": "Agent API",
+          "prs": [
+            999,
+            1000,
+            1002,
+            1059
+          ]
+        },
+        {
+          "name": "Platform and keys",
+          "prs": [
+            996,
+            1001,
+            1003,
+            1005,
+            1022,
+            1023,
+            1049,
+            1055,
+            1069,
+            1070
+          ]
+        },
+        {
+          "name": "Sending",
+          "prs": [
+            986,
+            988,
+            1042,
+            1043
+          ]
+        },
+        {
+          "name": "Messaging",
+          "prs": [
+            1028,
+            1030
+          ]
+        },
+        {
+          "name": "Carrier",
+          "prs": [
+            980,
+            1010,
+            1014,
+            1046,
+            1054
+          ]
+        },
+        {
+          "name": "Contacts",
+          "prs": [
+            1020,
+            1031,
+            1033,
+            1062
+          ]
+        },
+        {
+          "name": "Dashboard",
+          "prs": [
+            1013,
+            1015,
+            1051,
+            1060,
+            1061
+          ]
+        },
+        {
+          "name": "Erasure and deletion",
+          "prs": [
+            997,
+            1016,
+            1021
+          ]
+        },
+        {
+          "name": "CLI and SDK",
+          "prs": [
+            985,
+            1056,
+            1058,
+            1063,
+            1066
+          ]
+        },
+        {
+          "name": "Database and server",
+          "prs": [
+            1027,
+            1032,
+            1044
+          ]
+        },
+        {
+          "name": "Tests and CI",
+          "prs": [
+            981,
+            1004,
+            1007,
+            1024
           ]
         }
       ]
@@ -121,11 +284,6 @@
       "owner": "Quality",
       "note": "merged"
     },
-    "905": {
-      "label": "keyless number agent help",
-      "owner": "Quality",
-      "note": "merged"
-    },
     "903": {
       "label": "plan doc references refresh",
       "owner": "Quality",
@@ -133,6 +291,11 @@
     },
     "904": {
       "label": "restore guidance scopes",
+      "owner": "Quality",
+      "note": "merged"
+    },
+    "905": {
+      "label": "keyless number agent help",
       "owner": "Quality",
       "note": "merged"
     },
@@ -187,14 +350,12 @@
     "922": {
       "label": "inbound MMS guard",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "923": {
       "label": "sign-out session test isolation",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "924": {
       "label": "Platform retry replay plan",
@@ -217,8 +378,7 @@
     "927": {
       "label": "number fees race test",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "928": {
       "label": "event feed pagination plan",
@@ -229,8 +389,7 @@
     "929": {
       "label": "inbound SMS staging plan",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "930": {
       "label": "delivery report staging plan",
@@ -241,8 +400,7 @@
     "931": {
       "label": "record minimums version",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "932": {
       "label": "external invoice payments plan",
@@ -253,8 +411,7 @@
     "933": {
       "label": "custom role key reads",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "934": {
       "label": "reservation retry plan",
@@ -271,8 +428,7 @@
     "936": {
       "label": "batch number list reads",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "937": {
       "label": "SDK number-bound readers plan",
@@ -289,14 +445,12 @@
     "939": {
       "label": "Contacts API error logging",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "940": {
       "label": "billing catalog sync",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "941": {
       "label": "dashboard held access plan",
@@ -307,14 +461,12 @@
     "942": {
       "label": "week rollover test isolation",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "943": {
       "label": "bound inbound routing batches",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "944": {
       "label": "erasure final charges plan",
@@ -325,14 +477,12 @@
     "945": {
       "label": "nested manifest checks",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "946": {
       "label": "member funds read path",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "947": {
       "label": "stuck charge recovery plan",
@@ -355,38 +505,27 @@
     "950": {
       "label": "erasure dashboard cleanup plan",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "951": {
       "label": "identity reconciler test sync",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "952": {
       "label": "identity pacing test",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
-    },
-    "953": {
-      "label": "local limiter capacity plan",
-      "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "954": {
       "label": "shared number provisioning",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "955": {
       "label": "Rust-to-Go token test",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "956": {
       "label": "number limits on restore",
@@ -397,20 +536,17 @@
     "957": {
       "label": "skill helper tests in CI",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "958": {
       "label": "lease renewal test fix",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "959": {
       "label": "deep-review ref updates",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "960": {
       "label": "org event feed scope plan",
@@ -421,14 +557,12 @@
     "961": {
       "label": "keep submitted key visible",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "962": {
       "label": "superadmin grant recovery test",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "963": {
       "label": "load older messages",
@@ -439,14 +573,12 @@
     "964": {
       "label": "number tabs docs",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "965": {
       "label": "OAuth token exchange errors",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "966": {
       "label": "Checkout recovery on deletion",
@@ -457,8 +589,7 @@
     "967": {
       "label": "isolate sighting writes",
       "owner": "Product",
-      "note": "green, awaiting approval",
-      "needs": "Ray to approve"
+      "note": "merged"
     },
     "968": {
       "label": "multipart SMS reassembly plan",
@@ -469,7 +600,508 @@
     "969": {
       "label": "invoice PDF golden test",
       "owner": "Quality",
+      "note": "merged"
+    },
+    "975": {
+      "label": "covered number fees",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "976": {
+      "label": "closure table classifications",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "977": {
+      "label": "erasure empty report alert",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "978": {
+      "label": "message text filter reuse",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "979": {
+      "label": "pending rejection number switch",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "980": {
+      "label": "replaced webhook cleanup",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "981": {
+      "label": "outage e2e flake",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "982": {
+      "label": "long poll full wait",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "985": {
+      "label": "MCP reply guidance",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "986": {
+      "label": "send code check perf",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "987": {
+      "label": "number fee erasure retries",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "988": {
+      "label": "rate ceiling test",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "989": {
+      "label": "shutdown cleanup noise",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "990": {
+      "label": "kill switch hold test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "992": {
+      "label": "contacts cursors and retries",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "993": {
+      "label": "Go SDK nullable fields plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "994": {
+      "label": "member attribution erasure plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "996": {
+      "label": "suspended key handling",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "997": {
+      "label": "numbers during deletion",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "998": {
+      "label": "deletion blocks account plan",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "999": {
+      "label": "key ID format cleanup",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1000": {
+      "label": "keyed pull after rollback",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1001": {
+      "label": "sign-in config check",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1002": {
+      "label": "read kill switches together",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1003": {
+      "label": "policy chain error names",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1004": {
+      "label": "generated API code check",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1005": {
+      "label": "keychange log organization",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1007": {
+      "label": "Go test timeout",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1008": {
+      "label": "shared poll watcher",
+      "owner": "Ray",
+      "note": "green, after #982",
+      "needs": "Ray to approve"
+    },
+    "1010": {
+      "label": "reserved number active alert",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1011": {
+      "label": "keyed poll reservation",
+      "owner": "Ray",
+      "note": "green, after #1008",
+      "needs": "Ray to approve"
+    },
+    "1013": {
+      "label": "timeout signal test",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1014": {
+      "label": "fake carrier behavior",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1015": {
+      "label": "blocked storage load",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1016": {
+      "label": "erasure receipt tests",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1017": {
+      "label": "erasure restore replay",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1020": {
+      "label": "batched address book read",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1021": {
+      "label": "late-cancel alert fix",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1022": {
+      "label": "OpenAPI and opt-out tests",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1023": {
+      "label": "payment signals docs",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1024": {
+      "label": "drop OpenAPI skips",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1025": {
+      "label": "retention lease row",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1026": {
+      "label": "account data first",
+      "owner": "Ray",
+      "note": "green, after #1017",
+      "needs": "Ray to approve"
+    },
+    "1027": {
+      "label": "retry skipped Reconcile",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1028": {
+      "label": "texts job queue",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1030": {
+      "label": "parallel messaging tests",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1031": {
+      "label": "vCard import transaction",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1032": {
+      "label": "sweep leftover test DBs",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1033": {
+      "label": "vCard categories linear",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1034": {
+      "label": "orphan scan on drop",
+      "owner": "Ray",
+      "note": "green, after #1025",
+      "needs": "Ray to approve"
+    },
+    "1035": {
+      "label": "disposable email check test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1036": {
+      "label": "RLP copy update docs",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1037": {
+      "label": "shared non-production check",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1038": {
+      "label": "wallet top-up follow-ups",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1039": {
+      "label": "demo key build tests",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1040": {
+      "label": "Minute retry keys test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1041": {
+      "label": "receive cap and pruning",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1042": {
+      "label": "record approval P2P trips",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1043": {
+      "label": "missing live run row",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1044": {
+      "label": "account number lock order",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1046": {
+      "label": "order log test fix",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1048": {
+      "label": "event route follow-ups",
+      "owner": "Ray",
+      "note": "green, after #1050",
+      "needs": "Ray to approve"
+    },
+    "1049": {
+      "label": "Platform idempotency tests",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1050": {
+      "label": "named sender readability",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1051": {
+      "label": "number rows fixes",
+      "owner": "Ray",
       "note": "CI running"
+    },
+    "1052": {
+      "label": "delisted reservation test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1053": {
+      "label": "fake carrier reconciliation test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1054": {
+      "label": "refused webhook counts",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1055": {
+      "label": "organization key stability",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1056": {
+      "label": "CLI JSON error line",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1057": {
+      "label": "number record isolation test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1058": {
+      "label": "Go SDK send error status",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1059": {
+      "label": "message preview field",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1060": {
+      "label": "edited key presets",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1061": {
+      "label": "setting off display",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1062": {
+      "label": "contacts review leftovers",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1063": {
+      "label": "CLI flag value check",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1064": {
+      "label": "inbound time reassignment test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1066": {
+      "label": "listen cursor expiry",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1067": {
+      "label": "routed burst contents test",
+      "owner": "Product",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1069": {
+      "label": "older role narrowing",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1070": {
+      "label": "stored numbers.read permission",
+      "owner": "Ray",
+      "note": "green, awaiting approval",
+      "needs": "Ray to approve"
+    },
+    "1071": {
+      "label": "drop damaged held text",
+      "owner": "Ray",
+      "note": "CI running, after #1041"
+    },
+    "1072": {
+      "label": "retention deletion alert",
+      "owner": "Ray",
+      "note": "CI running, after #1034, migration 00068"
     }
   },
   "upcoming": [
